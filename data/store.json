@@ -18502,7 +18502,7 @@
       "impact": "nokkur",
       "dir": "flat",
       "constr": false,
-      "date": "2026-11-27",
+      "date": "2026-11-28",
       "src": "Hagstofan",
       "url": "https://hagstofa.is/utgafur/frettasafn/fyrirtaeki/rekstrar-og-efnahagsyfirlit-2025/",
       "title": "Afkoma fyrirtÃ¦kja nÃ¦r Ã³breytt Ã¡riÃ° 2025",
@@ -21712,7 +21712,7 @@
       "impact": "kerfis",
       "dir": "up",
       "constr": false,
-      "date": "2026-11-27",
+      "date": "2026-11-28",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/arion-banki-breytir-voextum-overdtryggdra-ibudalana-med-fasta-vexti-2026-11-20",
       "title": "Arion banki breyt­ir vöxtum óverðtryggðra íbúðalána með fasta vexti",
@@ -21727,7 +21727,7 @@
       "impact": "nokkur",
       "dir": "flat",
       "constr": false,
-      "date": "2026-11-27",
+      "date": "2026-11-28",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/arion-banki-radgjafi-vid-soelu-fjardarkaupa",
       "title": "Arion banki ráðgjafi við sölu Fjarðarkaupa",
@@ -21742,7 +21742,7 @@
       "impact": "nokkur",
       "dir": "flat",
       "constr": false,
-      "date": "2026-11-27",
+      "date": "2026-11-28",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/afkoma-arion-banka-a-thridja-arsfjordungi-2026",
       "title": "Afkoma Arion banka á þriðja ársfjórðungi 2026",
@@ -22932,6 +22932,96 @@
       "url": "https://www.visir.is/g/20262969499d/hin-felogin-vilja-ad-eigendur-man-city-selji-felagid",
       "title": "Hin fé­lögin vilja að eig­endur Man City selji fé­lagið",
       "sum": "Háttsettir aðilar hjá nokkrum félögum í ensku úrvalsdeildinni telja að eigendur Manchester City verði neyddir til að selja félagið sem refsingu fyrir brot á fjármálareglum."
+    }
+  },
+  "https://www.visir.is/g/20262969735d/likt-og-einhverjir-komi-med-stora-sleggju-og-lemji-i-husid-": {
+    "first_seen": "2026-11-28T17:33:50.449298+00:00",
+    "record": {
+      "id": "bad6eb897e",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-11-28",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262969735d/likt-og-einhverjir-komi-med-stora-sleggju-og-lemji-i-husid-",
+      "title": "Líkt og „ein­hverjir komi með stóra sleggju og lemji í húsið“",
+      "sum": "Jarðskjálfti gekk yfir í Reykjadal á ellefta tímanum í dag. Skjálftinn mældist 3,4 að stærð. Síðast varð skjálfti á þessum stað af þessari stærð í október 2021 en sá var 3,3 að stærð. Íbúi í Hveragerði líkti skjálftanum við að einhver hefði slegið húsið með stærðarinnar sleggju."
+    }
+  },
+  "https://www.visir.is/g/20262969714d/thakkarskuld": {
+    "first_seen": "2026-11-28T17:33:50.449298+00:00",
+    "record": {
+      "id": "b9cb951f45",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-11-28",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262969714d/thakkarskuld",
+      "title": "Þakkar­skuld",
+      "sum": "Miðvikudagskvöldið 25. nóvember síðastliðið einkenndist af óvissu þar sem þyngd hverrar sekúndu marði beinin og frumburðurinn minn lifði ýmist eða dó í hugum okkar ástvina hans, farandi eftir því hvort bjart- eða svartsýnin var ofan á þá stundina."
+    }
+  },
+  "https://www.visir.is/g/20262969710d/6-31-milljardur-i-skatta-en-fa-thau-ad-ljuka-aevinni-saman-": {
+    "first_seen": "2026-11-28T17:33:50.449298+00:00",
+    "record": {
+      "id": "7569caa885",
+      "cat": "rikisfjarmal",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-11-28",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262969710d/6-31-milljardur-i-skatta-en-fa-thau-ad-ljuka-aevinni-saman-",
+      "title": "6,31 milljarður í skatta – en fá þau að ljúka ævinni saman?",
+      "sum": "Saga tveggja einstaklinga, sjötíu manna fjölskyldu og íslenska samfélagssáttmálans."
+    }
+  },
+  "https://www.visir.is/g/20262969706d/sky-freyr-nalgast-samkomulag": {
+    "first_seen": "2026-11-28T17:33:50.449298+00:00",
+    "record": {
+      "id": "d6d3ce84e0",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-11-28",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262969706d/sky-freyr-nalgast-samkomulag",
+      "title": "Sky: Freyr nálgast sam­komu­lag",
+      "sum": "Swansea nálgast samkomulag við Rosenborg um kaup á þjálfaranum Frey Alexanderssyni sem velska liðið hyggst ráða sem nýjan aðalþjálfara liðsins."
+    }
+  },
+  "https://www.visir.is/g/20262969680d/okeypis-kauprettir-og-svartur-fossari-a-blokkum": {
+    "first_seen": "2026-11-28T17:33:50.449298+00:00",
+    "record": {
+      "id": "d88ae5a5fb",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-11-28",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262969680d/okeypis-kauprettir-og-svartur-fossari-a-blokkum",
+      "title": "Ó­keypis kaupréttir og Svartur fössari á blokkum",
+      "sum": "Hlutabréfamarkaður er vettvangur þar sem fjármagn skiptir um hendur, verðmæti eru sköpuð og auður færist milli fjárfesta."
+    }
+  },
+  "https://www.visir.is/g/20262969669d/jardskjalfti-i-reykjadal": {
+    "first_seen": "2026-11-28T17:33:50.449298+00:00",
+    "record": {
+      "id": "4ca0a7d7d0",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-11-28",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262969669d/jardskjalfti-i-reykjadal",
+      "title": "Jarð­skjálfti í Reykjadal",
+      "sum": "Á ellefta tímanum varð skjálfti 3,4 að stærð í Reykjadal."
     }
   }
 }
