@@ -23023,5 +23023,35 @@
       "title": "Jarð­skjálfti í Reykjadal",
       "sum": "Á ellefta tímanum varð skjálfti 3,4 að stærð í Reykjadal."
     }
+  },
+  "https://www.visir.is/g/20262969787d/staerdarinnar-skjalfti-skekur-los-angeles": {
+    "first_seen": "2026-11-28T21:28:31.523619+00:00",
+    "record": {
+      "id": "accb01309d",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-11-28",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262969787d/staerdarinnar-skjalfti-skekur-los-angeles",
+      "title": "Stærðarinnar skjálfti skekur Los Angeles",
+      "sum": "Fimm stiga jarðskjálfti skók Los Angeles á vesturströnd Bandaríkjanna í dag."
+    }
+  },
+  "https://www.visir.is/g/20262969774d/sjadu-allt-thad-helsta-ur-martrodinni-i-manchester": {
+    "first_seen": "2026-11-28T21:28:31.523619+00:00",
+    "record": {
+      "id": "19043259a3",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-11-28",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262969774d/sjadu-allt-thad-helsta-ur-martrodinni-i-manchester",
+      "title": "Sjáðu allt það helsta úr mar­tröðinni í Manchester",
+      "sum": "Eftir ágætis byrjun fyrstu 15 mínútur leiksins eða svo á Old Trafford í dag varð algjört hrun í leik heimamanna þegar Callum Wilson kom gestunum frá Brentord í 0-1. Gestirnir skoruðu að lokum fjögur mörk í leiknum og má sjá þau öll hér að neðan."
+    }
   }
 }
