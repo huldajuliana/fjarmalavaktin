@@ -23173,5 +23173,20 @@
       "title": "Sjá fram á stór­aukinn rekstrar­hagnað Ása eftir fyrir­tækja­kaup",
       "sum": "Þrátt fyrir skarpa hækkun hlutabréfaverðs Ása undanfarnar vikur, samhliða auknum kaupum Stoða, þá er félagið sagt talsvert undirverðlagt samkvæmt nýrri greiningu."
     }
+  },
+  "https://www.visir.is/g/20262968072d/agreiningur-barna-leidi-of-oft-til-uppgjors": {
+    "first_seen": "2026-11-29T21:31:44.575105+00:00",
+    "record": {
+      "id": "c410f0d327",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-11-29",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262968072d/agreiningur-barna-leidi-of-oft-til-uppgjors",
+      "title": "Á­greiningur barna leiði of oft til upp­gjörs",
+      "sum": "Teymisstjóri hjá Púlsinum segir það koma of oft fyrir að ágreiningsmál meðal ungmenna séu leyst með einhvers konar uppgjöri. Borið hefur á því að foreldri mæti með barni sínu í slík uppgjör en teymisstjórinn ítrekar að best sé að mæta ekki á staðinn og láta lögreglu umsvifalaust vita."
+    }
   }
 }
