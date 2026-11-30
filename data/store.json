@@ -18502,7 +18502,7 @@
       "impact": "nokkur",
       "dir": "flat",
       "constr": false,
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "src": "Hagstofan",
       "url": "https://hagstofa.is/utgafur/frettasafn/fyrirtaeki/rekstrar-og-efnahagsyfirlit-2025/",
       "title": "Afkoma fyrirtÃ¦kja nÃ¦r Ã³breytt Ã¡riÃ° 2025",
@@ -21712,7 +21712,7 @@
       "impact": "kerfis",
       "dir": "up",
       "constr": false,
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/arion-banki-breytir-voextum-overdtryggdra-ibudalana-med-fasta-vexti-2026-11-20",
       "title": "Arion banki breyt­ir vöxtum óverðtryggðra íbúðalána með fasta vexti",
@@ -21727,7 +21727,7 @@
       "impact": "nokkur",
       "dir": "flat",
       "constr": false,
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/arion-banki-radgjafi-vid-soelu-fjardarkaupa",
       "title": "Arion banki ráðgjafi við sölu Fjarðarkaupa",
@@ -21742,7 +21742,7 @@
       "impact": "nokkur",
       "dir": "flat",
       "constr": false,
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/afkoma-arion-banka-a-thridja-arsfjordungi-2026",
       "title": "Afkoma Arion banka á þriðja ársfjórðungi 2026",
@@ -23187,6 +23187,66 @@
       "url": "https://www.visir.is/g/20262968072d/agreiningur-barna-leidi-of-oft-til-uppgjors",
       "title": "Á­greiningur barna leiði of oft til upp­gjörs",
       "sum": "Teymisstjóri hjá Púlsinum segir það koma of oft fyrir að ágreiningsmál meðal ungmenna séu leyst með einhvers konar uppgjöri. Borið hefur á því að foreldri mæti með barni sínu í slík uppgjör en teymisstjórinn ítrekar að best sé að mæta ekki á staðinn og láta lögreglu umsvifalaust vita."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/11/29/fljotari_ad_haekka_verd_en_ad_laekka_thad/": {
+    "first_seen": "2026-11-30T03:03:48.173757+00:00",
+    "record": {
+      "id": "481ffc2b64",
+      "cat": "verdbolga",
+      "impact": "kerfis",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-11-29",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/11/29/fljotari_ad_haekka_verd_en_ad_laekka_thad/",
+      "title": "Fljótari að hækka verð en að lækka það",
+      "sum": "Neytendur finna fyrir veikingu krónunnar í matvöruverslunum en njóta síður góðs af styrkingu hennar, samkvæmt nýlegri rannsókn Seðlabanka Íslands."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/11/29/landsbankinn_laekkar_fasta_ibudalanavexti/": {
+    "first_seen": "2026-11-30T03:03:48.173757+00:00",
+    "record": {
+      "id": "bf8ab5f171",
+      "cat": "verdbolga",
+      "impact": "kerfis",
+      "dir": "down",
+      "constr": false,
+      "date": "2026-11-29",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/11/29/landsbankinn_laekkar_fasta_ibudalanavexti/",
+      "title": "Landsbankinn lækkar fasta íbúðalánavexti",
+      "sum": "&#65279;Landsbankinn hefur lækkað fasta vexti nýrra óverðtryggðra íbúðalána um allt að 0,3 prósentustig. Breytingarnar tóku gildi á fimmtudag."
+    }
+  },
+  "https://www.visir.is/g/20262970101d/peyjar-tendrudu-kerti-til-minningar-um-skipverjana": {
+    "first_seen": "2026-11-30T03:03:48.173757+00:00",
+    "record": {
+      "id": "57e6ce2d7e",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-11-30",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262970101d/peyjar-tendrudu-kerti-til-minningar-um-skipverjana",
+      "title": "Peyjar tendruðu kerti til minningar um skip­verjana",
+      "sum": "Tveir ungir peyjar tendruðu minnisvarða í Heimakletti í Vestmannaeyjum til minningar um þá sjómenn sem létust í skipskaða Jökuls ÞE á miðvikudag. Röðuðu þeir upp kertum í formi akkeris, auk þriggja kerta til tákns um skipverjana þrjá, sem lýstu upp klettinn."
+    }
+  },
+  "https://www.visir.is/g/20262970088d/-orlitill-nidurskurdur-til-vidbotar-": {
+    "first_seen": "2026-11-30T03:03:48.173757+00:00",
+    "record": {
+      "id": "63dd50daa2",
+      "cat": "rikisfjarmal",
+      "impact": "mikil",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-11-29",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262970088d/-orlitill-nidurskurdur-til-vidbotar-",
+      "title": "„Ör­lítill niður­skurður til við­bótar“",
+      "sum": "Daði Már Kristófersson fjármálaráðherra boðar „örlítinn niðurskurð til viðbótar“ með boðuðum breytingum á fjárlagafrumvarpi. Skattar og gjöld verði ekki hækkuð og almenningur muni ekki finna fyrir breytingunum."
     }
   }
 }
