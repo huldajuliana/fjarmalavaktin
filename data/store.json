@@ -23845,8 +23845,278 @@
       "date": "2026-12-02",
       "src": "Hagstofan",
       "url": "https://hagstofa.is/utgafur/frettasafn/vinnumarkadur/vinnumarkadurinn-i-oktober-2026/",
-      "title": "Atvinnuleysi 7% Ã­ oktÃ³ber 2026",
+      "title": "Atvinnuleysi 7% Ã­ oktÃ³ber",
       "sum": ""
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/02/virdist_lida_heilt_sumar/": {
+    "first_seen": "2026-12-02T12:07:49.695457+00:00",
+    "record": {
+      "id": "c34f8f26a5",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-02",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/02/virdist_lida_heilt_sumar/",
+      "title": "„Virðist líða heilt sumar“",
+      "sum": "Eftir að starfsfólki fjármála- og efnahagsráðuneytisins bárust upplýsingar um ágreining á milli Harðar Arnarsonar, þáverandi forstjóra Landsvirkjunar, og stjórnar fyrirtækisins, leið allt sumarið þangað til ráðherra var látinn vita af málinu."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/02/margir_nefndarmenn_enn_hugsi/": {
+    "first_seen": "2026-12-02T12:07:49.695457+00:00",
+    "record": {
+      "id": "083fdf3460",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-02",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/02/margir_nefndarmenn_enn_hugsi/",
+      "title": "Margir nefndarmenn enn hugsi",
+      "sum": "Stjórnskipunar- og eftirlitsnefnd fundaði með fjármálaráðherra í dag en ekki eru öll kurl komin til grafar."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/02/litil_samskipti_eda_ekki_skrad/": {
+    "first_seen": "2026-12-02T12:07:49.695457+00:00",
+    "record": {
+      "id": "0f88e5e05a",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-02",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/02/litil_samskipti_eda_ekki_skrad/",
+      "title": "Lítil samskipti eða ekki skráð",
+      "sum": "Samskipti fyrri stjórna Landsvirkjunar, þegar þær voru pólitískt skipaðar fremur en faglega, við ráðherra eru lítið skjalfest og annaðhvort voru þau mjög lítil eða lítið skráð."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/02/rikid_gaeti_fengid_fjorum_milljordum_meira_i_ard/": {
+    "first_seen": "2026-12-02T12:07:49.695457+00:00",
+    "record": {
+      "id": "a9751d0eff",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-02",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/02/rikid_gaeti_fengid_fjorum_milljordum_meira_i_ard/",
+      "title": "Ríkið gæti fengið fjórum milljörðum meira í arð",
+      "sum": "Fjármála- og efnahagsráðuneytið telur að arðgreiðslur Landsbankans til ríkissjóðs geti numið 26,1 milljarði króna árið 2027 í stað 22,1 milljarðs samkvæmt fyrri áætlun. Gangi endurmatið eftir verða heildararðtekjur ríkissjóðs tæpir 51,9 milljarðar króna á næsta ári."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/02/husasmidjan_lokar_enn_eitt_hoggid_i_atvinnumalum_ba/": {
+    "first_seen": "2026-12-02T12:07:49.695457+00:00",
+    "record": {
+      "id": "3f83074929",
+      "cat": "vinnumarkadur",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-02",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/02/husasmidjan_lokar_enn_eitt_hoggid_i_atvinnumalum_ba/",
+      "title": "Húsasmiðjan lokar: Enn eitt höggið í atvinnumálum bæjarins",
+      "sum": "Vilhjálmur Birgisson, formaður Verkalýðsfélags Akraness, greinir frá því að hann hafi fengið tölvupóst frá forstjóra Húsasmiðjunnar þar sem honum var tilkynnt að fyrirtækið hefði ákveðið að loka verslun sinni á Akranesi frá og með 1. mars 2027."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/02/maria_eignast_gh_intellectual_property_ad_fullu/": {
+    "first_seen": "2026-12-02T12:07:49.695457+00:00",
+    "record": {
+      "id": "d32704be78",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-02",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/02/maria_eignast_gh_intellectual_property_ad_fullu/",
+      "title": "María eignast GH Intellectual Property að fullu",
+      "sum": "María Kristjánsdóttir, lögmaður og framkvæmdastjóri GH Intellectual Property, hefur fest kaup á hlut LEX lögmannsstofu í GH Intellectual Property og er þar með orðin eini eigandi félagsins."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/02/fundurinn_med_herdi_var_personulegur/": {
+    "first_seen": "2026-12-02T12:07:49.695457+00:00",
+    "record": {
+      "id": "6e35bbee86",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-02",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/02/fundurinn_med_herdi_var_personulegur/",
+      "title": "Fundurinn með Herði var persónulegur",
+      "sum": "Fundur Daða Más Kristóferssonar, fjármála- og efnahagsráðherra, með Herði Arnarsyni, þáverandi forstjóra Landsvirkjunar áður en Hörður sagði af sér var persónulegur fundur sem aðeins þeir tveir sátu og því var ekki haldin fundargerð."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/02/dadi_mar_radningarferlid_heldur_afram_obreytt/": {
+    "first_seen": "2026-12-02T12:07:49.695457+00:00",
+    "record": {
+      "id": "95eaed4a88",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-02",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/02/dadi_mar_radningarferlid_heldur_afram_obreytt/",
+      "title": "Daði Már: Ráðningarferlið heldur áfram óbreytt",
+      "sum": "Ráðningarferlið varðandi nýjan forstjóra Landsvirkjunar heldur áfram óbreytt. Þetta sagði Daði Már Kristófersson, fjármála- og efnahagsráðherra, á fundi stjórnskipunar- og eftirlitsnefndar Alþingis."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/02/raett_um_hvernig_stjorn_getur_veitt_forstjora_adhal/": {
+    "first_seen": "2026-12-02T12:07:49.695457+00:00",
+    "record": {
+      "id": "9bc88b927b",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-02",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/02/raett_um_hvernig_stjorn_getur_veitt_forstjora_adhal/",
+      "title": "Rætt um hvernig stjórn getur veitt forstjóra aðhald",
+      "sum": "Í dag kl. 12 fer fram hádegisfundur í stofu 101 á Háskólatorgi um valdskil stjórnar, eigenda og forstjóra þegar á reynir undir yfirskriftinni Hver á síðasta orðið?"
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/02/beint_dadi_mar_svarar_spurningum_um_landsvirkjun/": {
+    "first_seen": "2026-12-02T12:07:49.695457+00:00",
+    "record": {
+      "id": "3a829f357d",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-02",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/02/beint_dadi_mar_svarar_spurningum_um_landsvirkjun/",
+      "title": "Beint: Daði Már svarar spurningum um Landsvirkjun",
+      "sum": "Daði Már Kristófersson, fjármála- og efnahagsráðherra, situr fyrir svörum á opnum fundi stjórnskipunar- og eftirlitsnefndar Alþingis þar sem fjallað verður um málefni Landsvirkjunar."
+    }
+  },
+  "https://www.visir.is/g/20262971348d/aukin-vold-sedlabanka-munu-setja-sjalfstaedi-theirra-threngri-skordur": {
+    "first_seen": "2026-12-02T12:07:49.695457+00:00",
+    "record": {
+      "id": "8b4e83f13c",
+      "cat": "gengi",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-02",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262971348d/aukin-vold-sedlabanka-munu-setja-sjalfstaedi-theirra-threngri-skordur",
+      "title": "Aukin völd seðla­banka munu setja sjálf­stæði þeirra þrengri skorður",
+      "sum": "Eftir því sem seðlabankar verða valdameiri og fyrirferðarmeiri á hinum pólitíska vettvangi munu efnahagslegar og geópólitískar aðstæður setja sjálfstæði þeirra sífellt þrengri skorður, að mati Davids Marsh sem hefur um áratugaskeið fjallað um evrópsk peningamál og samskipti seðlabanka og stjórnvalda."
+    }
+  },
+  "https://www.visir.is/g/20262971444d/ekki-haegt-ad-hofda-mal-gegn-dilja-an-samthykkis-althingis": {
+    "first_seen": "2026-12-02T12:07:49.695457+00:00",
+    "record": {
+      "id": "33b64c3978",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-02",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262971444d/ekki-haegt-ad-hofda-mal-gegn-dilja-an-samthykkis-althingis",
+      "title": "Ekki hægt að höfða mál gegn Diljá án sam­þykkis Al­þingis",
+      "sum": "Sérfræðingur í stjórnsýslurétti og prófessor við lagadeild HR segir það skýrt í stjórnarskrá landsins að Diljá Mist Einarsdóttur þingmann Sjálfstæðisflokksins njóti friðhelgi sem þingmaður, því megi ekki höfða mál á hendur henni og ekki hneppa hana í gæsluvarðhald nema með samþykki Alþingis á meðan það er enn að …"
+    }
+  },
+  "https://www.visir.is/g/20262971405d/husasmidjunni-lokad-a-akranesi-mikid-afall-fyrir-baejarbua-": {
+    "first_seen": "2026-12-02T12:07:49.695457+00:00",
+    "record": {
+      "id": "7ae85e73f0",
+      "cat": "vinnumarkadur",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-02",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262971405d/husasmidjunni-lokad-a-akranesi-mikid-afall-fyrir-baejarbua-",
+      "title": "Húsa­smiðjunni lokað á Akra­nesi: „Mikið á­fall fyrir bæjar­búa“",
+      "sum": "Húsasmiðjan hyggst loka verslun sinni á Akranesi frá og með 1. mars 2027 vegna skipulagsbreytinga á Esjubraut í bænum, ekki stendur til að opna nýja búð í bænum vegna markaðsaðstæðna og rekstrarforsenda. Vilhjálmur Birgisson formaður Verkalýðsfélags Akraness segir um að ræða enn eitt höggið í atvinnumálum bæjarins."
+    }
+  },
+  "https://www.visir.is/g/20262971352d/hvernig-fjarmognum-vid-framtidina-": {
+    "first_seen": "2026-12-02T12:07:49.695457+00:00",
+    "record": {
+      "id": "a71eb62f89",
+      "cat": "rikisfjarmal",
+      "impact": "kerfis",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-02",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262971352d/hvernig-fjarmognum-vid-framtidina-",
+      "title": "Hvernig fjár­mögnum við fram­tíðina?",
+      "sum": "Háskólar á Íslandi hafa lengi borið skarðan hlut frá borði hvað fjárveitingar varðar borið saman við nágrannalöndin. Í því ljósi vekur það áhyggjur að frekari niðurskurður sé boðaður á fjárlögum ársins 2027."
+    }
+  },
+  "https://www.visir.is/g/20262971324d/-eg-gaf-engin-fyrirmaeli-um-daglegan-rekstur-": {
+    "first_seen": "2026-12-02T12:07:49.695457+00:00",
+    "record": {
+      "id": "ed7586e527",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-02",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262971324d/-eg-gaf-engin-fyrirmaeli-um-daglegan-rekstur-",
+      "title": "„Ég gaf engin fyrir­mæli um dag­legan rekstur“",
+      "sum": "Fjármála- og efnahagsráðherra hafnar því alfarið að hafa haft óeðlileg afskipti af Landsvirkjun, farið út fyrir þær reglur sem gilda um samskipti eiganda og fyrirtækisins og að hafa veitt Alþingi rangar eða ófullnægjandi upplýsingar."
+    }
+  },
+  "https://www.visir.is/g/20262971291d/atvinnuleysi-hafi-gridarleg-ahrif-a-rekstur-reykjavikur": {
+    "first_seen": "2026-12-02T12:07:49.695457+00:00",
+    "record": {
+      "id": "d89bc5d199",
+      "cat": "vinnumarkadur",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-02",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262971291d/atvinnuleysi-hafi-gridarleg-ahrif-a-rekstur-reykjavikur",
+      "title": "At­vinnu­leysi hafi gríðar­leg á­hrif á rekstur Reykja­víkur",
+      "sum": "Einar Þorsteinsson, oddviti Framsóknarflokksins og formaður borgarráðs, segir nýjan meirihluta ætla að snúa rekstri borgarinnar við á næstu árum. Ný fjárhagsáætlun var samþykkt í gær. Hann segir á sama tíma marga óvissuþætti og segir ríkisstjórnina alveg hafa misst stjórn á vinnumarkaði."
+    }
+  },
+  "https://www.visir.is/g/20262970963d/dadi-mar-svaradi-fyrir-landsvirkjunarmalid": {
+    "first_seen": "2026-12-02T12:07:49.695457+00:00",
+    "record": {
+      "id": "b3d8046f0d",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-02",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262970963d/dadi-mar-svaradi-fyrir-landsvirkjunarmalid",
+      "title": "Daði Már svaraði fyrir Landsvirkjunarmálið",
+      "sum": "Stjórnskipunar- og eftirlitsnefnd Alþingis hefur boðað til opins fundar klukkan 9 til að fjalla um verklag fjármála- og efnahagsráðherra í tengslum við málefni Landsvirkjunar. Ráðherra verður gestur á fundinum."
+    }
+  },
+  "https://www.visir.is/g/20262971185d/ad-sja-ekki-tekjuskoginn-fyrir-alagstrjanum": {
+    "first_seen": "2026-12-02T12:07:49.695457+00:00",
+    "record": {
+      "id": "0d21320878",
+      "cat": "rikisfjarmal",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-02",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262971185d/ad-sja-ekki-tekjuskoginn-fyrir-alagstrjanum",
+      "title": "Að sjá ekki tekjuskóginn fyrir álagstrjánum",
+      "sum": "Nýlega var lagt fram á þingi frumvarp atvinnuvegaráðherra um innviðagjald á Gullna hringnum. Þessi skattlagning á að skila um 6-7 milljörðum á ári og helsti rökstuðningur málsins gengur út á að það sé sanngjarnt að rukka fyrir afnot af auðlindum þjóðarinnar."
     }
   }
 }
