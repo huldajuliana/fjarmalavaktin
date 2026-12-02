@@ -18502,7 +18502,7 @@
       "impact": "nokkur",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "src": "Hagstofan",
       "url": "https://hagstofa.is/utgafur/frettasafn/fyrirtaeki/rekstrar-og-efnahagsyfirlit-2025/",
       "title": "Afkoma fyrirtÃ¦kja nÃ¦r Ã³breytt Ã¡riÃ° 2025",
@@ -21712,7 +21712,7 @@
       "impact": "kerfis",
       "dir": "up",
       "constr": false,
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/arion-banki-breytir-voextum-overdtryggdra-ibudalana-med-fasta-vexti-2026-11-20",
       "title": "Arion banki breyt­ir vöxtum óverðtryggðra íbúðalána með fasta vexti",
@@ -21727,7 +21727,7 @@
       "impact": "nokkur",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/arion-banki-radgjafi-vid-soelu-fjardarkaupa",
       "title": "Arion banki ráðgjafi við sölu Fjarðarkaupa",
@@ -21742,7 +21742,7 @@
       "impact": "nokkur",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/afkoma-arion-banka-a-thridja-arsfjordungi-2026",
       "title": "Afkoma Arion banka á þriðja ársfjórðungi 2026",
@@ -23502,6 +23502,351 @@
       "url": "https://www.visir.is/g/20262970470d/vilja-selja-malbikunarstodina-hofda",
       "title": "Vilja selja Mal­bikunar­stöðina Höfða",
       "sum": "Borgarfulltrúar Samfylkingarinnar vilja að Reykjavíkurborg selji Malbikunarstöðina Höfða, tæpu ári eftir að þeir greiddu tvisvar atkvæði gegn sölu fyrirtækisins. Borgarfulltrúar flokksins vilja jafnframt að Félagsbústaðir kaupi allt að 50 óseldar íbúðir á næsta ári og leigi þær út."
+    }
+  },
+  "https://asi.is/mesta-atvinnuleysi-sidan-2014-ef-heimsfaraldurinn-er-undanskilinn/": {
+    "first_seen": "2026-12-02T06:56:11.304570+00:00",
+    "record": {
+      "id": "7c0ca5dfb0",
+      "cat": "vinnumarkadur",
+      "impact": "mikil",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-01",
+      "src": "ASÍ",
+      "url": "https://asi.is/mesta-atvinnuleysi-sidan-2014-ef-heimsfaraldurinn-er-undanskilinn/",
+      "title": "Mesta atvinnuleysi síðan 2014 ef heimsfaraldurinn er undanskilinn",
+      "sum": "Árstíðaleiðrétt atvinnuleysi mældist 7% í október samkvæmt vinnumarkaðsrannsókn Hagstofu Íslands, samanborið við 3,8% í sama mánuði í fyrra. Atvinnuleysi jókst því um 3,2 prósentustig milli ára."
+    }
+  },
+  "https://asi.is/alyktun-asi-ung-um-drog-ad-nyjum-reglum-um-framfaersluskilyrdi-rikisins/": {
+    "first_seen": "2026-12-02T06:56:11.304570+00:00",
+    "record": {
+      "id": "d969ac26dd",
+      "cat": "vinnumarkadur",
+      "impact": "kerfis",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-01",
+      "src": "ASÍ",
+      "url": "https://asi.is/alyktun-asi-ung-um-drog-ad-nyjum-reglum-um-framfaersluskilyrdi-rikisins/",
+      "title": "Alyktun ASÍ-UNG um drög að nýjum reglum um framfærsluskilyrði ríkisins",
+      "sum": "Hvernig getur fólk í fullu starfi á kjarasamningsbundnum launum ekki uppfyllt framfærsluskilyrði ríkisins? ASÍ-UNG gerir athugasemdir við drög að nýjum reglum um framfærsluskilyrði sem lögð hafa verið fram fyrir umsóknir um dvalarleyfi og íslenskan ríkisborgararétt."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/02/rymi_til_8_prosentustiga_vaxtalaekkunar/": {
+    "first_seen": "2026-12-02T06:56:11.304570+00:00",
+    "record": {
+      "id": "a7725d4e70",
+      "cat": "vextir",
+      "impact": "kerfis",
+      "dir": "down",
+      "constr": false,
+      "date": "2026-12-02",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/02/rymi_til_8_prosentustiga_vaxtalaekkunar/",
+      "title": "Rými til 8 prósentustiga vaxtalækkunar",
+      "sum": "Kristrún Frostadóttir forsætisráðherra segir Seðlabankann hafa mikið svigrúm til þess að bregðast við samdrætti í íslensku efnahagslífi og bendir á að unnt sé að lækka vexti um heil átta prósentustig. Minna svigrúm sé til þess að örva hagkerfið með ríkisfjármálunum."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/01/reikna_med_7_9_milljarda_vidsnuningi_i_rekstri_borg/": {
+    "first_seen": "2026-12-02T06:56:11.304570+00:00",
+    "record": {
+      "id": "afe1fdc254",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-01",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/01/reikna_med_7_9_milljarda_vidsnuningi_i_rekstri_borg/",
+      "title": "Reikna með 7,9 milljarða viðsnúningi í rekstri borgarinnar",
+      "sum": "Gert er ráð fyrir 7,9 milljarða króna viðsnúningi í rekstri A-hluta Reykjavíkurborgar milli ára. Áætlaður afgangur af rekstri A-hlutans á næsta ári nemur 1,3 milljörðum króna en útlit er fyrir 6,6 milljarða króna halla í ár."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/01/9_400_vinnustundir_ekki_inni_i_446_milljonunum/": {
+    "first_seen": "2026-12-02T06:56:11.304570+00:00",
+    "record": {
+      "id": "56435f293b",
+      "cat": "vinnumarkadur",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-01",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/01/9_400_vinnustundir_ekki_inni_i_446_milljonunum/",
+      "title": "9.400 vinnustundir ekki inni í 446 milljónunum",
+      "sum": "Kostnaður vegna 9.400 vinnustunda starfsmanna Veðurstofu Íslands fyrir nýjan vef stofnunarinnar er ekki innifalinn þegar taldar eru upp þær 446 milljónir króna sem stofnunin hefur þegar lagt út fyrir vefnum."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/01/ottast_timabil_mikils_atvinnuleysis_og_stodnunar/": {
+    "first_seen": "2026-12-02T06:56:11.304570+00:00",
+    "record": {
+      "id": "9b6e0ad8d8",
+      "cat": "vextir",
+      "impact": "kerfis",
+      "dir": "down",
+      "constr": false,
+      "date": "2026-12-01",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/01/ottast_timabil_mikils_atvinnuleysis_og_stodnunar/",
+      "title": "Óttast tímabil mikils atvinnuleysis og stöðnunar",
+      "sum": "Róbert segir að mikilvægt sé að Seðlabankinn bregðist við með vaxtalækkunum áður en samdrátturinn verður dýpri og atvinnuleysi eykst enn frekar."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/01/robert_hyggst_afryja_domi_i_skattamalinu/": {
+    "first_seen": "2026-12-02T06:56:11.304570+00:00",
+    "record": {
+      "id": "c70c7babf7",
+      "cat": "rikisfjarmal",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-01",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/01/robert_hyggst_afryja_domi_i_skattamalinu/",
+      "title": "Róbert hyggst áfrýja dómi í skattamálinu",
+      "sum": "Róbert Wessman hefur ákveðið að áfrýja dómi Héraðsdóms Reykjavíkur í máli sínu gegn íslenska ríkinu. Dómurinn var kveðinn upp í morgun."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/01/robert_wessman_tapar_milljarda_skattamali/": {
+    "first_seen": "2026-12-02T06:56:11.304570+00:00",
+    "record": {
+      "id": "b19702a192",
+      "cat": "rikisfjarmal",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-01",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/01/robert_wessman_tapar_milljarda_skattamali/",
+      "title": "Róbert Wessman tapar milljarða skattamáli",
+      "sum": "Héraðsdómur Reykjavíkur sýknaði í dag íslenska ríkið af öllum kröfum athafnamannsins Róberts Wessman vegna endurákvörðunar opinberra gjalda hans fyrir gjaldárin 2015, 2016 og 2019."
+    }
+  },
+  "https://www.mbl.is/200milur/frettir/2026/12/01/samningur_undirritadur_um_kaup_a_bjarti/": {
+    "first_seen": "2026-12-02T06:56:11.304570+00:00",
+    "record": {
+      "id": "0863acf173",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-01",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/200milur/frettir/2026/12/01/samningur_undirritadur_um_kaup_a_bjarti/",
+      "title": "Samningur undirritaður um kaup á Bjarti",
+      "sum": "Samningur um kaup Síldarvinnslunnar á nýjum frystitogara sem fær nafnið Bjartur NK 121 var undirritaður í Istanbúl í Tyrklandi síðastliðinn föstudag. Nýi Bjartur verður stærsta fiskiskipið í eigu Íslendinga."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/01/hagkerfid_kolnar_hratt_og_krefjandi_vetur_fram_unda/": {
+    "first_seen": "2026-12-02T06:56:11.304570+00:00",
+    "record": {
+      "id": "ecaf1d9b55",
+      "cat": "hagvoxtur",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-01",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/01/hagkerfid_kolnar_hratt_og_krefjandi_vetur_fram_unda/",
+      "title": "Hagkerfið kólnar hratt og krefjandi vetur fram undan",
+      "sum": "Samkvæmt fyrsta mati Hagstofu Íslands, sem birt var í gær, dróst landsframleiðsla saman um 4,2% að raunvirði á þriðja ársfjórðungi 2026 miðað við sama tímabil í fyrra."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/01/samkeppniseftirlitid_kallar_eftir_urbotum_i_verdbre/": {
+    "first_seen": "2026-12-02T06:56:11.304570+00:00",
+    "record": {
+      "id": "b1dd8ae186",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-01",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/01/samkeppniseftirlitid_kallar_eftir_urbotum_i_verdbre/",
+      "title": "Samkeppniseftirlitið kallar eftir úrbótum í verðbréfaþjónustu",
+      "sum": "Í áliti sem Samkeppniseftirlitið birti í dag er mælst til þess við fjármála- og efnahagsráðherra að grípa til aðgerða til þess að ryðja úr vegi samkeppnishindrunum sem komið hafa í ljós á mörkuðum fyrir þjónustu verðbréfamiðstöðva."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/01/um_20_starfsmonnum_kynnisferda_sagt_upp/": {
+    "first_seen": "2026-12-02T06:56:11.304570+00:00",
+    "record": {
+      "id": "3c3d93a643",
+      "cat": "rikisfjarmal",
+      "impact": "mikil",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-01",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/01/um_20_starfsmonnum_kynnisferda_sagt_upp/",
+      "title": "Um 20 starfsmönnum Kynnisferða sagt upp",
+      "sum": "„Við höfum þurft að hagræða í rekstri. Það eru miklar kostnaðarhækkanir að demba á okkur eins og öðrum. Hækkun á kílómetragjaldi um tæp 40% á hópferðabíla,“ segir hann. Þá ríki óvissa um hvort hið umdeilda innviða- og náttúrugjald og virðisaukaskattur á baðlónin hafi áhrif á fjölda ferðamanna."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/01/atvinnuleysi_eykst_i_7_prosent/": {
+    "first_seen": "2026-12-02T06:56:11.304570+00:00",
+    "record": {
+      "id": "7311a7b1e9",
+      "cat": "vinnumarkadur",
+      "impact": "mikil",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-01",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/01/atvinnuleysi_eykst_i_7_prosent/",
+      "title": "Atvinnuleysi eykst í 7%",
+      "sum": "Í október var fjöldi atvinnulausra á aldrinum 16 til 74 ára 16.400, samkvæmt árstíðaleiðréttum niðurstöðum vinnumarkaðsrannsóknar Hagstofunnar."
+    }
+  },
+  "https://www.mbl.is/200milur/frettir/2026/12/01/samruni_edalfangs_og_phoenix_seafood_samthykktur/": {
+    "first_seen": "2026-12-02T06:56:11.304570+00:00",
+    "record": {
+      "id": "c4869cfe49",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-01",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/200milur/frettir/2026/12/01/samruni_edalfangs_og_phoenix_seafood_samthykktur/",
+      "title": "Samruni Eðalfangs og Phoenix Seafood samþykktur",
+      "sum": "Samkeppniseftirlitið hefur samþykkt samruna Eðalfangs ehf. og Phoenix Seafood ehf. og sameinast fyrirtækin formlega í dag."
+    }
+  },
+  "https://www.visir.is/g/20262971259d/sendiherrabustadur-breta-skemmdist-i-arasum-russa": {
+    "first_seen": "2026-12-02T06:56:11.304570+00:00",
+    "record": {
+      "id": "58008fc727",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-02",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262971259d/sendiherrabustadur-breta-skemmdist-i-arasum-russa",
+      "title": "Sendi­herra­bústaður Breta skemmdist í á­rásum Rússa",
+      "sum": "Andy Burnham forsætisráðherra Breta fordæmir það sem hann segir vera algjört virðingarleysi Rússa gagnvart friði en sendiherrabústaður Breta í Kænugarði skemmdist í umfangsmiklum árásum Rússa í gær. Að minnsta kosti fimm létust í árásunum."
+    }
+  },
+  "https://www.visir.is/g/20262971230d/warren-buffett-er-latinn": {
+    "first_seen": "2026-12-02T06:56:11.304570+00:00",
+    "record": {
+      "id": "ec2a6d8856",
+      "cat": "rikisfjarmal",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-01",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262971230d/warren-buffett-er-latinn",
+      "title": "Warren Buffett er látinn",
+      "sum": "Warren Buffett, auðjöfur og forsvarsmaður Berkshire Hathaway til langs tíma, er látinn. Hann var 96 ára gamall. Hann hafði í gegnum árin ítrekað kallað eftir því að auðjöfrar gæfu meira til samfélagsins gegnum skatta og góðgerðarmál og hét því að gefa 99 prósent auðæfa sinna."
+    }
+  },
+  "https://www.visir.is/g/20262971219d/versnandi-horfur-en-stefna-enn-a-mikinn-vidsnuning": {
+    "first_seen": "2026-12-02T06:56:11.304570+00:00",
+    "record": {
+      "id": "eed830b958",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-01",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262971219d/versnandi-horfur-en-stefna-enn-a-mikinn-vidsnuning",
+      "title": "Versnandi horfur en stefna enn á mikinn viðsnúning",
+      "sum": "Borgarstjórn Reykjavíkur samþykkti í kvöld nýja fjárhagsáætlun fyrir næsta ár og fimm ára áætlun fyrir 2027-2031. Fjárhagsáætlunin nýja gerir ráð fyrir 1,3 milljarða króna afgangi á rekstri A-hluta borgarinnar á næsta ári en á þessu ári stefnir í 6,6 milljarða halla."
+    }
+  },
+  "https://www.visir.is/g/20262971209d/askorun-til-rikisstjornarinnar-hofum-stadreyndirnar-fyrst-a-hreinu": {
+    "first_seen": "2026-12-02T06:56:11.304570+00:00",
+    "record": {
+      "id": "0bdf6c8fe7",
+      "cat": "rikisfjarmal",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-01",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262971209d/askorun-til-rikisstjornarinnar-hofum-stadreyndirnar-fyrst-a-hreinu",
+      "title": "Á­skorun til ríkis­stjórnarinnar - höfum stað­reyndirnar fyrst á hreinu",
+      "sum": "Gera verður þá lágmarkskröfu til ríkisstjórnarinnar, áður en ráðist er í frekari skattlagningu ferðaþjónustunnar, að fyrir liggi ítarleg og óháð kostnaðar- og ábatagreining á áhrifum komu erlendra ferðamanna á fjárhag hins opinbera."
+    }
+  },
+  "https://www.visir.is/g/20262970920d/uppgjorid-njardvik-stjarnan-97-78-islandsmeistararnir-med-langthradan-og-thaegilegan-sigur": {
+    "first_seen": "2026-12-02T06:56:11.304570+00:00",
+    "record": {
+      "id": "a2d65fe9dd",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-01",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262970920d/uppgjorid-njardvik-stjarnan-97-78-islandsmeistararnir-med-langthradan-og-thaegilegan-sigur",
+      "title": "Upp­gjörið: Njarðvík-Stjarnan 97-78| Ís­lands­meistararnir með langþráðan og þægi­legan sigur",
+      "sum": "Njarðvík komst aftur á sigurbraut í kvöld með sannfærandi nítján stiga sigri, 97-78, á Stjörnunni í Bónus deild kvenna í kvöld. Eftir að hafa tapað tveimur í röð mætti Njarðvík grimmar til leiks í kvöld. Stjarnan á móti tapaði sínum öðrum leik í röð."
+    }
+  },
+  "https://www.visir.is/g/20262971197d/njardvik-aftur-a-sigurbraut-aetla-ekki-ad-neita-thvi-thetta-var-personulegt-": {
+    "first_seen": "2026-12-02T06:56:11.304570+00:00",
+    "record": {
+      "id": "514bf30752",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-01",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262971197d/njardvik-aftur-a-sigurbraut-aetla-ekki-ad-neita-thvi-thetta-var-personulegt-",
+      "title": "Njarð­vík aftur á sigurbraut: „Ætla ekki að neita því, þetta var per­sónu­legt“",
+      "sum": "Njarðvík vann gríðarlega sannfærandi og öruggan sigur á Stjörnunni í Bónus deild kvenna í kvöld, 97-78. Brittany Dinkins átti frábæran leik fyrir Njarðvík og hún ræddi við vísi eftir leik."
+    }
+  },
+  "https://www.visir.is/g/20262970834d/sedlabankinn-med-mjog-mikid-svigrum": {
+    "first_seen": "2026-12-02T06:56:11.304570+00:00",
+    "record": {
+      "id": "20458b18bb",
+      "cat": "vextir",
+      "impact": "kerfis",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-01",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262970834d/sedlabankinn-med-mjog-mikid-svigrum",
+      "title": "Seðla­bankinn með mjög mikið svigrúm",
+      "sum": "Atvinnuleysi eykst á milli mánaða og mældist sjö prósent í október. Þá misstu sjötíu og átta vinnuna í hópuppsögnum í nóvember. Fjármálaráðherra segir vaxandi atvinnuleysi viðbúið vegna aðhaldssamrar peningastefnu. Svigrúm Seðlabanka Íslands til þess að draga úr aðhaldinu sé hins vegar orðið mjög mikið."
+    }
+  },
+  "https://www.visir.is/g/20262971077d/eyjolfur-i-faedingarorlof-og-ragnar-thor-hleypur-i-skardid": {
+    "first_seen": "2026-12-02T06:56:11.304570+00:00",
+    "record": {
+      "id": "92bcd458a0",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-01",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262971077d/eyjolfur-i-faedingarorlof-og-ragnar-thor-hleypur-i-skardid",
+      "title": "Eyjólfur í fæðingar­or­lof og Ragnar Þór hleypur í skarðið",
+      "sum": "Eyjólfur Ármannsson innviðaráðherra fer í tímabundið leyfi vegna fæðingarorlofs frá og með morgundeginum, 2. desember. Gert er ráð fyrir að Eyjólfur snúi aftur úr leyfi í janúar."
+    }
+  },
+  "https://hagstofa.is/utgafur/frettasafn/vinnumarkadur/vinnumarkadurinn-i-oktober-2026/": {
+    "first_seen": "2026-12-02T06:56:11.304570+00:00",
+    "record": {
+      "id": "b5286bf738",
+      "cat": "vinnumarkadur",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-02",
+      "src": "Hagstofan",
+      "url": "https://hagstofa.is/utgafur/frettasafn/vinnumarkadur/vinnumarkadurinn-i-oktober-2026/",
+      "title": "Atvinnuleysi 7% Ã­ oktÃ³ber 2026",
+      "sum": ""
     }
   }
 }
