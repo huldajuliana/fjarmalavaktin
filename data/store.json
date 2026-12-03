@@ -18502,7 +18502,7 @@
       "impact": "nokkur",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "src": "Hagstofan",
       "url": "https://hagstofa.is/utgafur/frettasafn/fyrirtaeki/rekstrar-og-efnahagsyfirlit-2025/",
       "title": "Afkoma fyrirtÃ¦kja nÃ¦r Ã³breytt Ã¡riÃ° 2025",
@@ -21712,7 +21712,7 @@
       "impact": "kerfis",
       "dir": "up",
       "constr": false,
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/arion-banki-breytir-voextum-overdtryggdra-ibudalana-med-fasta-vexti-2026-11-20",
       "title": "Arion banki breyt­ir vöxtum óverðtryggðra íbúðalána með fasta vexti",
@@ -21727,7 +21727,7 @@
       "impact": "nokkur",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/arion-banki-radgjafi-vid-soelu-fjardarkaupa",
       "title": "Arion banki ráðgjafi við sölu Fjarðarkaupa",
@@ -23842,7 +23842,7 @@
       "impact": "mikil",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "src": "Hagstofan",
       "url": "https://hagstofa.is/utgafur/frettasafn/vinnumarkadur/vinnumarkadurinn-i-oktober-2026/",
       "title": "Atvinnuleysi 7% Ã­ oktÃ³ber",
@@ -24117,6 +24117,141 @@
       "url": "https://www.visir.is/g/20262971185d/ad-sja-ekki-tekjuskoginn-fyrir-alagstrjanum",
       "title": "Að sjá ekki tekjuskóginn fyrir álagstrjánum",
       "sum": "Nýlega var lagt fram á þingi frumvarp atvinnuvegaráðherra um innviðagjald á Gullna hringnum. Þessi skattlagning á að skila um 6-7 milljörðum á ári og helsti rökstuðningur málsins gengur út á að það sé sanngjarnt að rukka fyrir afnot af auðlindum þjóðarinnar."
+    }
+  },
+  "https://asi.is/bonus-med-laegsta-verdid-a-jolabokum-en-netto-fylgir-fast-a-eftir/": {
+    "first_seen": "2026-12-03T11:38:25.443471+00:00",
+    "record": {
+      "id": "4a8451e281",
+      "cat": "verdbolga",
+      "impact": "kerfis",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-03",
+      "src": "ASÍ",
+      "url": "https://asi.is/bonus-med-laegsta-verdid-a-jolabokum-en-netto-fylgir-fast-a-eftir/",
+      "title": "Bónus með lægsta verðið á jólabókum en Nettó fylgir fast á eftir",
+      "sum": "Algengt er að 840–2.521 krónu muni á verði jólabóka samkvæmt nýrri úttekt Verðlagseftirlits ASÍ. Verð á jólabókum var lægst í Bónus af þeim verslunum sem verðlagseftirlitið heimsótti."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/03/verulegt_svigrum_sedlabankans/": {
+    "first_seen": "2026-12-03T11:38:25.443471+00:00",
+    "record": {
+      "id": "28ef262d69",
+      "cat": "verdbolga",
+      "impact": "kerfis",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-03",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/03/verulegt_svigrum_sedlabankans/",
+      "title": "Verulegt svigrúm Seðlabankans",
+      "sum": "„Auðvitað fer það eftir verðbólguþróun. Seðlabankinn sjálfur hefur sagt að hann vilji halda raunvöxtum í kringum 3%,“ segir Daði Már."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/02/blaa_lonid_laekkad_um_17_prosent_markadurinn_akvard/": {
+    "first_seen": "2026-12-03T11:38:25.443471+00:00",
+    "record": {
+      "id": "2dde4e3727",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "down",
+      "constr": false,
+      "date": "2026-12-02",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/02/blaa_lonid_laekkad_um_17_prosent_markadurinn_akvard/",
+      "title": "Bláa lónið lækkað um 17%: „Markaðurinn ákvarðar verðið“",
+      "sum": "Hlutabréf í Bláa lóninu hafa lækkað um 17,2% frá útboði félagsins. Útboðsgengið var 95 krónur á hlut en gengið stendur nú í 78,70 krónum."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/02/eg_myndi_audvitad_bara_fagna_slikri_uttekt/": {
+    "first_seen": "2026-12-03T11:38:25.443471+00:00",
+    "record": {
+      "id": "8f296d00e5",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-02",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/02/eg_myndi_audvitad_bara_fagna_slikri_uttekt/",
+      "title": "„Ég myndi auðvitað bara fagna slíkri úttekt“",
+      "sum": "Daði Már Kristófersson, fjármála- og efnaghagsráðherra, segir að hann myndi fagna því ef Ríkisendurskoðun yrði falið að gera úttekt á fyrirkomulagi stjórnarhátta og eigendastýringar Landsvirkjunar."
+    }
+  },
+  "https://www.visir.is/g/20262972022d/banaslys-a-sjo-i-gaer-og-vidtaek-netbilun-i-morgun": {
+    "first_seen": "2026-12-03T11:38:25.443471+00:00",
+    "record": {
+      "id": "e6e42b50fd",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-03",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262972022d/banaslys-a-sjo-i-gaer-og-vidtaek-netbilun-i-morgun",
+      "title": "Bana­slys á sjó í gær og víð­tæk netbilun í morgun",
+      "sum": "Í hádegisfréttum fjöllum við um banaslys sem varð um borð í fiskiskipi í gærkvöldi."
+    }
+  },
+  "https://www.visir.is/g/20262971958d/segir-blaskogabyggd-ekki-eiga-gullfoss-geysi-og-thingvelli": {
+    "first_seen": "2026-12-03T11:38:25.443471+00:00",
+    "record": {
+      "id": "950f31de0b",
+      "cat": "vextir",
+      "impact": "kerfis",
+      "dir": "down",
+      "constr": false,
+      "date": "2026-12-03",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262971958d/segir-blaskogabyggd-ekki-eiga-gullfoss-geysi-og-thingvelli",
+      "title": "Segir Bláskógabyggð ekki eiga Gull­foss, Geysi og Þing­velli",
+      "sum": "Forsætisráðherra segir að svigrúm Seðlabankans sé sannarlega til staðar til þess að hefja vaxtalækkunarferli. Hún segir af og frá að svokallaður náttúrupassi feli í sér sérstakan skatt fyrir Bláskógabyggð, ferðamannastaðir séu í eigu þjóðarinnar."
+    }
+  },
+  "https://www.visir.is/g/20262971915d/nu-reynir-a-yfirlysingarnar": {
+    "first_seen": "2026-12-03T11:38:25.443471+00:00",
+    "record": {
+      "id": "841528b6c8",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-03",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262971915d/nu-reynir-a-yfirlysingarnar",
+      "title": "Nú reynir á yfir­lýsingarnar",
+      "sum": "Eitt af því sem vakti athygli mína þegar ég fylgdist með störfum bæjarstjórnar Hafnarfjarðar á síðasta kjörtímabili var hversu lítill málefnalegur ágreiningur virtist vera á milli flokkanna sem þar voru."
+    }
+  },
+  "https://www.visir.is/g/20262971300d/landslidid-med-skotuveislu-a-thorlaksmessu": {
+    "first_seen": "2026-12-03T11:38:25.443471+00:00",
+    "record": {
+      "id": "6d66ded00f",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-03",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262971300d/landslidid-med-skotuveislu-a-thorlaksmessu",
+      "title": "Lands­liðið með skötuveislu á Þor­láks­messu",
+      "sum": "Það verður sannkölluð hátíðarstemning á Sjálandi í Garðabæ á Þorláksmessu þegar hin árlega skötuveisla staðarins fer fram. Það er landslið Múlakaffis í veisluþjónustu undir stjórn listakokkanna Eyþórs Rúnarssonar og Ísaks Arons Jóhannssonar, fyrirliða íslenska kokkalandsliðsins, sem sér um veitingarnar og því óhætt að …"
+    }
+  },
+  "https://www.visir.is/g/20262971757d/ertu-ad-kveikja-": {
+    "first_seen": "2026-12-03T11:38:25.443471+00:00",
+    "record": {
+      "id": "6630a6cedf",
+      "cat": "vinnumarkadur",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-03",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262971757d/ertu-ad-kveikja-",
+      "title": "Ertu að kveikja?",
+      "sum": "Ef maður kemst sjálfur inn, er auðvelt að halda öll séu velkomin. Hafi maður aldrei þurft að berjast fyrir því að ganga í þann skóla sem maður kýs eða komast inn á vinnumarkaðinn er auðvelt að halda að öll hafi sömu tækifæri."
     }
   }
 }
