@@ -18502,7 +18502,7 @@
       "impact": "nokkur",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "src": "Hagstofan",
       "url": "https://hagstofa.is/utgafur/frettasafn/fyrirtaeki/rekstrar-og-efnahagsyfirlit-2025/",
       "title": "Afkoma fyrirtÃ¦kja nÃ¦r Ã³breytt Ã¡riÃ° 2025",
@@ -21712,7 +21712,7 @@
       "impact": "kerfis",
       "dir": "up",
       "constr": false,
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/arion-banki-breytir-voextum-overdtryggdra-ibudalana-med-fasta-vexti-2026-11-20",
       "title": "Arion banki breyt­ir vöxtum óverðtryggðra íbúðalána með fasta vexti",
@@ -21727,7 +21727,7 @@
       "impact": "nokkur",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/arion-banki-radgjafi-vid-soelu-fjardarkaupa",
       "title": "Arion banki ráðgjafi við sölu Fjarðarkaupa",
@@ -23842,7 +23842,7 @@
       "impact": "mikil",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "src": "Hagstofan",
       "url": "https://hagstofa.is/utgafur/frettasafn/vinnumarkadur/vinnumarkadurinn-i-oktober-2026/",
       "title": "Atvinnuleysi 7% Ã­ oktÃ³ber",
@@ -24372,6 +24372,201 @@
       "url": "https://www.visir.is/g/20262972009d/-ollum-brogdum-beitt-og-telja-stefna-i-65-milljarda-fjarlagahalla-a-naesta-ari",
       "title": "„Öllum brögðum beitt“ og telja stefna í 65 milljarða fjár­laga­halla á næsta ári",
       "sum": "Útlit er fyrir að afkoma ríkissjóðs á næsta ári verði meira en 70 milljörðum króna lakari en uppfærðar forsendur fjárlagafrumvarpsins gera ráð fyrir, samkvæmt nýrri greiningu Acro."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/04/adhaldid_gaeti_aukist_thott_styrivextir_standi_i_st/": {
+    "first_seen": "2026-12-04T10:53:15.067695+00:00",
+    "record": {
+      "id": "a44260c01f",
+      "cat": "vextir",
+      "impact": "kerfis",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-04",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/04/adhaldid_gaeti_aukist_thott_styrivextir_standi_i_st/",
+      "title": "Aðhaldið gæti aukist þótt stýrivextir standi í stað",
+      "sum": "Peningastefnunefnd Seðlabanka Íslands ræddi á nóvemberfundi sínum að aðhald peningastefnunnar gæti aukist á næstu misserum þótt stýrivextir héldust óbreyttir."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/04/kristrun_thad_thurfti_ad_kaela_kerfid/": {
+    "first_seen": "2026-12-04T10:53:15.067695+00:00",
+    "record": {
+      "id": "a6e2f99ab0",
+      "cat": "vextir",
+      "impact": "kerfis",
+      "dir": "down",
+      "constr": false,
+      "date": "2026-12-04",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/04/kristrun_thad_thurfti_ad_kaela_kerfid/",
+      "title": "Kristrún: Það þurfti „að kæla kerfið“",
+      "sum": "Kristrún Frostadóttir forsætisráðherra segir að kæla hafi þurft hagkerfið til að skapa skilyrði fyrir lægri vöxtum og minni verðbólgu."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/03/einskiptislidir_vega_thungt_i_38_milljarda_haekkun/": {
+    "first_seen": "2026-12-04T10:53:15.067695+00:00",
+    "record": {
+      "id": "3bfdb885fc",
+      "cat": "rikisfjarmal",
+      "impact": "mikil",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-03",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/03/einskiptislidir_vega_thungt_i_38_milljarda_haekkun/",
+      "title": "Einskiptisliðir vega þungt í 38 milljarða hækkun",
+      "sum": "Einskiptisliðir skýra meginhluta þeirrar 38,3 milljarða króna hækkunar sem varð á álögðum tekjuskatti lögaðila milli ára. Í tekjuáætlun ríkisins er því gert ráð fyrir að álagður tekjuskattur lögaðila verði lægri á næsta ári."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/03/fa_vilyrdi_fyrir_1_9_milljarda_styrk_fra_esb/": {
+    "first_seen": "2026-12-04T10:53:15.067695+00:00",
+    "record": {
+      "id": "009486e7fb",
+      "cat": "hagvoxtur",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-03",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/03/fa_vilyrdi_fyrir_1_9_milljarda_styrk_fra_esb/",
+      "title": "Fá vilyrði fyrir 1,9 milljarða styrk frá ESB",
+      "sum": "Sextán íslenskir aðilar hafa fengið vilyrði fyrir 13,6 milljóna evra styrk, jafnvirði um 1,9 milljarða króna, úr umhverfis- og loftslagsáætlun Evrópusambandsins til að efla hringrásarhagkerfið á Íslandi."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/03/ofremdarastand_i_byggingaridnadi/": {
+    "first_seen": "2026-12-04T10:53:15.067695+00:00",
+    "record": {
+      "id": "019f5b9bf3",
+      "cat": "husnaedi",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": true,
+      "date": "2026-12-03",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/03/ofremdarastand_i_byggingaridnadi/",
+      "title": "„Ófremdarástand“ í byggingariðnaði",
+      "sum": "Þorvaldur Gissurarson, forstjóri ÞG Verks, segir útlit fyrir erfiðan vetur á íbúðamarkaði."
+    }
+  },
+  "https://www.visir.is/g/20262972525d/alvotech-faer-leyfi-og-gengid-tekur-kipp": {
+    "first_seen": "2026-12-04T10:53:15.067695+00:00",
+    "record": {
+      "id": "94eda48359",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-04",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262972525d/alvotech-faer-leyfi-og-gengid-tekur-kipp",
+      "title": "Alvotech fær leyfi og gengið tekur kipp",
+      "sum": "Alvotech tilkynnti í morgun að félagið hefði fengið markaðsleyfi í Bandaríkjunum fyrir hliðstæðu við augnlyfið Eylea. Gengi hlutabréfa í félaginu hefur hækkað um rúmlega 11 prósent í kjölfar tilkynningarinnar."
+    }
+  },
+  "https://www.visir.is/g/20262972506d/var-merktur-fyrir-mistok": {
+    "first_seen": "2026-12-04T10:53:15.067695+00:00",
+    "record": {
+      "id": "65229cdf23",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-04",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262972506d/var-merktur-fyrir-mistok",
+      "title": "Var merktur fyrir mis­tök",
+      "sum": "Hjólastígurinn við Heklureit á Laugavegi var merktur fyrir mistök, að því er fram kemur í svari Reykjavíkurborgar við fyrirspurn Samfylkingarinnar. Þegar ljósmyndara fréttastofu bar að garði í gær var búið að fræsa hjólamerkingarnar af malbikinu."
+    }
+  },
+  "https://www.visir.is/g/20262972499d/taemdi-sinn-helsta-sjod-fyrir-kosningarnar-sem-topudust": {
+    "first_seen": "2026-12-04T10:53:15.067695+00:00",
+    "record": {
+      "id": "24d16f9fcd",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-04",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262972499d/taemdi-sinn-helsta-sjod-fyrir-kosningarnar-sem-topudust",
+      "title": "Tæmdi sinn helsta sjóð fyrir kosningarnar sem töpuðust",
+      "sum": "Donald Trump Bandaríkjaforseti svo gott sem tæmdi sinn helsta pólitíska sjóð fyrir þingkosningarnar í síðasta mánuði. Pólitísk aðgerðanefnd hans, MAGA Inc., varði í heildina um 471 milljón dala í stuðning við frambjóðendur Repúblikanaflokksins sem í flestum tilfellum töpuðu kosningum sínum."
+    }
+  },
+  "https://www.visir.is/g/20262972441d/i-sjokki-eftir-atvik-a-em-eg-vard-sma-hraedd-": {
+    "first_seen": "2026-12-04T10:53:15.067695+00:00",
+    "record": {
+      "id": "c881895618",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-04",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262972441d/i-sjokki-eftir-atvik-a-em-eg-vard-sma-hraedd-",
+      "title": "Í sjokki eftir at­vik á EM: „Ég varð smá hrædd“",
+      "sum": "Leikmenn spænska og danska landsliðsins í handbolta urðu fyrir sjokki þegar keðja féll til jarðar á meðan á leik liðanna á EM kvenna stóð í gær."
+    }
+  },
+  "https://www.visir.is/g/20262971526d/ognvaenlegur-frystiklefi-vard-kveikjan-ad-nyrri-skaldsogu": {
+    "first_seen": "2026-12-04T10:53:15.067695+00:00",
+    "record": {
+      "id": "efa1a87d75",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-04",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262971526d/ognvaenlegur-frystiklefi-vard-kveikjan-ad-nyrri-skaldsogu",
+      "title": "Ógn­væn­legur frysti­klefi varð kveikjan að nýrri skáld­sögu",
+      "sum": "Ógnvænlegur frystiklefi í kjallara í vesturbæ Reykjavíkur og áhyggjur af þeim veruleika sem blasir við ungu fólki í dag urðu kveikjan að nýjustu skáldsögu Margrétar Tryggvadóttur, Krossgötum."
+    }
+  },
+  "https://www.visir.is/g/20262972428d/raforkudrifin-verdmaetaskopun-a-traustum-grunni": {
+    "first_seen": "2026-12-04T10:53:15.067695+00:00",
+    "record": {
+      "id": "8dcebf9003",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-04",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262972428d/raforkudrifin-verdmaetaskopun-a-traustum-grunni",
+      "title": "Raf­orku­drifin verðmæta­sköpun á traustum grunni",
+      "sum": "Raforkukerfið er burðarás í íslensku efnahagslífi. Nú vex eftirspurn eftir rafmagni hraðar en flutningskerfið ræður við. Við þurfum því að byggja hraðar, forgangsraða skýrar og vinna betur saman."
+    }
+  },
+  "https://www.visir.is/g/20262972448d/tekist-a-um-bokun-35": {
+    "first_seen": "2026-12-04T10:53:15.067695+00:00",
+    "record": {
+      "id": "e2a1fbf0ee",
+      "cat": "rikisfjarmal",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-04",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262972448d/tekist-a-um-bokun-35",
+      "title": "Tekist á um bókun 35",
+      "sum": "Þingfundur á Alþingi stóð fram til klukkan hálfeitt í nótt þar sem þingmenn tókust á um hitamálið Bókun 35."
+    }
+  },
+  "https://www.visir.is/g/20262972209d/leikmenn-krefjast-thess-ad-fa-atkvaedisrett-i-fifa-radinu": {
+    "first_seen": "2026-12-04T10:53:15.067695+00:00",
+    "record": {
+      "id": "9a6c5343e0",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-04",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262972209d/leikmenn-krefjast-thess-ad-fa-atkvaedisrett-i-fifa-radinu",
+      "title": "Leik­menn krefjast þess að fá at­kvæðis­rétt í FIFA-ráðinu",
+      "sum": "Yfir fjörutíu núverandi og fyrrverandi knattspyrnumenn hafa krafist þess að leikmenn fái að hafa áhrif á ákvarðanatöku hjá Alþjóðaknattspyrnusambandinu, FIFA."
     }
   }
 }
