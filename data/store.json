@@ -24913,5 +24913,20 @@
       "title": "Ekki vera Grýla í um­ferðinni",
       "sum": "Nú þegar aðventan er gengin í garð og jólaumferðin eykst, keppist fólk við að sinna jólainnkaupum. Á sama tíma stendur hreyfihamlað fólk frammi fyrir hindrunum sem aðrir þurfa sjaldnast að velta fyrir sér."
     }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/04/skattheimta_dregur_thrott_ur_ferdathjonustu/": {
+    "first_seen": "2026-12-04T21:45:43.245643+00:00",
+    "record": {
+      "id": "3bd2e580b9",
+      "cat": "rikisfjarmal",
+      "impact": "mikil",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-04",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/04/skattheimta_dregur_thrott_ur_ferdathjonustu/",
+      "title": "Skattheimta dregur þrótt úr ferðaþjónustu",
+      "sum": "Ferðamönnum hefur fjölgað mun hægar á Íslandi en í Noregi og Finnlandi."
+    }
   }
 }
