@@ -24568,5 +24568,350 @@
       "title": "Leik­menn krefjast þess að fá at­kvæðis­rétt í FIFA-ráðinu",
       "sum": "Yfir fjörutíu núverandi og fyrrverandi knattspyrnumenn hafa krafist þess að leikmenn fái að hafa áhrif á ákvarðanatöku hjá Alþjóðaknattspyrnusambandinu, FIFA."
     }
+  },
+  "https://asi.is/alyktun-midstjornar-asi-um-efnahagsmal-og-stefnu-i-rikisfjarmalum/": {
+    "first_seen": "2026-12-04T18:00:01.029324+00:00",
+    "record": {
+      "id": "c328b8fe60",
+      "cat": "vinnumarkadur",
+      "impact": "kerfis",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-04",
+      "src": "ASÍ",
+      "url": "https://asi.is/alyktun-midstjornar-asi-um-efnahagsmal-og-stefnu-i-rikisfjarmalum/",
+      "title": "Ályktun miðstjórnar ASÍ um efnahagsmál og stefnu í ríkisfjármálum",
+      "sum": "Miðstjórn Alþýðusambands Íslands lýsir yfir þungum áhyggjum af þeirri stöðu sem við blasir í efnahagsmálum og á vinnumarkaði. Miðstjórn telur þá ofuráherslu sem ríkisstjórnin leggur á hallalaus fjárlög varhugaverða við núverandi aðstæður í efnahagslífinu og hættu á að viðbrögð ríkisstjórnarinnar geti orðið til þess að …"
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/04/raduneytid_synjar_nefnd_um_gogn_um_bankaskattinn/": {
+    "first_seen": "2026-12-04T18:00:01.029324+00:00",
+    "record": {
+      "id": "4d77a5bee8",
+      "cat": "rikisfjarmal",
+      "impact": "mikil",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-04",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/04/raduneytid_synjar_nefnd_um_gogn_um_bankaskattinn/",
+      "title": "Ráðuneytið synjar nefnd um gögn um bankaskattinn",
+      "sum": "Fjármála- og efnahagsráðuneytið hefur synjað stjórnskipunar- og eftirlitsnefnd Alþingis um aðgang að gögnum sem voru útbúin fyrir ráðherrafundi við undirbúning hækkunar bankaskattsins."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/04/sveitarfelog_fai_staerri_hlut_skatttekna_af_orkuman/": {
+    "first_seen": "2026-12-04T18:00:01.029324+00:00",
+    "record": {
+      "id": "23c98eda79",
+      "cat": "rikisfjarmal",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-04",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/04/sveitarfelog_fai_staerri_hlut_skatttekna_af_orkuman/",
+      "title": "Sveitarfélög fái stærri hlut skatttekna af orkumannvirkjum",
+      "sum": "Þetta kemur fram í tilkynningu frá Stjórnarráði Íslands."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/04/kopavogsbaer_tapar_mali_um_milljarda_lodauthlutun/": {
+    "first_seen": "2026-12-04T18:00:01.029324+00:00",
+    "record": {
+      "id": "ab73376aa1",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-04",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/04/kopavogsbaer_tapar_mali_um_milljarda_lodauthlutun/",
+      "title": "Kópavogsbær tapar máli um milljarða lóðaúthlutun",
+      "sum": "Héraðsdómur Reykjavíkur hafnaði í gær kröfu Kópavogsbæjar um ógildingu úrskurðar innviðaráðuneytisins þar sem úthlutun sex byggingarlóða við Roðahvarf í Vatnsendahvarfi var felld úr gildi."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/04/lysa_yfir_thungum_ahyggjum_af_efnahagsmalum/": {
+    "first_seen": "2026-12-04T18:00:01.029324+00:00",
+    "record": {
+      "id": "90ce4139d7",
+      "cat": "vinnumarkadur",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-04",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/04/lysa_yfir_thungum_ahyggjum_af_efnahagsmalum/",
+      "title": "Lýsa yfir þungum áhyggjum af efnahagsmálum",
+      "sum": "Miðstjórn Alþýðusambands Íslands lýsir yfir þungum áhyggjum af þeirri stöðu sem við blasir í efnahagsmálum og á vinnumarkaði."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/04/vara_vid_sameiningu_eftirlitsstofnana/": {
+    "first_seen": "2026-12-04T18:00:01.029324+00:00",
+    "record": {
+      "id": "9f1dc14f43",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-04",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/04/vara_vid_sameiningu_eftirlitsstofnana/",
+      "title": "Vara við sameiningu eftirlitsstofnana",
+      "sum": "Samkeppniseftirlitið varar eindregið við áformum stjórnvalda um sameiningu eftirlitsins, Neytendastofu og fleiri stofnana í nýja Viðskiptastofnun. Gangi áformin eftir muni þau veikja samkeppniseftirlit og þar með samkeppni á Íslandi, almenningi og atvinnulífi til tjóns."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/04/visar_gagnryninni_til_fodurhusanna/": {
+    "first_seen": "2026-12-04T18:00:01.029324+00:00",
+    "record": {
+      "id": "e99ed4fda2",
+      "cat": "rikisfjarmal",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-04",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/04/visar_gagnryninni_til_fodurhusanna/",
+      "title": "Vísar gagnrýninni til föðurhúsanna",
+      "sum": "Daði Már Kristófersson fjármála- og efnahagsráðherra vísar á bug gagnrýni sérfræðinga Acro verðbréfa á fjárlagafrumvarp næsta árs og segir spá þeirra um 65 milljarða króna halla á rekstri ríkissjóðs úr lausu lofti gripna."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/04/greip_inn_i_eitt_af_43_samrunamalum/": {
+    "first_seen": "2026-12-04T18:00:01.029324+00:00",
+    "record": {
+      "id": "752240b889",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-04",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/04/greip_inn_i_eitt_af_43_samrunamalum/",
+      "title": "Greip inn í eitt af 43 samrunamálum",
+      "sum": "Samkeppniseftirlitið greip inn í eitt af 43 samrunamálum sem komu til meðferðar árið 2025. Því máli lauk með ógildingu samrunans."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/04/teikn_eru_a_lofti_i_atvinnuleysinu/": {
+    "first_seen": "2026-12-04T18:00:01.029324+00:00",
+    "record": {
+      "id": "75164bd6d5",
+      "cat": "vinnumarkadur",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-04",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/04/teikn_eru_a_lofti_i_atvinnuleysinu/",
+      "title": "Teikn eru á lofti í atvinnuleysinu",
+      "sum": "Sagan bendi enda til þess að atvinnuleysi sé aðeins eftir á í hagsveiflunni."
+    }
+  },
+  "https://www.mbl.is/bill/frettir/2026/12/04/gm_geldur_fyrir_ad_hafa_selt_akstursgogn/": {
+    "first_seen": "2026-12-04T18:00:01.029324+00:00",
+    "record": {
+      "id": "e9e4b6575f",
+      "cat": "gengi",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-04",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/bill/frettir/2026/12/04/gm_geldur_fyrir_ad_hafa_selt_akstursgogn/",
+      "title": "GM geldur fyrir að hafa selt akstursgögn",
+      "sum": "Bandaríski bílaframleiðandinn General Motors (GM) hefur samþykkt að greiða 220 milljónir bandaríkjadala til að ljúka deilu við yfirvöld í Bandaríkjunum vegna sölu á persónulegum akstursgögnum bíleigenda"
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/04/bedid_eftir_utspili_rikisstjornar/": {
+    "first_seen": "2026-12-04T18:00:01.029324+00:00",
+    "record": {
+      "id": "ee7b70f199",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-04",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/04/bedid_eftir_utspili_rikisstjornar/",
+      "title": "Beðið eftir útspili ríkisstjórnar",
+      "sum": "Enginn fundur hefur enn verið boðaður í fjárlaganefnd til að ræða fjárlagafrumvarpið fyrir 2. umræðu í þinginu. Enginn fundur hefur verið haldinn í yfir viku."
+    }
+  },
+  "https://www.visir.is/g/20262972840d/-leyfum-folki-ad-heyra-samtolin-ur-var-herberginu-": {
+    "first_seen": "2026-12-04T18:00:01.029324+00:00",
+    "record": {
+      "id": "812a15938c",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-04",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262972840d/-leyfum-folki-ad-heyra-samtolin-ur-var-herberginu-",
+      "title": "„Leyfum fólki að heyra sam­tölin úr VAR-herberginu“",
+      "sum": "Enzo Maresca, knattspyrnustjóri Manchester City, vill að almenningur fái að heyra samtöl dómara þegar VAR-ákvarðanir eru teknar eftir umdeilt jafntefli Manchester City og Arsenal á dögunum."
+    }
+  },
+  "https://www.visir.is/g/20262972896d/a-almenningur-ad-thurfa-ad-fara-i-mal-": {
+    "first_seen": "2026-12-04T18:00:01.029324+00:00",
+    "record": {
+      "id": "d513d68fea",
+      "cat": "rikisfjarmal",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-04",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262972896d/a-almenningur-ad-thurfa-ad-fara-i-mal-",
+      "title": "Á al­menningur að þurfa að fara í mál?",
+      "sum": "Þótt ótrúlegt megi virðast þessa dagana var tíðin sú að Sjálfstæðisflokkurinn lagði mikla áherslu á að koma bókun 35 til afgreiðslu á Alþingi. Það var jú þáverandi utanríkisráðherra og varaformaður Sjálfstæðisflokksins sem lagði frumvarpið fyrst fram árið 2023."
+    }
+  },
+  "https://www.visir.is/g/20262972774d/aflystu-kaupmannahafnarflugi-vegna-ahafnaskorts": {
+    "first_seen": "2026-12-04T18:00:01.029324+00:00",
+    "record": {
+      "id": "4d8c3f72a1",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-04",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262972774d/aflystu-kaupmannahafnarflugi-vegna-ahafnaskorts",
+      "title": "Aflýstu Kaup­manna­hafnar­flugi vegna áhafna­skorts",
+      "sum": "Icelandair aflýsti flugi til Kaupmannahafnar í dag vegna áhafnaskorts og þurfti að seinka flugi félagsins til Dublin um tæpar sjö klukkustundir í dag af sömu ástæðu. Þá varð seinkun á öðru flugi til Kaupmannahafnar í vikunni sökum áhafnaskorts að sögn upplýsingafulltrúa félagsins."
+    }
+  },
+  "https://www.visir.is/g/20262970353d/ljuflestrardrottningin-leitar-austur-a-firdi": {
+    "first_seen": "2026-12-04T18:00:01.029324+00:00",
+    "record": {
+      "id": "1de83b684b",
+      "cat": "verdbolga",
+      "impact": "kerfis",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-04",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262970353d/ljuflestrardrottningin-leitar-austur-a-firdi",
+      "title": "Ljúflestrardrottningin leitar austur á firði",
+      "sum": "„Sjálf leita ég í jákvæðar og ljúfar sögur þegar fréttatíminn þyngist, eins og til að fá mótefni gegn áhyggjum af heimsmálum og verðbólgutölum,“ segir hafnfirski rithöfundurinn Ása Marin."
+    }
+  },
+  "https://www.visir.is/g/20262972730d/skoda-ad-skipta-ut-kronu-fyrir-evru": {
+    "first_seen": "2026-12-04T18:00:01.029324+00:00",
+    "record": {
+      "id": "6423436da6",
+      "cat": "gengi",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-04",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262972730d/skoda-ad-skipta-ut-kronu-fyrir-evru",
+      "title": "Skoða að skipta út krónu fyrir evru",
+      "sum": "Ný ríkisstjórn Ulfs Kristersson í Svíþjóð ætlar að kanna aftur kosti og galla þess að taka upp evru í stað sænsku krónunnar. Svíar höfnuðu að ganga í evrusvæðið í þjóðaratkvæðagreiðslu fyrir rúmlega tveimur áratugum."
+    }
+  },
+  "https://www.visir.is/g/20262972734d/hlollabatar-gjaldthrota": {
+    "first_seen": "2026-12-04T18:00:01.029324+00:00",
+    "record": {
+      "id": "6135892b5a",
+      "cat": "gjaldthrot",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-04",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262972734d/hlollabatar-gjaldthrota",
+      "title": "Hlöllabátar gjald­þrota",
+      "sum": "Hlöllabátar ehf., félagið sem rak samnefndan skyndibitastað á Höfða í Reykjavík, hefur verið tekið til gjaldþrotaskipta. Aðrir veitingastaðir undir merkjum Hlöllabáta eru reknir af ótengdum félögum."
+    }
+  },
+  "https://www.visir.is/g/20262971583d/guddomlegt-utsyni-yfir-nauti-og-bernaise": {
+    "first_seen": "2026-12-04T18:00:01.029324+00:00",
+    "record": {
+      "id": "a3a2e18a8e",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-04",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262971583d/guddomlegt-utsyni-yfir-nauti-og-bernaise",
+      "title": "Guð­dóm­legt út­sýni yfir nauti og bernaise",
+      "sum": "Rif í hjarta Hafnarfjarðar er fjölskyldustaður þar sem rifin og Olsen-gljáinn hafa slegið í gegn. Ævar Olsen, vertinn á staðnum, leggur áherslu á fjölbreyttan matseðil og að allir finni eitthvað við sitt hæfi. Fyrir jólin verður boðið upp á naut og bernaise með jólalegu salati."
+    }
+  },
+  "https://www.visir.is/g/20262972697d/samkeppniseftirlitid-leggst-gegn-eigin-samruna": {
+    "first_seen": "2026-12-04T18:00:01.029324+00:00",
+    "record": {
+      "id": "e0fd15898d",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-04",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262972697d/samkeppniseftirlitid-leggst-gegn-eigin-samruna",
+      "title": "Samkeppniseftirlitið leggst gegn eigin sam­runa",
+      "sum": "Samkeppniseftirlitið mótmælir áformum atvinnuvegaráðherra um að sameina Samkeppniseftirlitið, Neytendastofu og fleiri stofnanir undir hatti Viðskiptastofnunar."
+    }
+  },
+  "https://www.visir.is/g/20262972610d/kraftaverki-likast-ad-talstodin-hafi-drifid-erum-vid-virkilega-ad-heyra-i-handstod-": {
+    "first_seen": "2026-12-04T18:00:01.029324+00:00",
+    "record": {
+      "id": "11953ac7c9",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-04",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262972610d/kraftaverki-likast-ad-talstodin-hafi-drifid-erum-vid-virkilega-ad-heyra-i-handstod-",
+      "title": "Krafta­verki líkast að tal­stöðin hafi drifið: „Erum við virki­lega að heyra í handstöð?“",
+      "sum": "Upptökur af samskiptum stjórnstöðvar Landhelgisgæslunnar og áhafnar Jökuls ÞH sýna hvernig varðstjórar veittu skipverjum von um björgun á meðan þeir voru í köldum sjónum í rúmar fimm klukkustundir."
+    }
+  },
+  "https://www.visir.is/g/20262972670d/-eg-hef-enga-hugmynd-um-hvert-hlutfallid-a-ad-vera-": {
+    "first_seen": "2026-12-04T18:00:01.029324+00:00",
+    "record": {
+      "id": "97641d82b0",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-04",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262972670d/-eg-hef-enga-hugmynd-um-hvert-hlutfallid-a-ad-vera-",
+      "title": "„Ég hef enga hug­mynd um hvert hlut­fallið á að vera“",
+      "sum": "Fjórum dögum áður en frumvarpið um náttúrupassann fór á þing voru ráðuneytin enn að ræða hversu margir ferðamenn yrðu gjaldskyldir og hversu marga milljarða þeir kostuðu ríkið."
+    }
+  },
+  "https://www.visir.is/g/20262972483d/samdi-1.200-spurningar-um-kvikmyndir-og-sjonvarpsthaetti": {
+    "first_seen": "2026-12-04T18:00:01.029324+00:00",
+    "record": {
+      "id": "53c758d4e5",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-04",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262972483d/samdi-1.200-spurningar-um-kvikmyndir-og-sjonvarpsthaetti",
+      "title": "Samdi 1.200 spurningar um kvik­myndir og sjón­varps­þætti",
+      "sum": "Í jólafríinu fannst Sigurjóni Þór Guðmundssyni alltaf skemmtilegast að fá spurningar um kvikmyndir og sjónvarpsþætti þegar fjölskyldan spilaði saman. Þegar hann fann ekkert íslenskt spurningaspil um hvort tveggja í sölu ákvað hann að búa það til sjálfur."
+    }
+  },
+  "https://www.visir.is/g/20262972623d/ekki-vera-gryla-i-umferdinni": {
+    "first_seen": "2026-12-04T18:00:01.029324+00:00",
+    "record": {
+      "id": "c0c6875ea5",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-04",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262972623d/ekki-vera-gryla-i-umferdinni",
+      "title": "Ekki vera Grýla í um­ferðinni",
+      "sum": "Nú þegar aðventan er gengin í garð og jólaumferðin eykst, keppist fólk við að sinna jólainnkaupum. Á sama tíma stendur hreyfihamlað fólk frammi fyrir hindrunum sem aðrir þurfa sjaldnast að velta fyrir sér."
+    }
   }
 }
