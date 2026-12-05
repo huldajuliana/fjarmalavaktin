@@ -25093,5 +25093,80 @@
       "title": "Erum við að missa vitið?",
       "sum": "Ég varð fyrir ansi skrítinni upplifun á föstudagskvöldið sem fékk mig til að velta fyrir mér hvert við erum eiginlega að stefna sem samfélag."
     }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/05/upphaed_banka_skatts_var_raedd/": {
+    "first_seen": "2026-12-05T21:40:08.421550+00:00",
+    "record": {
+      "id": "4a4e5c4f93",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-05",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/05/upphaed_banka_skatts_var_raedd/",
+      "title": "Upphæð banka­skatts var rædd",
+      "sum": "Daði Már Kristófersson fjármálaráðherra hefur nú staðfest við stjórnskipunar- og eftirlitsnefnd Alþingis að unnið hafi verið með tölulegar sviðsmyndir um bankaskattinn svonefnda og þær ræddar á fundum með forsætisráðherra, í um fimm vikur áður en Þórður Snær Júlíusson, framkvæmdastjóri þingflokks Samfylkingarinnar …"
+    }
+  },
+  "https://www.visir.is/g/20262972894d/trunadur-riki-um-gogn-sem-varda-bankaskattinn": {
+    "first_seen": "2026-12-05T21:40:08.421550+00:00",
+    "record": {
+      "id": "719169e280",
+      "cat": "rikisfjarmal",
+      "impact": "mikil",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-05",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262972894d/trunadur-riki-um-gogn-sem-varda-bankaskattinn",
+      "title": "Trúnaður ríki um gögn sem varða bankaskattinn",
+      "sum": "Fjármála- og efnahagsráðuneytið hefur synjað beiðni Stjórnskipunar- og eftirlitsnefndar Alþingis um að afhenda gögn sem varða útfærslu á hækkun bankaskatts."
+    }
+  },
+  "https://www.visir.is/g/20262972554d/grunadi-i-breidholti-ok-bil-fodurins-a-ofsahrada": {
+    "first_seen": "2026-12-05T21:40:08.421550+00:00",
+    "record": {
+      "id": "fa28ae6f79",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-05",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262972554d/grunadi-i-breidholti-ok-bil-fodurins-a-ofsahrada",
+      "title": "Grunaði í Breið­holti ók bíl föðurins á ofsa­hraða",
+      "sum": "34 ára karlmaður sem sætir gæsluvarðhaldi grunaður um að hafa orðið jafnaldra sínum að bana í Breiðholti 1. nóvember sætir ákæru fyrir ofsaakstur fyrir þremur árum. Litlu mátti muna að hann æki á gangandi vegfarendur. Maðurinn tók bíl föður síns í leyfisleysi en það var faðirinn sem kallaði eftir aðstoð lögreglu."
+    }
+  },
+  "https://www.visir.is/g/20262973213d/-leyfdum-theim-ad-valta-yfir-okkur-": {
+    "first_seen": "2026-12-05T21:40:08.421550+00:00",
+    "record": {
+      "id": "50a676a8e5",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-05",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262973213d/-leyfdum-theim-ad-valta-yfir-okkur-",
+      "title": "„Leyfðum þeim að valta yfir okkur“",
+      "sum": "„Þetta stingur mann smá,“ segir Lilja Ágústsdóttir sem kom af krafti inn í fyrsta sinn í byrjunarliði Íslands þegar liðið mætti Svartfjallalandi á EM í handbolta í kvöld. Niðurstaðan varð átta marka tap eftir jafnan og spennandi fyrri hálfleik."
+    }
+  },
+  "https://www.visir.is/g/20262972604d/uppgjorid-svartfjallaland-island-28-20-enn-eitt-afallid": {
+    "first_seen": "2026-12-05T21:40:08.421550+00:00",
+    "record": {
+      "id": "00ebb6523b",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-05",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262972604d/uppgjorid-svartfjallaland-island-28-20-enn-eitt-afallid",
+      "title": "Upp­gjörið: Svartfjallaland - Ís­land 28-20 | Enn eitt á­fallið",
+      "sum": "Íslenska kvennalandsliðið í handbolta mátti þola átta marka tap er liðið mætti Svartfellingum á EM í handbolta í dag. Íslenska liðið varð fyrir enn einu áfallinu þegar Lovísa Thompson meiddist að því er virðist illa."
+    }
   }
 }
