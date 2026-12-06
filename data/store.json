@@ -25183,5 +25183,95 @@
       "title": "Gull og nýtt Ís­lands­met á Norður­landa­móti",
       "sum": "Sundkonan Snæfríður Sól Jórunnardóttir varð í dag Norðurlandameistari í 200 metra skriðsundi í 25 metra laug og bætti um leið eigið Íslandsmet í greininni."
     }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/06/stadan_batnar_en_skortir_enn_123_milljarda/": {
+    "first_seen": "2026-12-06T17:53:21.056573+00:00",
+    "record": {
+      "id": "6aa017e282",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "down",
+      "constr": false,
+      "date": "2026-12-06",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/06/stadan_batnar_en_skortir_enn_123_milljarda/",
+      "title": "Staðan batnar en skortir enn 123 milljarða",
+      "sum": "Eigið fé Seðlabanka Íslands hefur aukist um 10,6 milljarða króna frá lokum september og stendur nú í 26,7 milljörðum. Þrátt fyrir þessa aukningu vantar enn rúma 123 milljarða upp á að eiginfjármarkmið bankans náist."
+    }
+  },
+  "https://www.visir.is/g/20262973462d/hotun-i-gard-laekna-tilkynnt-til-logreglu-shit-hvad-thid-munid-borga-": {
+    "first_seen": "2026-12-06T17:53:21.056573+00:00",
+    "record": {
+      "id": "cc5dcc1f6e",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-06",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262973462d/hotun-i-gard-laekna-tilkynnt-til-logreglu-shit-hvad-thid-munid-borga-",
+      "title": "Hótun í garð lækna til­kynnt til lögreglu: „Shit hvað þið munið borga“",
+      "sum": "Hótanir á samfélagsmiðlinum TikTok í garð lækna og starfsfólks á Landspítalanum hafa verið tilkynnt til lögreglu. Hótanirnar hafa vakið mikla athygli á samfélagsmiðlum og koma fyrir í nokkrum myndskeiðum frá sama einstaklingnum."
+    }
+  },
+  "https://www.visir.is/g/20262972613d/tindastoll-njardvik-verdur-hart-barist-i-sikinu": {
+    "first_seen": "2026-12-06T17:53:21.056573+00:00",
+    "record": {
+      "id": "f549d1461b",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-06",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262972613d/tindastoll-njardvik-verdur-hart-barist-i-sikinu",
+      "title": "Tinda­stóll - Njarð­vík | Verður hart barist í Síkinu",
+      "sum": "Hér fer fram bein textalýsing frá leik Tindastóls og Njarðvíkur í Síkinu á Sauðárkróki í Bónus deild kvenna í körfubolta. Flautað verður til leiks klukkan fjögur."
+    }
+  },
+  "https://www.visir.is/g/20262973452d/endurhaefing-a-timamotum-fe-fylgi-skjolstaedingi": {
+    "first_seen": "2026-12-06T17:53:21.056573+00:00",
+    "record": {
+      "id": "ce28ee8137",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-06",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262973452d/endurhaefing-a-timamotum-fe-fylgi-skjolstaedingi",
+      "title": "Endur­hæfing á tíma­mótum: Fé fylgi skjól­stæðingi",
+      "sum": "Milljarðar í varasjóði á sama tíma og sérhæfð endurhæfingarþjónusta stendur frammi fyrir fjárhagslegum áskorunum"
+    }
+  },
+  "https://www.visir.is/g/20262973386d/braud-og-vin-a-tunglinu": {
+    "first_seen": "2026-12-06T17:53:21.056573+00:00",
+    "record": {
+      "id": "545ac16099",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-06",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262973386d/braud-og-vin-a-tunglinu",
+      "title": "Brauð og vín á tunglinu",
+      "sum": "Á miðöldum var sú trú rík meðal manna að í austri risi fjall svo hátt að tindur þess snerti tunglið og að aldigarðurinn Eden leyndist þar. Trúin var nokkuð margslungin, sprottin bæði af þeirri hugmynd að tindurinn hefði verið nógu hár til að hlífa garðinum við syndaflóðinu, en líka þeirri vissu að Eden væri ekki …"
+    }
+  },
+  "https://www.visir.is/g/20262973404d/vaxandi-skuldabyrdi-rikja-ognar-sjalfstaedi-sedlabanka-med-nyjum-haetti": {
+    "first_seen": "2026-12-06T17:53:21.056573+00:00",
+    "record": {
+      "id": "c4d3e285cd",
+      "cat": "vextir",
+      "impact": "kerfis",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-06",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262973404d/vaxandi-skuldabyrdi-rikja-ognar-sjalfstaedi-sedlabanka-med-nyjum-haetti",
+      "title": "Vaxandi skulda­byrði ríkja ógnar sjálf­stæði seðla­banka með nýjum hætti",
+      "sum": "Seðlabankar heimsins munu á komandi árum standa frammi fyrir sífellt meiri þrýstingi um að beita þeim stjórntækjum sem þeir hafa yfir að ráða til að draga úr fjármögnunarkostnaði ríkissjóða á kostnað skuldabréfafjárfesta og fjármálastöðugleika."
+    }
   }
 }
