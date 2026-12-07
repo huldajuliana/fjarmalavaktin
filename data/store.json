@@ -18502,7 +18502,7 @@
       "impact": "nokkur",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "src": "Hagstofan",
       "url": "https://hagstofa.is/utgafur/frettasafn/fyrirtaeki/rekstrar-og-efnahagsyfirlit-2025/",
       "title": "Afkoma fyrirtÃ¦kja nÃ¦r Ã³breytt Ã¡riÃ° 2025",
@@ -21712,7 +21712,7 @@
       "impact": "kerfis",
       "dir": "up",
       "constr": false,
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/arion-banki-breytir-voextum-overdtryggdra-ibudalana-med-fasta-vexti-2026-11-20",
       "title": "Arion banki breyt­ir vöxtum óverðtryggðra íbúðalána með fasta vexti",
@@ -21727,7 +21727,7 @@
       "impact": "nokkur",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/arion-banki-radgjafi-vid-soelu-fjardarkaupa",
       "title": "Arion banki ráðgjafi við sölu Fjarðarkaupa",
@@ -23842,7 +23842,7 @@
       "impact": "mikil",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "src": "Hagstofan",
       "url": "https://hagstofa.is/utgafur/frettasafn/vinnumarkadur/vinnumarkadurinn-i-oktober-2026/",
       "title": "Atvinnuleysi 7% Ã­ oktÃ³ber",
@@ -25362,6 +25362,21 @@
       "url": "https://www.visir.is/g/20262973462d/hotun-i-gard-laekna-til-skodunar-shit-hvad-thid-munid-borga-",
       "title": "Hótun í garð lækna til skoðunar: „Shit hvað þið munið borga“",
       "sum": "Hótanir á samfélagsmiðlinum TikTok í garð lækna og starfsfólks á Landspítalanum eru til skoðunar innan spítalans. Hótanirnar hafa vakið mikla athygli á samfélagsmiðlum og koma fyrir í nokkrum myndskeiðum frá sama einstaklingnum."
+    }
+  },
+  "https://www.visir.is/g/20262973538d/krafan-se-ovenjuleg-en-rettmaet": {
+    "first_seen": "2026-12-07T02:57:40.188857+00:00",
+    "record": {
+      "id": "0afbe31f69",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-06",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262973538d/krafan-se-ovenjuleg-en-rettmaet",
+      "title": "Krafan sé ó­venju­leg en rétt­mæt",
+      "sum": "Formaður Samtaka atvinnulífsins segir dapurlegt að átök í kjarabaráttu flugmanna og Icelandair séu komin á þann stað sem raun ber vitni og lýsir yfir áhyggjum af því að ekki hafi betur tekist að leysa úr ágreiningi."
     }
   }
 }
