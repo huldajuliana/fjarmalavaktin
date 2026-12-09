@@ -18502,7 +18502,7 @@
       "impact": "nokkur",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "src": "Hagstofan",
       "url": "https://hagstofa.is/utgafur/frettasafn/fyrirtaeki/rekstrar-og-efnahagsyfirlit-2025/",
       "title": "Afkoma fyrirtÃ¦kja nÃ¦r Ã³breytt Ã¡riÃ° 2025",
@@ -21712,7 +21712,7 @@
       "impact": "kerfis",
       "dir": "up",
       "constr": false,
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/arion-banki-breytir-voextum-overdtryggdra-ibudalana-med-fasta-vexti-2026-11-20",
       "title": "Arion banki breyt­ir vöxtum óverðtryggðra íbúðalána með fasta vexti",
@@ -21727,7 +21727,7 @@
       "impact": "nokkur",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/arion-banki-radgjafi-vid-soelu-fjardarkaupa",
       "title": "Arion banki ráðgjafi við sölu Fjarðarkaupa",
@@ -23842,7 +23842,7 @@
       "impact": "mikil",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "src": "Hagstofan",
       "url": "https://hagstofa.is/utgafur/frettasafn/vinnumarkadur/vinnumarkadurinn-i-oktober-2026/",
       "title": "Atvinnuleysi 7% Ã­ oktÃ³ber",
@@ -25782,6 +25782,36 @@
       "url": "https://www.visir.is/g/20262974419d/gong-gaetu-sparad-700-klukkustundir-a-dag",
       "title": "Göng gætu sparað 700 klukku­stundir á dag",
       "sum": "Fyrir rétt rúmu ári fengu bæjarfulltrúar Hafnarfjarðar og Garðabæjar kynningu á tveimur leiðum til að greiða fyrir umferð við Kaplakrika en enn er ekki búið að ákveða hvor leiðin verður fyrir valinu."
+    }
+  },
+  "https://www.visir.is/g/20262974705d/verkalydsmalaradid-leggst-gegn-breytingum-a-husnaedislanum": {
+    "first_seen": "2026-12-09T00:28:44.654913+00:00",
+    "record": {
+      "id": "e4c36b8303",
+      "cat": "vinnumarkadur",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-08",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262974705d/verkalydsmalaradid-leggst-gegn-breytingum-a-husnaedislanum",
+      "title": "Verkalýðsmálaráðið leggst gegn breytingum á hús­næðis­lánum",
+      "sum": "Verkalýðsmálaráð Samfylkingarinnar leggst gegn fyrirhugaðri takmörkun á hámarkslánstíma húsnæðislána við 25 ár í stað 40 ára áður. Stór hópur fólks verði þannig útilokaður frá því að eignast fasteign."
+    }
+  },
+  "https://www.visir.is/g/20262974625d/sadar-telja-sig-geta-keypt-manchester-united": {
+    "first_seen": "2026-12-09T00:28:44.654913+00:00",
+    "record": {
+      "id": "2a9b4b6f3a",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-08",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262974625d/sadar-telja-sig-geta-keypt-manchester-united",
+      "title": "Sádar telja sig geta keypt Manchester United",
+      "sum": "Hópur fjárfesta frá Sádi-Arabíu íhugar nú að gera yfirtökutilboð í enska úrvalsdeildarfélagið Manchester United."
     }
   }
 }
