@@ -18502,7 +18502,7 @@
       "impact": "nokkur",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "src": "Hagstofan",
       "url": "https://hagstofa.is/utgafur/frettasafn/fyrirtaeki/rekstrar-og-efnahagsyfirlit-2025/",
       "title": "Afkoma fyrirtÃ¦kja nÃ¦r Ã³breytt Ã¡riÃ° 2025",
@@ -21712,7 +21712,7 @@
       "impact": "kerfis",
       "dir": "up",
       "constr": false,
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/arion-banki-breytir-voextum-overdtryggdra-ibudalana-med-fasta-vexti-2026-11-20",
       "title": "Arion banki breyt­ir vöxtum óverðtryggðra íbúðalána með fasta vexti",
@@ -21727,7 +21727,7 @@
       "impact": "nokkur",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/arion-banki-radgjafi-vid-soelu-fjardarkaupa",
       "title": "Arion banki ráðgjafi við sölu Fjarðarkaupa",
@@ -23842,7 +23842,7 @@
       "impact": "mikil",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "src": "Hagstofan",
       "url": "https://hagstofa.is/utgafur/frettasafn/vinnumarkadur/vinnumarkadurinn-i-oktober-2026/",
       "title": "Atvinnuleysi 7% Ã­ oktÃ³ber",
@@ -25812,6 +25812,306 @@
       "url": "https://www.visir.is/g/20262974625d/sadar-telja-sig-geta-keypt-manchester-united",
       "title": "Sádar telja sig geta keypt Manchester United",
       "sum": "Hópur fjárfesta frá Sádi-Arabíu íhugar nú að gera yfirtökutilboð í enska úrvalsdeildarfélagið Manchester United."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/09/huang_faer_einn_dal_i_arslaun/": {
+    "first_seen": "2026-12-10T00:07:02.194131+00:00",
+    "record": {
+      "id": "b29a8b1e8b",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-09",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/09/huang_faer_einn_dal_i_arslaun/",
+      "title": "Huang fær einn dal í árslaun",
+      "sum": "Jensen Huang, forstjóri bandaríska tæknirisans Nvidia, missti rétt til hlutabréfatengdra greiðslna að verðmæti um 189 milljóna Bandaríkjadala, eða 23,8 milljarða íslenskra króna, þegar hann sagði af sér í síðasta mánuði."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/09/skattar_haekkadir_a_einyrkja/": {
+    "first_seen": "2026-12-10T00:07:02.194131+00:00",
+    "record": {
+      "id": "5b40c5b63a",
+      "cat": "rikisfjarmal",
+      "impact": "mikil",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-09",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/09/skattar_haekkadir_a_einyrkja/",
+      "title": "Skattar hækkaðir á einyrkja",
+      "sum": "Kílómetragjald á vinnubíla mun hækka verulega um áramótin, samkvæmt frumvarpi fjármála- og efnahagsráðherra um breytingar á lögum vegna fjárlaga ársins 2027, bandorminum svokallaða."
+    }
+  },
+  "https://www.mbl.is/frettir/erlent/2026/12/09/haekka_styrivexti_thratt_fyrir_thrysting_trumps/": {
+    "first_seen": "2026-12-10T00:07:02.194131+00:00",
+    "record": {
+      "id": "9b76bd5b02",
+      "cat": "vextir",
+      "impact": "kerfis",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-09",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/erlent/2026/12/09/haekka_styrivexti_thratt_fyrir_thrysting_trumps/",
+      "title": "Hækka stýrivexti þrátt fyrir þrýsting Trumps",
+      "sum": "Seðlabanki Bandaríkjanna hefur hækkað stýrivexti sína þrátt fyrir mikinn þrýsting frá Donald Trump Bandaríkjaforseta um að lækka þá eða halda þeim óbreyttum."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/09/daemt_til_ad_greida_perfmaster_202_milljonir/": {
+    "first_seen": "2026-12-10T00:07:02.194131+00:00",
+    "record": {
+      "id": "8c19552220",
+      "cat": "gengi",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-09",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/09/daemt_til_ad_greida_perfmaster_202_milljonir/",
+      "title": "Dæmt til að greiða PerfMaster 202 milljónir",
+      "sum": "Héraðsdómur Reykjavíkur hefur dæmt Alvotech hf. til að greiða ráðgjafafyrirtækinu PerfMaster Consulting 1.476.655 evrur, jafnvirði um 202 milljóna króna, fyrir sérfræðiráðgjöf vegna lyfjaframleiðslu fyrirtækisins."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/09/styttist_i_nytt_greidslukerfi_a_vegum_sedlabankans/": {
+    "first_seen": "2026-12-10T00:07:02.194131+00:00",
+    "record": {
+      "id": "ec404a98cc",
+      "cat": "eftirlit",
+      "impact": "kerfis",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-09",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/09/styttist_i_nytt_greidslukerfi_a_vegum_sedlabankans/",
+      "title": "Styttist í nýtt greiðslukerfi á vegum Seðlabankans",
+      "sum": "Ólíkt því sem víða hefur gerst í Evrópu hafa millifærslulausnir, óháðar alþjóðlegum greiðslufyrirtækjum, ekki vaxið hér á landi og ætlar Seðlabankinn að taka á því."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/09/sneri_leyfum_theim_ad_borga_upp_a_rikisstjornina/": {
+    "first_seen": "2026-12-10T00:07:02.194131+00:00",
+    "record": {
+      "id": "dbf70c40fb",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-09",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/09/sneri_leyfum_theim_ad_borga_upp_a_rikisstjornina/",
+      "title": "Sneri „Leyfum þeim að borga“ upp á ríkisstjórnina",
+      "sum": "Jens Garðar Helgason, þingmaður Sjálfstæðisflokksins, sneri orðum Kristrúnar Frostadóttur forsætisráðherra, „Leyfum þeim að borga“, upp á ríkisstjórnina á Alþingi í dag."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/09/til_greina_kemur_ad_slaka_a_lanthegaskilyrdum/": {
+    "first_seen": "2026-12-10T00:07:02.194131+00:00",
+    "record": {
+      "id": "eab0b43648",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-09",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/09/til_greina_kemur_ad_slaka_a_lanthegaskilyrdum/",
+      "title": "Til greina kemur að slaka á lánþegaskilyrðum",
+      "sum": "Ásgeir Jónsson seðlabankastjóri segir kröfu um eigið fé í íbúðakaupum vera mjög stranga og að það komi til greina að breyta lánþegaskilyrðum fyrir kaupendur fasteigna."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/09/fara_yfir_stodu_throtabus_frettabladsins/": {
+    "first_seen": "2026-12-10T00:07:02.194131+00:00",
+    "record": {
+      "id": "678eb3cdb3",
+      "cat": "gjaldthrot",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-09",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/09/fara_yfir_stodu_throtabus_frettabladsins/",
+      "title": "Fara yfir stöðu þrotabús Fréttablaðsins",
+      "sum": "Skiptafundur í þrotabúi Torgs ehf., sem meðal annars hélt úti Fréttablaðinu, verður haldinn mánudaginn 14. desember þar sem farið verður yfir efnahag og rekstur þrotabúsins."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/09/margret_radin_framkvaemdastjori/": {
+    "first_seen": "2026-12-10T00:07:02.194131+00:00",
+    "record": {
+      "id": "3b59b88f1a",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-09",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/09/margret_radin_framkvaemdastjori/",
+      "title": "Margrét ráðin framkvæmdastjóri",
+      "sum": "Margrét Ormslev Ásgeirsdóttir hefur verið ráðin framkvæmdastjóri Ligo, nýs hátæknifélags í sameiginlegri eigu Nova og Rafal."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/09/reikna_med_1_8_milljordum_af_eignasolu_rikisins/": {
+    "first_seen": "2026-12-10T00:07:02.194131+00:00",
+    "record": {
+      "id": "d9762f5d8a",
+      "cat": "rikisfjarmal",
+      "impact": "kerfis",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-09",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/09/reikna_med_1_8_milljordum_af_eignasolu_rikisins/",
+      "title": "Reikna með 1,8 milljörðum af eignasölu ríkisins",
+      "sum": "Í fjárlagafrumvarpi ársins 2027 er gert ráð fyrir að ríkið selji eignir fyrir um 1,8 milljarða króna. Það er um einum milljarði meira en gert var ráð fyrir í fjárlögum ársins 2026, þar sem áætlunin hljóðaði upp á um 800 milljónir króna."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/09/30_5_milljarda_svigrum_samkvaemt_stodugleikareglunn/": {
+    "first_seen": "2026-12-10T00:07:02.194131+00:00",
+    "record": {
+      "id": "99aa47656c",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-09",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/09/30_5_milljarda_svigrum_samkvaemt_stodugleikareglunn/",
+      "title": "30,5 milljarða svigrúm samkvæmt stöðugleikareglunni",
+      "sum": "Fjármála- og efnahagsráðuneytið metur að svigrúm til aukinna útgjalda samkvæmt stöðugleikareglunni nemi um 30,5 milljörðum króna árið 2027, miðað við tillögur um breytingar á fjárlagafrumvarpinu við aðra umræðu."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/09/10_prosent_eigna_lifeyrissjodanna_tengjast_gervigre/": {
+    "first_seen": "2026-12-10T00:07:02.194131+00:00",
+    "record": {
+      "id": "31df158112",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-09",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/09/10_prosent_eigna_lifeyrissjodanna_tengjast_gervigre/",
+      "title": "10% eigna lífeyrissjóðanna tengjast gervigreind",
+      "sum": "Af heildareignum lífeyrissjóða hér á landi er um 10% þeirra bundinn í hlutabréfum fyrirtækja sem tengjast gervigreind."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/09/borgin_tilbuin_i_vidraedur_vid_eik/": {
+    "first_seen": "2026-12-10T00:07:02.194131+00:00",
+    "record": {
+      "id": "f22735a2db",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-09",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/09/borgin_tilbuin_i_vidraedur_vid_eik/",
+      "title": "Borgin tilbúin í viðræður við Eik",
+      "sum": "Fasteignafélagið Eik hefur lagt fram fyrirspurn til skipulagsfulltrúa Reykjavíkur um að endurskoða takmarkanir aðalskipulags varðandi matvöruverslun á lóð Húsasmiðjunnar og Blómavals við Skútuvog 14-16, en skipulagið gerir ekki ráð fyrir matvöruverslun á þessari lóð."
+    }
+  },
+  "https://www.mbl.is/200milur/frettir/2026/12/09/laxey_tryggir_ser_36_3_milljarda_krona/": {
+    "first_seen": "2026-12-10T00:07:02.194131+00:00",
+    "record": {
+      "id": "2e95ed5c43",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-09",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/200milur/frettir/2026/12/09/laxey_tryggir_ser_36_3_milljarda_krona/",
+      "title": "Laxey tryggir sér 36,3 milljarða króna",
+      "sum": "Landeldisfyrirtækið Laxey í Vestmannaeyjum hefur undirritað samninga um sambankalán upp á 266 milljónir evra vegna framkvæmda, reksturs og annarra fjárfestinga."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/09/beint_asgeir_og_tomas_fara_yfir_stoduna/": {
+    "first_seen": "2026-12-10T00:07:02.194131+00:00",
+    "record": {
+      "id": "e2b2acab0c",
+      "cat": "eftirlit",
+      "impact": "kerfis",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-09",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/09/beint_asgeir_og_tomas_fara_yfir_stoduna/",
+      "title": "Beint: Ásgeir og Tómas fara yfir stöðuna",
+      "sum": "Yfirlýsing fjármálastöðugleikanefndar Seðlabankans kynnt og að því loknu gefst fundargestum kostur á að bera fram spurningar."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/09/gervigreind_vaxandi_ogn_vid_fjarmalastodugleika/": {
+    "first_seen": "2026-12-10T00:07:02.194131+00:00",
+    "record": {
+      "id": "5391ae3d0d",
+      "cat": "eftirlit",
+      "impact": "kerfis",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-09",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/09/gervigreind_vaxandi_ogn_vid_fjarmalastodugleika/",
+      "title": "Gervigreind vaxandi ógn við fjármálastöðugleika",
+      "sum": "Framþróun gervigreindar er vaxandi áskorun fyrir fjármálastöðugleika en hún hefur aukið umfang og tíðni netárása og stytt þann tíma sem varnaraðilar hafa til að bregðast við þeim."
+    }
+  },
+  "https://www.visir.is/g/20262975241d/ovist-hvort-utvarpshusid-henti-en-utvarpsstjori-er-opinn": {
+    "first_seen": "2026-12-10T00:07:02.194131+00:00",
+    "record": {
+      "id": "ae5941c28e",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-09",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262975241d/ovist-hvort-utvarpshusid-henti-en-utvarpsstjori-er-opinn",
+      "title": "Ó­víst hvort Út­varps­húsið henti en út­varps­stjóri er opinn",
+      "sum": "Framkvæmdastýra Samhjálpar segir ekki tímabært að ræða einstaka staðsetningar undir kaffistofu samtakanna. Hún segist ekki vita hvort Útvarpshúsið í Efstaleiti henti samtökunum miðað við núverandi reglur úrskurðarnefndar. Tæming Grensásvegar kosti samtökin fjörutíu milljónir."
+    }
+  },
+  "https://www.visir.is/g/20262975216d/haekkun-fritekjumarks-ellilifeyris-frestad": {
+    "first_seen": "2026-12-10T00:07:02.194131+00:00",
+    "record": {
+      "id": "6afee3b955",
+      "cat": "rikisfjarmal",
+      "impact": "kerfis",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-09",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262975216d/haekkun-fritekjumarks-ellilifeyris-frestad",
+      "title": "Hækkun frítekjumarks elli­líf­eyris frestað",
+      "sum": "Formaður Landssambands eldri borgara gagnrýnir harðlega frestun á hækkun almenns frítekjumarks ellilífeyris . Ályktun þess efnis var samþykkt í dag. Formaður fjárlaganefndar segir að vissulega standi til að reyna að bæta kjör eldri borgara en markmiðið sé skýrt, að ná hallalausum fjárlögum."
+    }
+  },
+  "https://www.visir.is/g/20262975183d/-hefndarkjoll-dionu-sa-dyrasti-sem-selst-hefur-a-uppbodi": {
+    "first_seen": "2026-12-10T00:07:02.194131+00:00",
+    "record": {
+      "id": "44130511fe",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-09",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262975183d/-hefndarkjoll-dionu-sa-dyrasti-sem-selst-hefur-a-uppbodi",
+      "title": "„Hefndarkjóll“ Díönu sá dýrasti sem selst hefur á upp­boði",
+      "sum": "„Hefndarkjóll“ Díönu prinsessu seldist á 5,8 milljónir bandaríkjadollara á uppboði sem fór fram í dag. Með því varð hann dýrasti kjóll sem hefur nokkurn tímann selst á uppboði."
+    }
+  },
+  "https://www.visir.is/g/20262975165d/ekkert-til-skiptanna-": {
+    "first_seen": "2026-12-10T00:07:02.194131+00:00",
+    "record": {
+      "id": "22b01a638c",
+      "cat": "vinnumarkadur",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-09",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262975165d/ekkert-til-skiptanna-",
+      "title": "Ekkert til skiptanna?",
+      "sum": "Flugmenn Icelandair hafa boðað verkfall í leiguflugi félagsins fyrir þriðja aðila frá 11. desember, náist samningar ekki fyrir þann tíma. Áætlunarflugið er utan verkfallsins. Icelandair vill meira svigrúm við gerð vaktskrár."
     }
   }
 }
