@@ -26113,5 +26113,50 @@
       "title": "Ekkert til skiptanna?",
       "sum": "Flugmenn Icelandair hafa boðað verkfall í leiguflugi félagsins fyrir þriðja aðila frá 11. desember, náist samningar ekki fyrir þann tíma. Áætlunarflugið er utan verkfallsins. Icelandair vill meira svigrúm við gerð vaktskrár."
     }
+  },
+  "https://www.mbl.is/frettir/erlent/2026/12/10/trump_segir_sedlabankann_reyna_ad_drepa_hagkerfid/": {
+    "first_seen": "2026-12-10T04:50:01.273765+00:00",
+    "record": {
+      "id": "62348ce60b",
+      "cat": "verdbolga",
+      "impact": "kerfis",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-10",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/erlent/2026/12/10/trump_segir_sedlabankann_reyna_ad_drepa_hagkerfid/",
+      "title": "Trump segir seðlabankann reyna að „drepa“ hagkerfið",
+      "sum": "Donald Trump Bandaríkjaforseti sakaði bandaríska seðlabankann um að gera allt sem í hans valdi stæði til að „drepa“ bandaríska hagkerfið eftir að bankinn hækkaði stýrivexti fyrr í dag."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/09/aaetla_2_8_milljarda_kostnad_vid_nytt_hafnarhus/": {
+    "first_seen": "2026-12-10T04:50:01.273765+00:00",
+    "record": {
+      "id": "b440dca236",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-09",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/09/aaetla_2_8_milljarda_kostnad_vid_nytt_hafnarhus/",
+      "title": "Áætla 2,8 milljarða kostnað við nýtt Hafnarhús",
+      "sum": "Skipulagsfulltrúi Reykjavíkur vísaði í gær tillögu að breytingu á deiliskipulagi vegna nýs Hafnarhúss við Skarfabakka til afgreiðslu umhverfis- og skipulagsráðs."
+    }
+  },
+  "https://www.visir.is/g/20262975295d/listafolk-beinir-spjotum-hvert-ad-odru": {
+    "first_seen": "2026-12-10T04:50:01.273765+00:00",
+    "record": {
+      "id": "87225c2030",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-10",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262975295d/listafolk-beinir-spjotum-hvert-ad-odru",
+      "title": "Lista­fólk beinir spjótum hvert að öðru",
+      "sum": "„Til eru þrjár stéttir rithöfunda í landinu. Millistéttin á allt sitt undir ritlaunum, veit aldrei um afkomu sína eða hvort hún fái laun yfirhöfuð og lifir í stöðugum ótta. Yfirstéttin fær hins vegar alltaf ríkisstyrk en þarf minna á honum að halda, enda hefur hún mestar tekjur af störfum sínum."
+    }
   }
 }
