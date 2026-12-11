@@ -26413,5 +26413,35 @@
       "title": "Frestur flug­manna til að greiða liðinn",
       "sum": "Frestur Félags íslenskra atvinnuflugmanna, FÍA, til að greiða hundruð milljóna króna skaðabótakröfu frá Icelandair er liðinn. Flugmenn hafa hafnað bótaskyldu alfarið og greiddu kröfuna því ekki. FÍA og Icelandair funda stíft til þess að freista þess að forða verkfalli, sem hefst að óbreyttu á miðnætti."
     }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/11/oseldum_ibudum_fjolgadi_um_45_prosent/": {
+    "first_seen": "2026-12-11T06:54:21.318755+00:00",
+    "record": {
+      "id": "d92104417f",
+      "cat": "husnaedi",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": true,
+      "date": "2026-12-11",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/11/oseldum_ibudum_fjolgadi_um_45_prosent/",
+      "title": "Óseldum íbúðum fjölgaði um 45%",
+      "sum": "Óseldar íbúðir á Suðurnesjum voru um 45% fleiri í byrjun mánaðarins en þær voru í desember í fyrra."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/11/hagvoxtur_a_islandi_sa_lakasti_i_evropu_a_fjordungn/": {
+    "first_seen": "2026-12-11T06:54:21.318755+00:00",
+    "record": {
+      "id": "286965e14f",
+      "cat": "hagvoxtur",
+      "impact": "nokkur",
+      "dir": "down",
+      "constr": false,
+      "date": "2026-12-11",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/11/hagvoxtur_a_islandi_sa_lakasti_i_evropu_a_fjordungn/",
+      "title": "Hagvöxtur á Íslandi sá lakasti í Evrópu á fjórðungnum",
+      "sum": "Ísland sker sig úr í Evrópu hvað varðar samdrátt í hagkerfinu á þriðja ársfjórðungi. Hjá öllum öðrum ríkjum í álfunni mældist ágætis hagvöxtur nema hjá Frakklandi þar sem hagkerfið minnkaði um 0,2% í samanburði við sama ársfjórðung í fyrra, leiðrétt fyrir árstíðasveiflum."
+    }
   }
 }
