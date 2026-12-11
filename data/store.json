@@ -18502,7 +18502,7 @@
       "impact": "nokkur",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "src": "Hagstofan",
       "url": "https://hagstofa.is/utgafur/frettasafn/fyrirtaeki/rekstrar-og-efnahagsyfirlit-2025/",
       "title": "Afkoma fyrirtÃ¦kja nÃ¦r Ã³breytt Ã¡riÃ° 2025",
@@ -21712,7 +21712,7 @@
       "impact": "kerfis",
       "dir": "up",
       "constr": false,
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/arion-banki-breytir-voextum-overdtryggdra-ibudalana-med-fasta-vexti-2026-11-20",
       "title": "Arion banki breyt­ir vöxtum óverðtryggðra íbúðalána með fasta vexti",
@@ -21727,7 +21727,7 @@
       "impact": "nokkur",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/arion-banki-radgjafi-vid-soelu-fjardarkaupa",
       "title": "Arion banki ráðgjafi við sölu Fjarðarkaupa",
@@ -23842,7 +23842,7 @@
       "impact": "mikil",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "src": "Hagstofan",
       "url": "https://hagstofa.is/utgafur/frettasafn/vinnumarkadur/vinnumarkadurinn-i-oktober-2026/",
       "title": "Atvinnuleysi 7% Ã­ oktÃ³ber",
@@ -26157,6 +26157,261 @@
       "url": "https://www.visir.is/g/20262975295d/listafolk-beinir-spjotum-hvert-ad-odru",
       "title": "Lista­fólk beinir spjótum hvert að öðru",
       "sum": "„Til eru þrjár stéttir rithöfunda í landinu. Millistéttin á allt sitt undir ritlaunum, veit aldrei um afkomu sína eða hvort hún fái laun yfirhöfuð og lifir í stöðugum ótta. Yfirstéttin fær hins vegar alltaf ríkisstyrk en þarf minna á honum að halda, enda hefur hún mestar tekjur af störfum sínum."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/10/87_milljona_krafa_fyrndist_vegna_of_seinnar_malshof/": {
+    "first_seen": "2026-12-11T02:38:57.389396+00:00",
+    "record": {
+      "id": "338d529bf8",
+      "cat": "gjaldthrot",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-10",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/10/87_milljona_krafa_fyrndist_vegna_of_seinnar_malshof/",
+      "title": "87 milljóna krafa fyrndist vegna of seinnar málshöfðunar",
+      "sum": "Landsréttur hefur staðfest sýknudóm Héraðsdóms Reykjavíkur í máli þrotabús Sameinaðs Sílikons hf. gegn BD30 ehf., áður Ernst & Young ehf., þar sem skaðabótakrafa þrotabúsins var talin fyrnd."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/10/verkfall_nalgast_en_fundad_i_hofudstodvum_icelandai/": {
+    "first_seen": "2026-12-11T02:38:57.389396+00:00",
+    "record": {
+      "id": "59037eee22",
+      "cat": "vinnumarkadur",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-10",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/10/verkfall_nalgast_en_fundad_i_hofudstodvum_icelandai/",
+      "title": "Verkfall nálgast en fundað í höfuðstöðvum Icelandair",
+      "sum": "Samninganefndir Félags íslenskra atvinnuflugmanna og Icelandair sitja á fundi sem stendur og reyna að finna lausn sín á milli til að afstýra verkfallsaðgerðum sem að óbreyttu hefjast á miðnætti."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/10/stettarfelogin_osatt_vid_ord_skiptastjorans/": {
+    "first_seen": "2026-12-11T02:38:57.389396+00:00",
+    "record": {
+      "id": "79fb20d8e5",
+      "cat": "gjaldthrot",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-10",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/10/stettarfelogin_osatt_vid_ord_skiptastjorans/",
+      "title": "Stéttarfélögin ósátt við orð skiptastjórans",
+      "sum": "Efling og Matvís gera athugsemd við orð Einars Huga Bjarnasonar skiptastjóra Wokon ehf og Wokon mathallar ehf sem sagði að ágreiningur um launakröfur starfsmanna WokOn stæði í vegi fyrir að hægt væri að loka þrotabúi Wokon sem áður var í eigu Quang Le."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/10/thetta_snyst_ekki_alltaf_bara_um_beinan_abata/": {
+    "first_seen": "2026-12-11T02:38:57.389396+00:00",
+    "record": {
+      "id": "ff86bf910b",
+      "cat": "rikisfjarmal",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-10",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/10/thetta_snyst_ekki_alltaf_bara_um_beinan_abata/",
+      "title": "„Þetta snýst ekki alltaf bara um beinan ábata“",
+      "sum": "Kristrún Frostadóttir forsætisráðherra segir útgangspunktinn við álagningu náttúru- og innviðagjalds á þrjá ferðamannastaði í Bláskógabyggð vera að Íslendingar sem greiði skatta hérlendis hafi um árabil greitt meira fyrir þjónustu á ferðamannstöðunum en ferðamennirnir sjálfir."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/10/johanna_nyr_formadur_leidtogaauds/": {
+    "first_seen": "2026-12-11T02:38:57.389396+00:00",
+    "record": {
+      "id": "4b9fa2ebc7",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-10",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/10/johanna_nyr_formadur_leidtogaauds/",
+      "title": "Jóhanna nýr formaður LeiðtogaAuðs",
+      "sum": "Jóhanna Jónsdóttir, framkvæmdastjóri Banana, er nýr formaður LeiðtogaAuðs, sérstakrar deildar Félags kvenna í atvinnulífinu (FKA)."
+    }
+  },
+  "https://www.mbl.is/frettir/erlent/2026/12/10/krefjast_milljarda_i_lausnargjald/": {
+    "first_seen": "2026-12-11T02:38:57.389396+00:00",
+    "record": {
+      "id": "7d17e72f11",
+      "cat": "gengi",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-10",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/erlent/2026/12/10/krefjast_milljarda_i_lausnargjald/",
+      "title": "Krefjast milljarða í lausnargjald",
+      "sum": "Svissneski matvælarisinn Nestlé staðfesti í dag að fyrirtækið hefði orðið fyrir netárás í kjölfar frétta um að tölvuþrjótar hefðu krafið fyrirtækið um 80 milljónir Bandaríkjadala í lausnargjald, sem jafngildir rúmlega tíu milljörðum íslenskra króna."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/10/vill_ahrifamat_fyrir_haekkun/": {
+    "first_seen": "2026-12-11T02:38:57.389396+00:00",
+    "record": {
+      "id": "97fc3a10fd",
+      "cat": "rikisfjarmal",
+      "impact": "mikil",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-10",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/10/vill_ahrifamat_fyrir_haekkun/",
+      "title": "Vill áhrifamat fyrir hækkun",
+      "sum": "Heiðrún Jónsdóttir, framkvæmdastjóri Samtaka fyrirtækja í fjármálaþjónustu, gagnrýnir tillögu meirihluta þingmanna í efnahags- og viðskiptanefnd Alþingis um að hækka bankaskatt um rúm 75 prósent samhliða því að fella brott upphaflegt markmiðsákvæði laganna."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/10/halli_hins_opinbera_meiri_en_adur/": {
+    "first_seen": "2026-12-11T02:38:57.389396+00:00",
+    "record": {
+      "id": "11cec62187",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-10",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/10/halli_hins_opinbera_meiri_en_adur/",
+      "title": "Halli hins opinbera meiri en áður",
+      "sum": "Hagstofan áætlar að tekjuafkoma hins opinbera hafi verið neikvæð um 38 milljarða króna á þriðja ársfjórðungi 2026. Nemur hallinn 2,8% af vergri landsframleiðslu."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/10/tekjur_fjolmidla_stodu_i_stad_milli_ara/": {
+    "first_seen": "2026-12-11T02:38:57.389396+00:00",
+    "record": {
+      "id": "524f950389",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-10",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/10/tekjur_fjolmidla_stodu_i_stad_milli_ara/",
+      "title": "Tekjur fjölmiðla stóðu í stað milli ára",
+      "sum": "Tekjur fjölmiðla árið 2025 námu 31,3 milljörðum króna, þar af voru tekjur af notendum tæpir 19,3 milljarðar króna og auglýsingatekjur 12 milljarðar króna."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/10/skekkir_samkeppni/": {
+    "first_seen": "2026-12-11T02:38:57.389396+00:00",
+    "record": {
+      "id": "e20c77e92c",
+      "cat": "rikisfjarmal",
+      "impact": "mikil",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-10",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/10/skekkir_samkeppni/",
+      "title": "Skekkir samkeppni",
+      "sum": "Jón Guðni Ómarsson bankastjóri Íslandsbanka gagnrýnir boðaða 75% hækkun bankaskatts í aðsendri grein í Morgunblaðinu í dag."
+    }
+  },
+  "https://www.visir.is/g/20262975625d/uppgjorid-hottur-njardvik-83-84-lifsnaudsynlegur-sigur-njardvikinga": {
+    "first_seen": "2026-12-11T02:38:57.389396+00:00",
+    "record": {
+      "id": "7e2cb02b6e",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-10",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262975625d/uppgjorid-hottur-njardvik-83-84-lifsnaudsynlegur-sigur-njardvikinga",
+      "title": "Upp­gjörið: Höttur - Njarð­vík 83-84 | Lífsnauðsynlegur sigur Njarðvíkinga",
+      "sum": "Njarðvík gerði vel og vann lífsnauðsynlegan sigur gegn Hetti á Egilsstöðum í Bónus deild karla í körfubolta í kvöld. Dramatíkin var alsráðandi í leikslok en það voru Njarðvíkingar sem sigldu heim eins stigs sigri, 83-84. Heimferðin til Njarðvíkur því léttari fyrir vikið."
+    }
+  },
+  "https://www.visir.is/g/20262975799d/ymist-svik-eda-vidbrogd-vid-oabyrgum-breytingum": {
+    "first_seen": "2026-12-11T02:38:57.389396+00:00",
+    "record": {
+      "id": "25af4e1274",
+      "cat": "vinnumarkadur",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-10",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262975799d/ymist-svik-eda-vidbrogd-vid-oabyrgum-breytingum",
+      "title": "Ýmist svik eða við­brögð við óábyrgum breytingum",
+      "sum": "ASÍ og VR gagnrýna fyrirhugaðar breytingar á leikskólagjöldum í Reykjavík og saka borgina um að ganga á bak orða sinna. Borgarfulltrúi Sjálfstæðisflokksins segir verið að leiðrétta vanfjármagnaða breytingu fyrri meirihluta sem samþykkt var skömmu fyrir síðustu kosningar."
+    }
+  },
+  "https://www.visir.is/g/20262975818d/er-bragginn-i-nautholsvik-ekki-tilvalinn-fyrir-kaffistofu-samhjalpar-": {
+    "first_seen": "2026-12-11T02:38:57.389396+00:00",
+    "record": {
+      "id": "6435684401",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-10",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262975818d/er-bragginn-i-nautholsvik-ekki-tilvalinn-fyrir-kaffistofu-samhjalpar-",
+      "title": "Er Bragginn í Naut­hóls­vík ekki til­valinn fyrir Kaffi­stofu Sam­hjálpar?",
+      "sum": "Kannski er loksins hægt að finna samfélagslega nytsamlegt hlutverk fyrir Braggann hans Dags B. Eggertssonar og þann mikla fjáraustur sem fór í endurbætur á honum. Þarna gæti verið kjörin aðstaða fyrir Kaffistofu Samhjálpar og þjónustu við utangarðsfólk."
+    }
+  },
+  "https://www.visir.is/g/20262975791d/kallar-eftir-betrumbotum-eftir-ad-sonurinn-vard-fyrir-bil": {
+    "first_seen": "2026-12-11T02:38:57.389396+00:00",
+    "record": {
+      "id": "ece929bac1",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-10",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262975791d/kallar-eftir-betrumbotum-eftir-ad-sonurinn-vard-fyrir-bil",
+      "title": "Kallar eftir betrumbótum eftir að sonurinn varð fyrir bíl",
+      "sum": "Sex ára sonur Haralds Árna Hróðmarssonar varð fyrir bíl á leið sinni í skólann. Haraldur kallar eftir betri lýsingu á gatnamótunum og brýnir fyrir fólki að nota endurskinsmerki."
+    }
+  },
+  "https://www.visir.is/g/20262975736d/allt-ad-147-prosenta-haekkun-a-leikskolagjoldum": {
+    "first_seen": "2026-12-11T02:38:57.389396+00:00",
+    "record": {
+      "id": "e1c8ed8196",
+      "cat": "rikisfjarmal",
+      "impact": "mikil",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-10",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262975736d/allt-ad-147-prosenta-haekkun-a-leikskolagjoldum",
+      "title": "Allt að 147 pró­senta hækkun á leikskóla­gjöldum",
+      "sum": "Tillaga um hækkun leikskólagjalda og innleiðingu nýs námsgjalds var samþykkt í borgarráði í dag. Nái hún fram að ganga lækka gjöld hjá tekjulægri foreldrum sem nýta sér 42,5 tíma leikskólavist á viku og tekjulægra sambúðarfólki sem nýtir 40 klukkustundir á viku en hækka hjá öðrum."
+    }
+  },
+  "https://www.visir.is/g/20262975712d/islenskir-lifeyristhegar-eiga-mikid-undir-velgengni-jensen-huang": {
+    "first_seen": "2026-12-11T02:38:57.389396+00:00",
+    "record": {
+      "id": "138194757d",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-10",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262975712d/islenskir-lifeyristhegar-eiga-mikid-undir-velgengni-jensen-huang",
+      "title": "Ís­lenskir líf­eyrisþegar eiga mikið undir vel­gengni Jen­sen Huang",
+      "sum": "Íslenskir lífeyrissjóðir áttu um tíunda hluta eigna sinna í fyrirtækjum sem tengjast gervigreind á öðrum ársfjórðungi, samkvæmt mati sem Seðlabankinn kynnti í gær."
+    }
+  },
+  "https://www.visir.is/g/20262975704d/frestur-flugmanna-til-ad-greida-lidinn": {
+    "first_seen": "2026-12-11T02:38:57.389396+00:00",
+    "record": {
+      "id": "8d957fa73b",
+      "cat": "vinnumarkadur",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-10",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262975704d/frestur-flugmanna-til-ad-greida-lidinn",
+      "title": "Frestur flug­manna til að greiða liðinn",
+      "sum": "Frestur Félags íslenskra atvinnuflugmanna, FÍA, til að greiða hundruð milljóna króna skaðabótakröfu frá Icelandair er liðinn. Flugmenn hafa hafnað bótaskyldu alfarið og greiddu kröfuna því ekki. FÍA og Icelandair funda stíft til þess að freista þess að forða verkfalli, sem hefst að óbreyttu á miðnætti."
     }
   }
 }
