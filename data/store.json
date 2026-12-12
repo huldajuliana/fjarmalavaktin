@@ -18502,7 +18502,7 @@
       "impact": "nokkur",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "src": "Hagstofan",
       "url": "https://hagstofa.is/utgafur/frettasafn/fyrirtaeki/rekstrar-og-efnahagsyfirlit-2025/",
       "title": "Afkoma fyrirtÃ¦kja nÃ¦r Ã³breytt Ã¡riÃ° 2025",
@@ -21712,7 +21712,7 @@
       "impact": "kerfis",
       "dir": "up",
       "constr": false,
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/arion-banki-breytir-voextum-overdtryggdra-ibudalana-med-fasta-vexti-2026-11-20",
       "title": "Arion banki breyt­ir vöxtum óverðtryggðra íbúðalána með fasta vexti",
@@ -21727,7 +21727,7 @@
       "impact": "nokkur",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/arion-banki-radgjafi-vid-soelu-fjardarkaupa",
       "title": "Arion banki ráðgjafi við sölu Fjarðarkaupa",
@@ -23842,7 +23842,7 @@
       "impact": "mikil",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "src": "Hagstofan",
       "url": "https://hagstofa.is/utgafur/frettasafn/vinnumarkadur/vinnumarkadurinn-i-oktober-2026/",
       "title": "Atvinnuleysi 7% Ã­ oktÃ³ber",
@@ -26442,6 +26442,246 @@
       "url": "https://www.mbl.is/frettir/innlent/2026/12/11/hagvoxtur_a_islandi_sa_lakasti_i_evropu_a_fjordungn/",
       "title": "Hagvöxtur á Íslandi sá lakasti í Evrópu á fjórðungnum",
       "sum": "Ísland sker sig úr í Evrópu hvað varðar samdrátt í hagkerfinu á þriðja ársfjórðungi. Hjá öllum öðrum ríkjum í álfunni mældist ágætis hagvöxtur nema hjá Frakklandi þar sem hagkerfið minnkaði um 0,2% í samanburði við sama ársfjórðung í fyrra, leiðrétt fyrir árstíðasveiflum."
+    }
+  },
+  "https://asi.is/miklar-haekkanir-leikskolagjalda-thratt-fyrir-fyrirheit-sveitarfelaga/": {
+    "first_seen": "2026-12-12T02:29:58.527029+00:00",
+    "record": {
+      "id": "b84651a825",
+      "cat": "vinnumarkadur",
+      "impact": "mikil",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-10",
+      "src": "ASÍ",
+      "url": "https://asi.is/miklar-haekkanir-leikskolagjalda-thratt-fyrir-fyrirheit-sveitarfelaga/",
+      "title": "Miklar hækkanir leikskólagjalda þrátt fyrir fyrirheit sveitarfélaga",
+      "sum": "Nýjar tillögur að breytingum á gjaldskrá leikskóla í Reykjavík fela í sér verulegar hækkanir á leikskólagjöldum hjá mörgum foreldrum sem treysta á heilsdagsvistun fyrir börn sín. Samhliða er tekið upp sérstakt námsgjald, tekjutenging gjalda aukin og gjaldskráin gerð enn flóknari."
+    }
+  },
+  "https://asi.is/mannrettindi-og-rettindi-launafolks-varin-i-sifellt-ostodugri-heimi/": {
+    "first_seen": "2026-12-12T02:29:58.527029+00:00",
+    "record": {
+      "id": "67e92180d4",
+      "cat": "vinnumarkadur",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-10",
+      "src": "ASÍ",
+      "url": "https://asi.is/mannrettindi-og-rettindi-launafolks-varin-i-sifellt-ostodugri-heimi/",
+      "title": "Mannréttindi og réttindi launafólks varin í sífellt óstöðugri heimi",
+      "sum": "ITUC sem eru samtök stofnuð og stjórnað af launafólki um allan heim, staðfestir og ítrekar á alþjóðlegum mannréttindadegi, 10. desember 2026, skuldbindingu sína við að verja réttindi launafólks sem mannréttindi."
+    }
+  },
+  "https://asi.is/lagtekjufolk-leigjendur-og-einhleypir-foreldrar-standa-verst/": {
+    "first_seen": "2026-12-12T02:29:58.527029+00:00",
+    "record": {
+      "id": "d429e0c857",
+      "cat": "vinnumarkadur",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-10",
+      "src": "ASÍ",
+      "url": "https://asi.is/lagtekjufolk-leigjendur-og-einhleypir-foreldrar-standa-verst/",
+      "title": "Lágtekjufólk, leigjendur og einhleypir foreldrar standa verst",
+      "sum": "Tæplega sjö af hverjum tíu félögum í aðildarfélögum ASÍ og BSRB ná endum saman og sex af hverjum tíu gætu mætt óvæntum 100 þúsund króna útgjöldum án þess að stofna til skuldar. Staðan er þó mun þyngri hjá tekjulágum, leigjendum og einhleypum foreldrum."
+    }
+  },
+  "https://asi.is/beint-streymi-varda-kynnir-stodu-launafolks-2026/": {
+    "first_seen": "2026-12-12T02:29:58.527029+00:00",
+    "record": {
+      "id": "417a60b16b",
+      "cat": "vinnumarkadur",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-10",
+      "src": "ASÍ",
+      "url": "https://asi.is/beint-streymi-varda-kynnir-stodu-launafolks-2026/",
+      "title": "Beint streymi: Varða kynnir stöðu launafólks 2026",
+      "sum": "Varða – Rannsóknastofnun vinnumarkaðarins, ASÍ og BSRB, kynna í dag helstu niðurstöður úr könnuninni um stöðu launafólks á Íslandi 2026. Könnunin er lögð fyrir félagsfólk í aðildarfélögum heildarsamtakanna, tveggja árlega."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/11/segist_ekki_hafa_frekari_gogn_um_bankaskattinn/": {
+    "first_seen": "2026-12-12T02:29:58.527029+00:00",
+    "record": {
+      "id": "adabd12781",
+      "cat": "rikisfjarmal",
+      "impact": "mikil",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-11",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/11/segist_ekki_hafa_frekari_gogn_um_bankaskattinn/",
+      "title": "Segist ekki hafa frekari gögn um bankaskattinn",
+      "sum": "Forsætisráðuneytið segist ekki hafa frekari gögn um útfærslu fyrirhugaðrar hækkunar bankaskatts en þau sem fjármála- og efnahagsráðuneytið vísaði til í svari sínu til Alþingis 4. desember."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/11/vidauki_gerir_rad_fyrir_4_2_milljarda_halla_a_borga/": {
+    "first_seen": "2026-12-12T02:29:58.527029+00:00",
+    "record": {
+      "id": "72659e26f3",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-11",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/11/vidauki_gerir_rad_fyrir_4_2_milljarda_halla_a_borga/",
+      "title": "Viðauki gerir ráð fyrir 4,2 milljarða halla á borgarsjóði",
+      "sum": "Rekstrarhalli borgarsjóðs Reykjavíkur árið 2026 yrði 4,18 milljarðar króna samkvæmt tillögu Hildar Björnsdóttur borgarstjóra að viðauka við fjárhagsáætlun ársins."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/11/verdid_laegra_en_thegar_huang_sneri_aftur/": {
+    "first_seen": "2026-12-12T02:29:58.527029+00:00",
+    "record": {
+      "id": "d8e7711289",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-11",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/11/verdid_laegra_en_thegar_huang_sneri_aftur/",
+      "title": "Verðið lægra en þegar Huang sneri aftur",
+      "sum": "Hlutabréf í tæknifyrirtækinu Nvidia féllu jafnframt niður fyrir það verð sem þau stóðu í áður en Jensen Huang sneri aftur til starfa sem forstjóri þess."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/11/flugmenn_og_icelandair_semja/": {
+    "first_seen": "2026-12-12T02:29:58.527029+00:00",
+    "record": {
+      "id": "862d7c08a6",
+      "cat": "vinnumarkadur",
+      "impact": "kerfis",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-11",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/11/flugmenn_og_icelandair_semja/",
+      "title": "Flugmenn og Icelandair semja",
+      "sum": "Icelandair og Félag íslenskra atvinnuflugmanna (FÍA) hafa undirritað nýjan kjarasamning sem gildir til 31. desember 2028. FÍA hefur í kjölfarið aflýst verkfalli í leiguflugi sem hófst á miðnætti aðfaranótt 11. desember."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/11/segir_skadabotakrofu_icelandair_taktlausa/": {
+    "first_seen": "2026-12-12T02:29:58.527029+00:00",
+    "record": {
+      "id": "905a35e5f2",
+      "cat": "vinnumarkadur",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-11",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/11/segir_skadabotakrofu_icelandair_taktlausa/",
+      "title": "Segir skaðabótakröfu Icelandair taktlausa",
+      "sum": "Ragnar Þór Ingólfsson, félags- og húsnæðismálaráðherra, segir stöðuna í kjaradeilu Icelandair og flugmanna félagsins alvarlega og kveðst hafa áhyggjur af stöðu flugfélagsins í víðara samhengi."
+    }
+  },
+  "https://www.mbl.is/frettir/erlent/2026/12/11/segir_meintan_gagnaleka_varda_oryggi_bretlands/": {
+    "first_seen": "2026-12-12T02:29:58.527029+00:00",
+    "record": {
+      "id": "a875a8f6ba",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-11",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/erlent/2026/12/11/segir_meintan_gagnaleka_varda_oryggi_bretlands/",
+      "title": "Segir meintan gagnaleka varða öryggi Bretlands",
+      "sum": "Andy Burnham, forsætisráðherra Bretlands, segir meintan leka á persónuupplýsingum breskra ríkisborgara úr erlendum gagnagrunnum varða öryggi Bretlands. Málið sé því til skoðunar hjá breska innanríkisráðuneytinu."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/11/vara_fyrirtaeki_vid_opinberum_merkjasendingum/": {
+    "first_seen": "2026-12-12T02:29:58.527029+00:00",
+    "record": {
+      "id": "382a26e2cc",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-11",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/11/vara_fyrirtaeki_vid_opinberum_merkjasendingum/",
+      "title": "Vara fyrirtæki við opinberum merkjasendingum",
+      "sum": "Segir Samkeppniseftirlitið að slíkar yfirlýsingar geti falið í sér merkjasendingar til keppinauta og þar með alvarleg brot á samkeppnislögum sem varðað geti háum sektum."
+    }
+  },
+  "https://www.visir.is/g/20262976136d/vann-fyrir-moldrikt-folk-adur-en-hann-vard-alraemdur-a-islandi": {
+    "first_seen": "2026-12-12T02:29:58.527029+00:00",
+    "record": {
+      "id": "35bb992d87",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-11",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262976136d/vann-fyrir-moldrikt-folk-adur-en-hann-vard-alraemdur-a-islandi",
+      "title": "Vann fyrir moldríkt fólk áður en hann varð al­ræmdur á Ís­landi",
+      "sum": "„Maður sem fær dóm fyrir tilraun til manndráps er á vissan hátt hættulegur. Og maður sem er uppvís að því að gera ítrekað ákveðna hluti, vissa hluti, er hættulegur. En hann er skrímslavæddur. Hann er gerður að einhvers konar óvini ríkisins og það er ekki sanngjarnt,“ segir Stefán Karl Kristjánsson lögmaður."
+    }
+  },
+  "https://www.visir.is/g/20262976289d/fellu-fra-himinharri-skadabotakrofunni": {
+    "first_seen": "2026-12-12T02:29:58.527029+00:00",
+    "record": {
+      "id": "a272afe7b3",
+      "cat": "vinnumarkadur",
+      "impact": "kerfis",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-11",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262976289d/fellu-fra-himinharri-skadabotakrofunni",
+      "title": "Féllu frá himinhárri skaðabótakröfunni",
+      "sum": "Samhliða undirritun kjarasamnings milli Icelandair og Félags íslenskra atvinnuflugmanna féll Icelandair frá himinhárri skaðabótakröfu á hendur flugmönnum."
+    }
+  },
+  "https://www.visir.is/g/20262976274d/laus-storf-ekki-faerri-fra-upphafi-maelinga": {
+    "first_seen": "2026-12-12T02:29:58.527029+00:00",
+    "record": {
+      "id": "0cae4a6078",
+      "cat": "vinnumarkadur",
+      "impact": "mikil",
+      "dir": "down",
+      "constr": false,
+      "date": "2026-12-11",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262976274d/laus-storf-ekki-faerri-fra-upphafi-maelinga",
+      "title": "Laus störf ekki færri frá upp­hafi mælinga",
+      "sum": "Laus störf á íslenskum vinnumarkaði á þriðja ársfjórðungi í ár voru 1.890 talsins, samanborið við 5.240 talsins á sama tíma í fyrra. Þetta er mesta fækkun lausra starfa milli þriðju ársfjórðunga sem Hagstofan hefur mælt frá upphafi mælinga árið 2019."
+    }
+  },
+  "https://www.visir.is/g/20262976208d/herforingi-felldur-med-bilasprengju": {
+    "first_seen": "2026-12-12T02:29:58.527029+00:00",
+    "record": {
+      "id": "eca41da2ea",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-11",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262976208d/herforingi-felldur-med-bilasprengju",
+      "title": "Her­foringi felldur með bílasprengju",
+      "sum": "Fjórir létu lífið þegar bílasprengja sprakk í Kænugarði í morgun. Þar á meðal var úkraínskur herforingi og háttsettir aðstoðarmenn hans. Serhii Sirchenko er fyrsti úkraínski herforinginn sem fellur í átökunum við Rússa í um tólf ár."
+    }
+  },
+  "https://www.visir.is/g/20262976220d/icelandair-og-flugmenn-hafa-samid": {
+    "first_seen": "2026-12-12T02:29:58.527029+00:00",
+    "record": {
+      "id": "73c304ffe7",
+      "cat": "vinnumarkadur",
+      "impact": "kerfis",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-11",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262976220d/icelandair-og-flugmenn-hafa-samid",
+      "title": "Icelandair og flug­menn hafa samið",
+      "sum": "Icelandair og Félag íslenskra atvinnuflugmanna hafa skrifað undir kjarasamning sem gildir til loka 2028. FÍA hefur aflýst verkfalli sem hófst á miðnætti."
     }
   }
 }
