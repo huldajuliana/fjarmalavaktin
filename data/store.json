@@ -18502,7 +18502,7 @@
       "impact": "nokkur",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "src": "Hagstofan",
       "url": "https://hagstofa.is/utgafur/frettasafn/fyrirtaeki/rekstrar-og-efnahagsyfirlit-2025/",
       "title": "Afkoma fyrirtÃ¦kja nÃ¦r Ã³breytt Ã¡riÃ° 2025",
@@ -21712,7 +21712,7 @@
       "impact": "kerfis",
       "dir": "up",
       "constr": false,
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/arion-banki-breytir-voextum-overdtryggdra-ibudalana-med-fasta-vexti-2026-11-20",
       "title": "Arion banki breyt­ir vöxtum óverðtryggðra íbúðalána með fasta vexti",
@@ -21727,7 +21727,7 @@
       "impact": "nokkur",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/arion-banki-radgjafi-vid-soelu-fjardarkaupa",
       "title": "Arion banki ráðgjafi við sölu Fjarðarkaupa",
@@ -23842,7 +23842,7 @@
       "impact": "mikil",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "src": "Hagstofan",
       "url": "https://hagstofa.is/utgafur/frettasafn/vinnumarkadur/vinnumarkadurinn-i-oktober-2026/",
       "title": "Atvinnuleysi 7% Ã­ oktÃ³ber",
@@ -26682,6 +26682,171 @@
       "url": "https://www.visir.is/g/20262976220d/icelandair-og-flugmenn-hafa-samid",
       "title": "Icelandair og flug­menn hafa samið",
       "sum": "Icelandair og Félag íslenskra atvinnuflugmanna hafa skrifað undir kjarasamning sem gildir til loka 2028. FÍA hefur aflýst verkfalli sem hófst á miðnætti."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/12/fjolmidlafrelsi_ekki_heft_med_nyrri_vidvorun/": {
+    "first_seen": "2026-12-13T01:11:29.822788+00:00",
+    "record": {
+      "id": "d42940d936",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-12",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/12/fjolmidlafrelsi_ekki_heft_med_nyrri_vidvorun/",
+      "title": "Fjölmiðlafrelsi ekki heft með nýrri viðvörun",
+      "sum": "„Fyrirtæki þurfa að gæta sín í því hvernig þau fjalla um verðákvarðanir sínar, og þar með opinberlega,“ segir Páll."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/12/ske_varar_vid_merkjasendingum/": {
+    "first_seen": "2026-12-13T01:11:29.822788+00:00",
+    "record": {
+      "id": "7809e13e69",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-12",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/12/ske_varar_vid_merkjasendingum/",
+      "title": "SKE varar við „merkjasendingum“",
+      "sum": "Samkeppniseftirlitið, SKE, hefur beint „eindregnum varnaðarorðum“ til stjórnenda fyrirtækja og forsvarsmanna hagsmunasamtaka þeirra vegna opinberrar umfjöllunar um mögulega eða fyrirhugaða verðþróun."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/12/thriggja_og_halfs_ars_domur_og_1_7_milljarda_sekt/": {
+    "first_seen": "2026-12-13T01:11:29.822788+00:00",
+    "record": {
+      "id": "fff682b428",
+      "cat": "rikisfjarmal",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-12",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/12/thriggja_og_halfs_ars_domur_og_1_7_milljarda_sekt/",
+      "title": "Þriggja og hálfs árs dómur og 1,7 milljarða sekt",
+      "sum": "Landsréttur hefur dæmt Sigurð Gísla Björnsson, fyrrverandi eiganda og framkvæmdastjóra fiskútflutningsfyrirtækisins Sæmarks-Sjávarafurða, í þriggja og hálfs árs óskilorðsbundið fangelsi og til greiðslu 1.665 milljóna króna sektar fyrir stórfelld skattalaga- og bókhaldsbrot auk peningaþvættis."
+    }
+  },
+  "https://www.visir.is/g/20262976590d/allt-eftir-bokinni-i-vis-bikarkeppni-kvenna": {
+    "first_seen": "2026-12-13T01:11:29.822788+00:00",
+    "record": {
+      "id": "85804f6eac",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-12",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262976590d/allt-eftir-bokinni-i-vis-bikarkeppni-kvenna",
+      "title": "Allt eftir bókinni í Vís bikar­keppni kvenna",
+      "sum": "16-liða úrslit Vís bikarkeppni kvenna hóf göngu sína í dag með sjö leikjum. Haukar, Stjarnan, Njarðvík og KR unnu öll sína leiki fyrr í dag. Keflavík, Breiðablik og Grindavík bættust í pottinn fyrir 8-liða úrslit."
+    }
+  },
+  "https://www.visir.is/g/20262954806d/undarlegt-ad-banani-se-ber-en-jardarber-se-ekki-ber": {
+    "first_seen": "2026-12-13T01:11:29.822788+00:00",
+    "record": {
+      "id": "8ec81b7a7f",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-12",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262954806d/undarlegt-ad-banani-se-ber-en-jardarber-se-ekki-ber",
+      "title": "Undar­legt að banani sé ber en jarðar­ber sé ekki ber",
+      "sum": "Í dag ætlum við aðeins að velta fyrir okkur banana og jarðarberjum. Því það undarlega er að samkvæmt grasafræðinni er banani ber en jarðarber það ekki."
+    }
+  },
+  "https://www.visir.is/g/20262973664d/ahersla-forsaetisradherra-a-kopavog-hafi-komid-verulega-a-ovart": {
+    "first_seen": "2026-12-13T01:11:29.822788+00:00",
+    "record": {
+      "id": "1891274aed",
+      "cat": "vinnumarkadur",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-12",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262973664d/ahersla-forsaetisradherra-a-kopavog-hafi-komid-verulega-a-ovart",
+      "title": "Á­hersla for­sætis­ráð­herra á Kópa­vog hafi komið veru­lega á ó­vart",
+      "sum": "Bæjarstjóri Kópavogs segir að áhersla forsætisráðherra á sveitarfélagið í aðdraganda síðustu sveitarstjórnarkosninga hafi komið verulega á óvart. Bæjarstjórinn segir það ekki stefnu bæjarins að úthluta lóðum til leigufélaga á vegum stéttarfélaganna og segir engar vísbendingar um að tekjulægsti hópurinn sé á flótta frá …"
+    }
+  },
+  "https://www.visir.is/g/20262976561d/slokkvilid-kallad-ut-vegna-bils-i-ljosum-logum": {
+    "first_seen": "2026-12-13T01:11:29.822788+00:00",
+    "record": {
+      "id": "d584fa3a9f",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-12",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262976561d/slokkvilid-kallad-ut-vegna-bils-i-ljosum-logum",
+      "title": "Slökkvi­lið kallað út vegna bíls í ljósum logum",
+      "sum": "Slökkviliðið var kallað út um fimmleytið síðdegis í dag vegna bíls sem stóð í ljósum logum við Suðurtún á Álftanesi. Að sögn varðstjóra gekk vel að slökkva eldinn en enn sé óljóst hver upptök hans hafi verið."
+    }
+  },
+  "https://www.visir.is/g/20262976559d/danielle-rodriguez-sneri-aftur-i-bikarsigri": {
+    "first_seen": "2026-12-13T01:11:29.822788+00:00",
+    "record": {
+      "id": "155bb6230b",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-12",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262976559d/danielle-rodriguez-sneri-aftur-i-bikarsigri",
+      "title": "Danielle Rodriguez snéri aftur í bikarsigri",
+      "sum": "16-liða úrslit Vís bikarkeppni kvenna hóf göngu sína í dag með sjö leikjum. Haukar, Stjarnan, Njarðvík og KR unnu öll sína leiki og eru komin áfram."
+    }
+  },
+  "https://www.visir.is/g/20262976556d/einum-sleppt-og-onnur-tvo-i-gaesluvardhald": {
+    "first_seen": "2026-12-13T01:11:29.822788+00:00",
+    "record": {
+      "id": "632112e4a4",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-12",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262976556d/einum-sleppt-og-onnur-tvo-i-gaesluvardhald",
+      "title": "Einum sleppt og önnur tvö í gæslu­varð­hald",
+      "sum": "Karl og kona voru í dag úrskurðuð í gæsluvarðhald til 18. desember að kröfu Lögreglunnar á höfuðborgarsvæðinu í þágu rannsóknar hennar á mannsláti í Kópavogi í ágúst."
+    }
+  },
+  "https://www.visir.is/g/20262976043d/fleiri-leita-adstodar-vegna-jolahaldsins": {
+    "first_seen": "2026-12-13T01:11:29.822788+00:00",
+    "record": {
+      "id": "65aca26613",
+      "cat": "vinnumarkadur",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-12",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262976043d/fleiri-leita-adstodar-vegna-jolahaldsins",
+      "title": "Fleiri leita að­stoðar vegna jóla­haldsins",
+      "sum": "Fleiri leita aðstoðar hjálparsamtaka vegna jólahaldsins í ár en í fyrra. Formaður Mæðrastyrksnefndar telur aukið atvinnuleysi hafa áhrif og félagsráðgjafi hjá Hjálparstarfi kirkjunnar segir fólk fast í greipum fátæktar og þurfa aðstoð ár eftir ár."
+    }
+  },
+  "https://www.visir.is/g/20262976540d/listin-ad-hlusta-an-thess-ad-heyra": {
+    "first_seen": "2026-12-13T01:11:29.822788+00:00",
+    "record": {
+      "id": "0a6035d519",
+      "cat": "rikisfjarmal",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-12",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262976540d/listin-ad-hlusta-an-thess-ad-heyra",
+      "title": "Listin að hlusta án þess að heyra",
+      "sum": "Eftir hitafund í Aratungu í vikunni er óhætt að segja að íbúar í uppsveitum séu hugsi og vonsviknir. Á fundinn sem var boðaður af Kristrúnu Frostadóttur, forsætisráðherra og formanni Samfylkingarinnar, mætti húsfyllir af fólki úr uppsveitum og ferðaþjónustu sem hefur haft miklar áhyggjur af skattlagningar áformum …"
     }
   }
 }
