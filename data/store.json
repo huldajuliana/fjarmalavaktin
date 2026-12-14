@@ -18502,7 +18502,7 @@
       "impact": "nokkur",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "src": "Hagstofan",
       "url": "https://hagstofa.is/utgafur/frettasafn/fyrirtaeki/rekstrar-og-efnahagsyfirlit-2025/",
       "title": "Afkoma fyrirtÃ¦kja nÃ¦r Ã³breytt Ã¡riÃ° 2025",
@@ -21712,7 +21712,7 @@
       "impact": "kerfis",
       "dir": "up",
       "constr": false,
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/arion-banki-breytir-voextum-overdtryggdra-ibudalana-med-fasta-vexti-2026-11-20",
       "title": "Arion banki breyt­ir vöxtum óverðtryggðra íbúðalána með fasta vexti",
@@ -21727,7 +21727,7 @@
       "impact": "nokkur",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/arion-banki-radgjafi-vid-soelu-fjardarkaupa",
       "title": "Arion banki ráðgjafi við sölu Fjarðarkaupa",
@@ -23842,7 +23842,7 @@
       "impact": "mikil",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "src": "Hagstofan",
       "url": "https://hagstofa.is/utgafur/frettasafn/vinnumarkadur/vinnumarkadurinn-i-oktober-2026/",
       "title": "Atvinnuleysi 7% Ã­ oktÃ³ber",
@@ -26847,6 +26847,156 @@
       "url": "https://www.visir.is/g/20262976540d/listin-ad-hlusta-an-thess-ad-heyra",
       "title": "Listin að hlusta án þess að heyra",
       "sum": "Eftir hitafund í Aratungu í vikunni er óhætt að segja að íbúar í uppsveitum séu hugsi og vonsviknir. Á fundinn sem var boðaður af Kristrúnu Frostadóttur, forsætisráðherra og formanni Samfylkingarinnar, mætti húsfyllir af fólki úr uppsveitum og ferðaþjónustu sem hefur haft miklar áhyggjur af skattlagningar áformum …"
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/13/telur_atvinnuleysi_hafa_aukist_minna_en_tolur_syna/": {
+    "first_seen": "2026-12-14T00:56:06.731048+00:00",
+    "record": {
+      "id": "0273b80ab6",
+      "cat": "vinnumarkadur",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-13",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/13/telur_atvinnuleysi_hafa_aukist_minna_en_tolur_syna/",
+      "title": "Telur atvinnuleysi hafa aukist minna en tölur sýna",
+      "sum": "Fjármála- og efnahagsráðuneytið telur að atvinnuleysi hafi ekki aukist eins mikið og tölur Hagstofu Íslands gefa til kynna."
+    }
+  },
+  "https://www.visir.is/g/20262976905d/party-aldarinnar-hja-ninu-dogg-og-gisla-erni": {
+    "first_seen": "2026-12-14T00:56:06.731048+00:00",
+    "record": {
+      "id": "bc563f37cf",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-13",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262976905d/party-aldarinnar-hja-ninu-dogg-og-gisla-erni",
+      "title": "Partý aldarinnar hjá Nínu Dögg og Gísla Erni",
+      "sum": "Leikarahjónin Gísli Örn Garðarsson og Nína Dögg Filippusdóttir héldu eitt af partýjum ársins í gamla Landsbankahúsinu í miðbæ Reykjavíkur á laugardagskvöldið. Þakið ætlaði af húsinu þegar Stefán Hilmarsson og Eyjólfur Kristjánsson sungu Draum um Nínu þar sem gestgjafinn gerði dúett að kvartett þegar líða tók á lagið."
+    }
+  },
+  "https://www.visir.is/g/20262976862d/-alltaf-jafn-skemmtilegt-og-eg-hef-spilad-helviti-marga-": {
+    "first_seen": "2026-12-14T00:56:06.731048+00:00",
+    "record": {
+      "id": "19f602d23a",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-13",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262976862d/-alltaf-jafn-skemmtilegt-og-eg-hef-spilad-helviti-marga-",
+      "title": "„Alltaf jafn skemmti­legt og ég hef spilað hel­víti marga“",
+      "sum": "Gunnar Magnússon, þjálfari Hauka, var að vonum ánægður eftir 37-34 sigur gegn FH á Ásvöllum í kvöld. Gunnar segir Hafnarfjarðarslagina alltaf jafn skemmtilega og sigurinn einstaklega sætan svona rétt fyrir jól."
+    }
+  },
+  "https://www.visir.is/g/20262976785d/skattahaekkun-laumad-fram-hja-thinginu": {
+    "first_seen": "2026-12-14T00:56:06.731048+00:00",
+    "record": {
+      "id": "5202e01dc1",
+      "cat": "rikisfjarmal",
+      "impact": "mikil",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-13",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262976785d/skattahaekkun-laumad-fram-hja-thinginu",
+      "title": "Skatta­hækkun laumað fram hjá þinginu",
+      "sum": "Það þarf ekki að skoða fréttamiðla lengi til að komast að þeirri niðurstöðu að skattahækkanir eru það eina sem sitjandi ríkisstjórn elskar meira en ný útgjöld og lántökur."
+    }
+  },
+  "https://www.visir.is/g/20262976815d/noregsmeistarar-i-fimmta-sinn-a-sidustu-sjo-arum": {
+    "first_seen": "2026-12-14T00:56:06.731048+00:00",
+    "record": {
+      "id": "7374df5e35",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-13",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262976815d/noregsmeistarar-i-fimmta-sinn-a-sidustu-sjo-arum",
+      "title": "Noregsmeistarar í fimmta sinn á síðustu sjö árum",
+      "sum": "Bödo/Glimt eru Noregsmeistarar 2026 en þetta varð ljóst eftir lokaumferð norsku úrvalsdeildarinnar sem fram fór í dag."
+    }
+  },
+  "https://www.visir.is/g/20262975441d/vinsaelast-ad-gefa-heimbod-og-tveggja-tima-adstod": {
+    "first_seen": "2026-12-14T00:56:06.731048+00:00",
+    "record": {
+      "id": "2d6341405a",
+      "cat": "hagvoxtur",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-13",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262975441d/vinsaelast-ad-gefa-heimbod-og-tveggja-tima-adstod",
+      "title": "Vin­sælast að gefa heim­boð og tveggja tíma að­stoð",
+      "sum": "Á vefnum Fallegasta gjöfin er hægt að panta pössunarklippikort, gjafabréf fyrir tveggja tíma aðstoð og fullkomnu stefnumóti. Teymisstjóri hringrásarhagkerfisins hjá Umhverfis- og orkustofnun, UOS, segir sumum gjafabréfum á vefnum fylgja kostnaður en hann sé hægt að útfæra í sameiningu."
+    }
+  },
+  "https://www.visir.is/g/20262976802d/logregla-kollud-til-vegna-alvarlegs-vinnuslyss": {
+    "first_seen": "2026-12-14T00:56:06.731048+00:00",
+    "record": {
+      "id": "495db26637",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-13",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262976802d/logregla-kollud-til-vegna-alvarlegs-vinnuslyss",
+      "title": "Lög­regla kölluð til vegna al­var­legs vinnu­slyss",
+      "sum": "Lögreglu á stöð 2, sem sinnir verkefnum í Hafnarfirði, Garðabæ og á Álftanesi, barst í dag tilkynning um nokkuð alvarlegt vinnuslys. Í dagbók kemur ekkert fram um málsatriði nema að það hafi verið frekar mikil blæðing, ekki sé unnt að greina frá fleiru að svo stöddu."
+    }
+  },
+  "https://www.visir.is/g/20262976787d/fjarmalaradherra-styrkir-meta-og-alphabet-um-1.000-milljonir": {
+    "first_seen": "2026-12-14T00:56:06.731048+00:00",
+    "record": {
+      "id": "123739fdec",
+      "cat": "rikisfjarmal",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-13",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262976787d/fjarmalaradherra-styrkir-meta-og-alphabet-um-1.000-milljonir",
+      "title": "Fjár­mála­ráð­herra styrkir Meta og Alphabet um 1.000 milljónir",
+      "sum": "Fjármála- og efnahagsráðherra átti að skila tillögum um skattlagningu erlendra tæknirisa vorið 2026. Þær komu ekki. Ég hef verið í samskiptum við ráðuneytið undanfarið og í svari ráðuneytisins kemur fram að enn hafi ekki verið ákveðið hvort þær verði lagðar fram vorið 2027 sem væri þá ári of seint."
+    }
+  },
+  "https://www.visir.is/g/20262976271d/uppgjorid-haukar-fh-37-34-raud-jol-i-hafnarfirdi": {
+    "first_seen": "2026-12-14T00:56:06.731048+00:00",
+    "record": {
+      "id": "7cc7490fe6",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-13",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262976271d/uppgjorid-haukar-fh-37-34-raud-jol-i-hafnarfirdi",
+      "title": "Upp­gjörið: Haukar - FH 37-34| Rauð jól í Hafnar­firði",
+      "sum": "Haukar fögnuðu 37-34 sigri gegn FH í stórskemmtilegum Hafnarfjarðarslag í Olís-deild karla í handbolta á Ásvöllum í kvöld. Heimamenn sneru taflinu sér í vil með frábærum síðari hálfleik og fara því í jólafríið á toppi deildarinnar."
+    }
+  },
+  "https://www.visir.is/g/20262976261d/a-toppnum-a-joladag-eftir-langthradan-sigur": {
+    "first_seen": "2026-12-14T00:56:06.731048+00:00",
+    "record": {
+      "id": "df3530a341",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-13",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262976261d/a-toppnum-a-joladag-eftir-langthradan-sigur",
+      "title": "Á toppnum á jóla­dag eftir langþráðan sigur",
+      "sum": "Nú er orðið ljóst að Arsenal verður í efsta sæti ensku úrvalsdeildarinnar í fótbolta þegar jólin ganga í garð þó að ein umferð sé eftir fram að því. Arsenal valtaði yfir Bournemouth á heimavelli í dag, 4-1."
     }
   }
 }
