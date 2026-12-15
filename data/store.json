@@ -18502,7 +18502,7 @@
       "impact": "nokkur",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "src": "Hagstofan",
       "url": "https://hagstofa.is/utgafur/frettasafn/fyrirtaeki/rekstrar-og-efnahagsyfirlit-2025/",
       "title": "Afkoma fyrirtÃ¦kja nÃ¦r Ã³breytt Ã¡riÃ° 2025",
@@ -21712,7 +21712,7 @@
       "impact": "kerfis",
       "dir": "up",
       "constr": false,
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/arion-banki-breytir-voextum-overdtryggdra-ibudalana-med-fasta-vexti-2026-11-20",
       "title": "Arion banki breyt­ir vöxtum óverðtryggðra íbúðalána með fasta vexti",
@@ -21727,7 +21727,7 @@
       "impact": "nokkur",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/arion-banki-radgjafi-vid-soelu-fjardarkaupa",
       "title": "Arion banki ráðgjafi við sölu Fjarðarkaupa",
@@ -23842,7 +23842,7 @@
       "impact": "mikil",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "src": "Hagstofan",
       "url": "https://hagstofa.is/utgafur/frettasafn/vinnumarkadur/vinnumarkadurinn-i-oktober-2026/",
       "title": "Atvinnuleysi 7% Ã­ oktÃ³ber",
@@ -26997,6 +26997,231 @@
       "url": "https://www.visir.is/g/20262976261d/a-toppnum-a-joladag-eftir-langthradan-sigur",
       "title": "Á toppnum á jóla­dag eftir langþráðan sigur",
       "sum": "Nú er orðið ljóst að Arsenal verður í efsta sæti ensku úrvalsdeildarinnar í fótbolta þegar jólin ganga í garð þó að ein umferð sé eftir fram að því. Arsenal valtaði yfir Bournemouth á heimavelli í dag, 4-1."
+    }
+  },
+  "https://sa.is/frettatengt/frettir/38-staerstu-telja-faekkun-starfsfolks-framundan": {
+    "first_seen": "2026-12-15T06:40:25.808153+00:00",
+    "record": {
+      "id": "5734e0cf5a",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "down",
+      "constr": false,
+      "date": "2026-12-14",
+      "src": "Samtök atvinnulífsins",
+      "url": "https://sa.is/frettatengt/frettir/38-staerstu-telja-faekkun-starfsfolks-framundan",
+      "title": "38% stærstu telja fækkun starfsfólks framundan",
+      "sum": "Könnun 400 stærstu sýnir svartsýni framundan, fimmta ársfjórðunginn í röð"
+    }
+  },
+  "https://asi.is/ny-gjaldskra-leikskola-thyngir-byrdar-barnafjolskyldna/": {
+    "first_seen": "2026-12-15T06:40:25.808153+00:00",
+    "record": {
+      "id": "3cc987ee2b",
+      "cat": "vinnumarkadur",
+      "impact": "mikil",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-14",
+      "src": "ASÍ",
+      "url": "https://asi.is/ny-gjaldskra-leikskola-thyngir-byrdar-barnafjolskyldna/",
+      "title": "Ný gjaldskrá leikskóla þyngir byrðar barnafjölskyldna",
+      "sum": "Á morgun verða teknar fyrir í borgarstjórn Reykjavíkur tillögur að breytingum á gjaldskrá og skipulagi leikskóla borgarinnar. Eins og ASÍ benti á í síðustu viku ganga boðaðar hækkanir þvert á fyrirheit sveitarfélaganna um að halda hækkunum á almennum gjaldskrám innan 2,5% á árinu 2027."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/14/dadi_telur_rumlega_tiu_milljarda_halla_oliklegan/": {
+    "first_seen": "2026-12-15T06:40:25.808153+00:00",
+    "record": {
+      "id": "f5e02f86ef",
+      "cat": "rikisfjarmal",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-14",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/14/dadi_telur_rumlega_tiu_milljarda_halla_oliklegan/",
+      "title": "Daði telur rúmlega tíu milljarða halla ólíklegan",
+      "sum": "Daði Már Kristófersson, fjármála- og efnahagsráðherra, telur ólíklegt að halli ríkissjóðs verði rúmlega tíu milljarðar króna árið 2027, eins og sviðsmynd ráðuneytis hans gefur til kynna."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/14/greidir_20_5_milljarda/": {
+    "first_seen": "2026-12-15T06:40:25.808153+00:00",
+    "record": {
+      "id": "05d0790761",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-14",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/14/greidir_20_5_milljarda/",
+      "title": "Greiðir 20,5 milljarða",
+      "sum": "Stjórnvöld í Litháen hafa náð samkomulagi við pólska olíurisann Orlen um fyrirhugaða skattlagningu á umframhagnað olíufyrirtækja."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/14/ekki_vit_i_odru_en_ad_gripa_taekifaerid/": {
+    "first_seen": "2026-12-15T06:40:25.808153+00:00",
+    "record": {
+      "id": "5b1aacc01b",
+      "cat": "verdbolga",
+      "impact": "kerfis",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-14",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/14/ekki_vit_i_odru_en_ad_gripa_taekifaerid/",
+      "title": "Ekki vit í öðru en að grípa tækifærið",
+      "sum": "Daði Már Kristófersson segir að aðgerðir ríkisstjórnarinnar sem voru kynntar fyrr í dag muni ekki verða til þess að verðbólgan aukist."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/14/mesta_uthlutun_til_hagkvaemra_ibuda_hingad_til/": {
+    "first_seen": "2026-12-15T06:40:25.808153+00:00",
+    "record": {
+      "id": "0a15a070b2",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-14",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/14/mesta_uthlutun_til_hagkvaemra_ibuda_hingad_til/",
+      "title": "Mesta úthlutun til hagkvæmra íbúða hingað til",
+      "sum": "Úthluta á stofnframlögum til byggingar 1.200 hagkvæmra íbúða á þessu ári, en það er mesti fjöldi sem farið hefur í þennan málaflokk hingað til. Mikil umframeftirspurn varð eftir þessum framlögum í lok árs og ætlar ríkisstjórnin að bregðast við með því að bæta nokkrum milljörðum í úthlutunina."
+    }
+  },
+  "https://www.mbl.is/200milur/frettir/2026/12/14/samthykkja_aukid_hlutafe_i_arctic_fish/": {
+    "first_seen": "2026-12-15T06:40:25.808153+00:00",
+    "record": {
+      "id": "87f3349878",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-14",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/200milur/frettir/2026/12/14/samthykkja_aukid_hlutafe_i_arctic_fish/",
+      "title": "Samþykkja aukið hlutafé í Arctic Fish",
+      "sum": "Hluthafar í Arctic Fish Holding AS hafa samþykkt hlutafjáraukningu að andvirði tæplega 2,3 milljarða króna. Síldarvinnslan leggur til fjármuni og Mowi breytir skuld í hlutafé."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/14/segir_vanhugsadan_skatt_daemdan_til_ad_mistakast/": {
+    "first_seen": "2026-12-15T06:40:25.808153+00:00",
+    "record": {
+      "id": "ce29a524f3",
+      "cat": "rikisfjarmal",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-14",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/14/segir_vanhugsadan_skatt_daemdan_til_ad_mistakast/",
+      "title": "Segir vanhugsaðan skatt dæmdan til að mistakast",
+      "sum": "Ríkisstjórnin á að draga fyrirhugaða gjaldtöku á ferðamannastöðum til baka að mati Friðriks Pálssonar hótelhaldara, sem segir í aðsendri grein í Morgunblaðinu í dag að leiðin sé afar vanhugsuð og í raun dæmd til að mistakast."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/14/islenskir_bankar_lentir_i_erfidri_stodu/": {
+    "first_seen": "2026-12-15T06:40:25.808153+00:00",
+    "record": {
+      "id": "9c4a9e4f58",
+      "cat": "rikisfjarmal",
+      "impact": "mikil",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-14",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/14/islenskir_bankar_lentir_i_erfidri_stodu/",
+      "title": "Íslenskir bankar lentir í erfiðri stöðu",
+      "sum": "„Ef íslensku bankarnir byggju við sömu reglur og sömu umgjörð og erlendu bankarnir þá gætum við haldið öllum þessum viðskiptum innanlands,“ segir Heiðar Guðjónsson stjórnarformaður Íslandsbanka um sókn erlendra banka inn á íslenskan fyrirtækjamarkað."
+    }
+  },
+  "https://www.visir.is/g/20262977538d/erum-vid-ad-leysa-husnaedisvandann-eda-nidurgreida-hann-": {
+    "first_seen": "2026-12-15T06:40:25.808153+00:00",
+    "record": {
+      "id": "17878be0c4",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-15",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262977538d/erum-vid-ad-leysa-husnaedisvandann-eda-nidurgreida-hann-",
+      "title": "Erum við að leysa húsnæðisvandann eða \nniður­greiða hann?",
+      "sum": "Í Kastljósi 14. desember ræddu þeir Þorsteinn Víglundsson, formaður Samtaka iðnaðarins, og Ragnar Þór Ingólfsson, félags- og húsnæðismálaráðherra, stöðuna á íslenskum húsnæðismarkaði og ákvarðanir ríkisstjórnarinnar um stofnframlög til byggingar um 1.200 almennra íbúða á árinu 2026."
+    }
+  },
+  "https://www.visir.is/g/20262977469d/logi-styrdi-njardvikingum-i-atta-lida-urslitin": {
+    "first_seen": "2026-12-15T06:40:25.808153+00:00",
+    "record": {
+      "id": "b9f4f040b2",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-14",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262977469d/logi-styrdi-njardvikingum-i-atta-lida-urslitin",
+      "title": "Logi stýrði Njarðvíkingum í átta liða úr­slitin",
+      "sum": "Njarðvík, Valur og Snæfell tryggðu sér öll sæti í átta liða úrslitum VÍS-bikars karla í körfubolta í kvöld."
+    }
+  },
+  "https://www.visir.is/g/20262977431d/-haekkunin-til-gaeslunnar-er-minni-a-naesta-ari-": {
+    "first_seen": "2026-12-15T06:40:25.808153+00:00",
+    "record": {
+      "id": "2dc0883e8f",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-14",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262977431d/-haekkunin-til-gaeslunnar-er-minni-a-naesta-ari-",
+      "title": "„Hækkunin til Gæslunnar er minni á næsta ári“",
+      "sum": "Dómsmálaráðherra hafnar því að Landhelgisgæslan búi við „harðan niðurskurð“. Þrátt fyrir 2,5 prósenta aðhaldskröfu og lækkun á framlögum milli ára segir hún að fjárheimildir Gæslunnar séu enn hærri heldur en í tíð fyrri ríkisstjórnar."
+    }
+  },
+  "https://www.visir.is/g/20262977364d/170-milljonir-krona-i-frjalsithrottasvaedid-i-kaplakrika": {
+    "first_seen": "2026-12-15T06:40:25.808153+00:00",
+    "record": {
+      "id": "598a45d592",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-14",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262977364d/170-milljonir-krona-i-frjalsithrottasvaedid-i-kaplakrika",
+      "title": "170 milljónir króna í frjálsíþróttasvæðið í Kapla­krika",
+      "sum": "FH-ingar ætla að leggjast í umfangsmiklar endurbætur á frjálsíþróttavellinum í Kaplakrika og fá til þess mikinn fjárhagsstuðning frá Hafnarfjarðarbæ."
+    }
+  },
+  "https://www.visir.is/g/20262977263d/vatnsframleidandi-i-olfusi-med-halfsmilljards-krofu-i-liv-golf": {
+    "first_seen": "2026-12-15T06:40:25.808153+00:00",
+    "record": {
+      "id": "6a17b74261",
+      "cat": "gjaldthrot",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-14",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262977263d/vatnsframleidandi-i-olfusi-med-halfsmilljards-krofu-i-liv-golf",
+      "title": "Vatns­fram­leiðandi í Ölfusi með hálfs­milljarðs kröfu í LIV Golf",
+      "sum": "Evrópski drykkjarframleiðandinn Icelandic Glacial sem selur íslenskt vatn úr Ölfussi gerir kröfu um rúmlega hálfan milljarð króna úr þrotabúi LIV-golfmótaraðarinnar. Ólíklegt er að kröfuhafar fáir nokkuð fyrir sinn snúð eftir gjaldþrot sádiarabíska íþróttaþvottarævintýrisins."
+    }
+  },
+  "https://www.visir.is/g/20262977409d/svartsynni-en-i-faraldrinum-og-timi-kominn-a-adgerdir": {
+    "first_seen": "2026-12-15T06:40:25.808153+00:00",
+    "record": {
+      "id": "a6fd5a56b3",
+      "cat": "vinnumarkadur",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-14",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262977409d/svartsynni-en-i-faraldrinum-og-timi-kominn-a-adgerdir",
+      "title": "Svart­sýnni en í far­aldrinum og tími kominn á að­gerðir",
+      "sum": "Niðurstöður viðhorfs stjórnenda stærstu fyrirtækja landsins til aðstæðna í efnahagslífinu eru mikið áhyggjuefni að mati formanna Samtakanna atvinnulífsins og VR sem segja tíma kominn á aðgerðir."
     }
   }
 }
