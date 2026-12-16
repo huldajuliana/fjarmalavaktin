@@ -18502,7 +18502,7 @@
       "impact": "nokkur",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "src": "Hagstofan",
       "url": "https://hagstofa.is/utgafur/frettasafn/fyrirtaeki/rekstrar-og-efnahagsyfirlit-2025/",
       "title": "Afkoma fyrirtÃ¦kja nÃ¦r Ã³breytt Ã¡riÃ° 2025",
@@ -23842,7 +23842,7 @@
       "impact": "mikil",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "src": "Hagstofan",
       "url": "https://hagstofa.is/utgafur/frettasafn/vinnumarkadur/vinnumarkadurinn-i-oktober-2026/",
       "title": "Atvinnuleysi 7% Ã­ oktÃ³ber",
@@ -27417,6 +27417,291 @@
       "url": "https://www.visir.is/g/20262977546d/guterres-kvedur-en-enginn-eftirmadur-i-sjonmali",
       "title": "Guter­res kveður en enginn eftir­maður í sjón­máli",
       "sum": "Ekki er ljóst hver verður eftirmaður Antonio Guterres í starfi aðalframkvæmdastjóra Sameinuðu þjóðanna en skipunartími hins portúgalska Guterres rennur út um áramótin. Fulltrúi Bandaríkjanna gagnrýndi Guterres harðlega á kveðjufundi í gær."
+    }
+  },
+  "https://sa.is/frettatengt/frettir/mikil-andstada-laekkunar-endurgreidslu-vinnu-a-verkstad": {
+    "first_seen": "2026-12-16T04:20:51.199734+00:00",
+    "record": {
+      "id": "1d027567a0",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "down",
+      "constr": false,
+      "date": "2026-12-15",
+      "src": "Samtök atvinnulífsins",
+      "url": "https://sa.is/frettatengt/frettir/mikil-andstada-laekkunar-endurgreidslu-vinnu-a-verkstad",
+      "title": "Könnun: Mikil andstaða lækkunar endurgreiðslu vinnu á verkstað",
+      "sum": ""
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/15/einn_adili_skuldar_blaa_loninu_865_milljonir/": {
+    "first_seen": "2026-12-16T04:20:51.199734+00:00",
+    "record": {
+      "id": "cf95c792b2",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-15",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/15/einn_adili_skuldar_blaa_loninu_865_milljonir/",
+      "title": "Einn aðili skuldar Bláa lóninu 865 milljónir",
+      "sum": "Enn á eftir að greiða fyrir hlutabréf að andvirði rúmlega eins milljarðs króna í hlutafjárútboði Bláa lónsins sem lauk í síðasta mánuði. Þar af má rekja 865 milljónir króna, eða rúmlega 86% ógreiddrar fjárhæðar, til eins aðila."
+    }
+  },
+  "https://www.mbl.is/bill/frettir/2026/12/15/xpeng_g6_langmest_seldi_billinn/": {
+    "first_seen": "2026-12-16T04:20:51.199734+00:00",
+    "record": {
+      "id": "cc019dc1cb",
+      "cat": "hagvoxtur",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-15",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/bill/frettir/2026/12/15/xpeng_g6_langmest_seldi_billinn/",
+      "title": "Xpeng G6 langmest seldi bíllinn",
+      "sum": "Rafbíllinn G6 frá kínverska bílaframleiðandanum Xpeng var langmest seldi bíllinn hér á landi í nóvembermánuði. Seldist hann í nær tvöfalt fleiri eintökum en næstvinsælasta bílgerðin. Þetta má lesa úr nýjustu tölum Samgöngustofu um nýskráningar fólksbíla hér á landi"
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/15/vilja_haekka_kaupaukathak_ur_25_prosent_i_75_prosen/": {
+    "first_seen": "2026-12-16T04:20:51.199734+00:00",
+    "record": {
+      "id": "a8581aa1a5",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-15",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/15/vilja_haekka_kaupaukathak_ur_25_prosent_i_75_prosen/",
+      "title": "Vilja hækka kaupaukaþak úr 25% í 75%",
+      "sum": "Hildur Sverrisdóttir og Jens Garðar Helgason, þingmenn Sjálfstæðisflokksins, leggja til að hámark kaupauka hjá fjármálafyrirtækjum hækki úr 25% í 75% af föstum starfskjörum."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/15/skattar_haekka_umfram_2_5_prosent_i_tiu_sveitarfelo/": {
+    "first_seen": "2026-12-16T04:20:51.199734+00:00",
+    "record": {
+      "id": "0ba31fc18c",
+      "cat": "rikisfjarmal",
+      "impact": "mikil",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-15",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/15/skattar_haekka_umfram_2_5_prosent_i_tiu_sveitarfelo/",
+      "title": "Skattar hækka umfram 2,5% í tíu sveitarfélögum",
+      "sum": "Fasteignaskattar á atvinnuhúsnæði hækka umfram 2,5% í tíu af tólf stærstu sveitarfélögum landsins á næsta ári. Hækkunin verður mest á Seltjarnarnesi, þar sem skattgreiðslur fyrirtækja aukast um 43,5%."
+    }
+  },
+  "https://www.visir.is/g/20262978176d/segir-ruv-med-algjorlega-galid-frettamat-": {
+    "first_seen": "2026-12-16T04:20:51.199734+00:00",
+    "record": {
+      "id": "bf73c38779",
+      "cat": "rikisfjarmal",
+      "impact": "kerfis",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-15",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262978176d/segir-ruv-med-algjorlega-galid-frettamat-",
+      "title": "Segir Rúv með „al­gjör­lega galið frétta­mat“",
+      "sum": "Einar Þorsteinsson borgarráðsforseti telur fréttamat Ríkisútvarpsins, síns gamla vinnustaðar, „algjörlega galið“ er varðar umfjöllun um breytingar á leikskólagjöldum annars vegar og fjárlög hins vegar. Fulltrúi Sjálfstæðisflokksins í stjórn RÚV gerir sömuleiðis athugasemd við umfjöllunina."
+    }
+  },
+  "https://www.visir.is/g/20262978182d/-hugarfarid-var-ad-syna-theim-hvad-vid-getum-": {
+    "first_seen": "2026-12-16T04:20:51.199734+00:00",
+    "record": {
+      "id": "9303e7a91c",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-15",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262978182d/-hugarfarid-var-ad-syna-theim-hvad-vid-getum-",
+      "title": "„Hugar­farið var að sýna þeim hvað við getum“",
+      "sum": "Valur vann gríðarlega mikilvægan sigur, 75-77, á Njarðvík í IceMar höllinni í kvöld þegar tíunda umferð Bónus deild kvenna hóf göngu sína. Njarðvík sló Val út í bikarnum um helgina og náði Valur að svara fyrir sig í kvöld í deildinni. Þóranna Kika Hodge-Carr átti stórleik fyrir Val og hún ræddi við Vísi eftir leik."
+    }
+  },
+  "https://www.visir.is/g/20262977929d/vilja-ekki-thetta-folk-i-sitt-naerumhverfi": {
+    "first_seen": "2026-12-16T04:20:51.199734+00:00",
+    "record": {
+      "id": "2347e9a0d5",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-15",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262977929d/vilja-ekki-thetta-folk-i-sitt-naerumhverfi",
+      "title": "Vilja ekki „þetta fólk“ í sitt nærumhverfi",
+      "sum": "Framkvæmdastýru Samhjálpar dreymir um að finna kaffistofunni gott húsnæði en einnig að viðhorf til hennar breytist. Leiðtogi Fíladelfíukirkjunnar gagnrýnir hversu erfitt er fyrir félagsleg úrræði að finna sér húsnæði í þjóðfélaginu í dag og deildarstjóri hjá REykjavík segir fólk finna ótal afsakanir fyrir því að …"
+    }
+  },
+  "https://www.visir.is/g/20262977865d/-eg-er-ad-laera-ad-vera-glod-an-samviskubits-": {
+    "first_seen": "2026-12-16T04:20:51.199734+00:00",
+    "record": {
+      "id": "5a8494f5d0",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-15",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262977865d/-eg-er-ad-laera-ad-vera-glod-an-samviskubits-",
+      "title": "„Ég er að læra að vera glöð án sam­visku­bits“",
+      "sum": "Suma daga sækir sorgin og söknuðurinn harkalega að Hilmu Dögg Hávarðardóttur en inn á milli eru gleðistundir sem hún er að læra að njóta án samviskubits. Ævi hennar hefur verið lituð af fíknisjúkdómum á margvíslegan hátt en hún hefur varið síðustu árum í að læra að þekkja tilfinningar sínar, leyfa þeim að flæða og …"
+    }
+  },
+  "https://www.visir.is/g/20262978136d/fjarhagsaaetlun-hafnarfjardar-samstada-um-ny-og-betri-vinnubrogd": {
+    "first_seen": "2026-12-16T04:20:51.199734+00:00",
+    "record": {
+      "id": "07afa7c58a",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-15",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262978136d/fjarhagsaaetlun-hafnarfjardar-samstada-um-ny-og-betri-vinnubrogd",
+      "title": "Fjár­hags­á­ætlun Hafnar­fjarðar - sam­staða um ný og betri vinnu­brögð",
+      "sum": "Fjárhagsáætlun Hafnarfjarðar var einróma samþykkt í bæjarstjórn í byrjun mánaðarins. Veruleg tíðindi felast í samstöðu bæjarstjórnar því alveg nýr tónn var sleginn í fjárhagsáætluninni. Ekki verður lengur treyst á óraunhæfar framtíðartekjur eða einskiptis tekjur við lóðasölu og sölu byggingarréttar."
+    }
+  },
+  "https://www.visir.is/g/20262978140d/nullid-stora": {
+    "first_seen": "2026-12-16T04:20:51.199734+00:00",
+    "record": {
+      "id": "0e5f94e559",
+      "cat": "rikisfjarmal",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-15",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262978140d/nullid-stora",
+      "title": "Núllið stóra",
+      "sum": "Í haust kynnti ríkisstjórnin með pompi og prakt frumvarp til fjárlaga fyrir árið 2027. Forsætisráðherra teiknaði við það tilefni stórt svart núll á töflu svo enginn færi á mis við þennan mikla áfanga. Hallarekstur ríkissjóðs átti að heyra sögunni til."
+    }
+  },
+  "https://www.visir.is/g/20262978056d/messi-fekk-yfirburdakosningu-og-sendi-stort-fadmlag": {
+    "first_seen": "2026-12-16T04:20:51.199734+00:00",
+    "record": {
+      "id": "70204d74cc",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-15",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262978056d/messi-fekk-yfirburdakosningu-og-sendi-stort-fadmlag",
+      "title": "Messi fékk yfirburðakosningu og sendi stórt faðm­lag",
+      "sum": "Lionel Messi var í dag útnefndur besti leikmaður bandarísku MLS-deildarinnar árið 2026 og varð þar með fyrsti leikmaðurinn í sögu deildarinnar til að hljóta verðlaunin þrjú tímabil í röð."
+    }
+  },
+  "https://www.visir.is/g/20262978085d/fjarfestir-i-865-milljona-krona-vanskilum": {
+    "first_seen": "2026-12-16T04:20:51.199734+00:00",
+    "record": {
+      "id": "c61b47d248",
+      "cat": "gjaldthrot",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-15",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262978085d/fjarfestir-i-865-milljona-krona-vanskilum",
+      "title": "Fjár­festir í 865 milljóna króna van­skilum",
+      "sum": "Enn hafa ekki allir þeir sem keyptu í Bláa lóninu í nóvember staðið skil á greiðslum fyrir hlutabréf sín. Þar á meðal eru 865 milljónir króna í vanskilum frá einum og sama fjárfesti en gjalddagi var fyrir tæpum fjórum vikum."
+    }
+  },
+  "https://www.visir.is/g/20262977889d/uppgjorid-njardvik-valur-75-77-valskonur-hefndu-fyrir-bikartapid": {
+    "first_seen": "2026-12-16T04:20:51.199734+00:00",
+    "record": {
+      "id": "b01f5a3e9b",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-15",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262977889d/uppgjorid-njardvik-valur-75-77-valskonur-hefndu-fyrir-bikartapid",
+      "title": "Upp­gjörið: Njarðvík-Valur 75-77 | Valskonur hefndu fyrir bikartapið",
+      "sum": "Njarðvík og Valur mættust í annað sinn á þremur dögum þegar tíunda umferð Bónus deild kvenna hóf göngu sína í kvöld. Njarðvík sló Val út í VÍS bikarnum um helgina. Valur hafði því harma að hefna og það voru gestirnir af hlíðarenda sem fóru með sigur, 75-77."
+    }
+  },
+  "https://www.visir.is/g/20262978115d/med-thrjar-milljonir-fylgjenda-og-vekja-athygli-a-hinum-islenska-haaland": {
+    "first_seen": "2026-12-16T04:20:51.199734+00:00",
+    "record": {
+      "id": "6d3a7b1e39",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-15",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262978115d/med-thrjar-milljonir-fylgjenda-og-vekja-athygli-a-hinum-islenska-haaland",
+      "title": "Með þrjár milljónir fylgj­enda og vekja at­hygli á hinum ís­lenska Haaland",
+      "sum": "Bjarki Hrafn Garðarsson vill skapa sér sitt eigið nafn í fótboltaheiminum og strákurinn hefur slegið í gegn á fyrsta ári með unglingaliði Dortmund. Samlíkingin við stórframherjann Erling Haaland er þó aldrei langt undan."
+    }
+  },
+  "https://www.visir.is/g/20262978074d/launin-fryst-og-forgangur-a-moltu": {
+    "first_seen": "2026-12-16T04:20:51.199734+00:00",
+    "record": {
+      "id": "f3baf6ffd5",
+      "cat": "vinnumarkadur",
+      "impact": "kerfis",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-15",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262978074d/launin-fryst-og-forgangur-a-moltu",
+      "title": "Launin fryst og for­gangur á Möltu",
+      "sum": "Flugmenn Icelandair verða í launafrosti í meira en tvö ár samþykki þeir nýjan kjarasamning við félagið. Formaður Félags íslenskra atvinnuflugmanna segir samninginn eiga að tryggja skýrari skil milli vinnu og einkalífs og gera Icelandair kleift að sækja inn á nýja markaði með langdrægari þotum."
+    }
+  },
+  "https://www.visir.is/g/20262978067d/ungur-grindvikingur-faer-fimm-ara-samning-hja-val": {
+    "first_seen": "2026-12-16T04:20:51.199734+00:00",
+    "record": {
+      "id": "7046638f63",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-15",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262978067d/ungur-grindvikingur-faer-fimm-ara-samning-hja-val",
+      "title": "Ungur Grind­víkingur fær fimm ára samning hjá Val",
+      "sum": "Valsmenn hafa nælt í ungan miðjumann frá Grindavík en Knattspyrnudeild Vals hefur náð samkomulagi við Grindavík um kaup á hinum efnilega Mikael Mána Þorfinnssyni."
+    }
+  },
+  "https://www.visir.is/g/20262978053d/fimmmenningarnir-afram-i-gaesluvardhaldi": {
+    "first_seen": "2026-12-16T04:20:51.199734+00:00",
+    "record": {
+      "id": "7c644fa821",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-15",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262978053d/fimmmenningarnir-afram-i-gaesluvardhaldi",
+      "title": "Fimm­menningarnir á­fram í gæslu­varð­haldi",
+      "sum": "Fimm karlmenn grunaðir um aðild að umfangsmiklu fíkniefnamáli hafa verið úrskurðaðir í áframhaldandi gæsluvarðhald fram á næsta ár."
+    }
+  },
+  "https://www.visir.is/g/20262978041d/-hildur-komdu-ut-": {
+    "first_seen": "2026-12-16T04:20:51.199734+00:00",
+    "record": {
+      "id": "d0983785e8",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-15",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262978041d/-hildur-komdu-ut-",
+      "title": "„Hildur komdu út!“",
+      "sum": "Iðkendur á vegum íþróttafélagsins Aþenu og fjölskyldur þeirra mótmæla nú stefnu borgarinnar gagnvart félaginu fyrir utan Ráðhúsið í Reykjavík þar sem nú fer fram borgarstjórnarfundur."
     }
   }
 }
