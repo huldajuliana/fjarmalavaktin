@@ -21712,7 +21712,7 @@
       "impact": "kerfis",
       "dir": "up",
       "constr": false,
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/arion-banki-breytir-voextum-overdtryggdra-ibudalana-med-fasta-vexti-2026-11-20",
       "title": "Arion banki breyt­ir vöxtum óverðtryggðra íbúðalána með fasta vexti",
@@ -21727,7 +21727,7 @@
       "impact": "nokkur",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/arion-banki-radgjafi-vid-soelu-fjardarkaupa",
       "title": "Arion banki ráðgjafi við sölu Fjarðarkaupa",
@@ -27702,6 +27702,51 @@
       "url": "https://www.visir.is/g/20262978041d/-hildur-komdu-ut-",
       "title": "„Hildur komdu út!“",
       "sum": "Iðkendur á vegum íþróttafélagsins Aþenu og fjölskyldur þeirra mótmæla nú stefnu borgarinnar gagnvart félaginu fyrir utan Ráðhúsið í Reykjavík þar sem nú fer fram borgarstjórnarfundur."
+    }
+  },
+  "https://www.visir.is/g/20262978214d/fjarlog-aftur-til-nefndar": {
+    "first_seen": "2026-12-16T06:52:12.097668+00:00",
+    "record": {
+      "id": "401b2fd6fa",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-16",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262978214d/fjarlog-aftur-til-nefndar",
+      "title": "Fjár­lög aftur til nefndar",
+      "sum": "Fjárlagafrumvarp Daða Más Kristóferssonar fjármálaráðherra gekk aftur til fjárlaganefndar í gær eftir langar umræður á þingi."
+    }
+  },
+  "https://www.visir.is/g/20262977188d/reykvikingar-klofnir-vardandi-nidurskurd": {
+    "first_seen": "2026-12-16T06:52:12.097668+00:00",
+    "record": {
+      "id": "f92ff90d62",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-16",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262977188d/reykvikingar-klofnir-vardandi-nidurskurd",
+      "title": "Reyk­víkingar klofnir varðandi niður­skurð",
+      "sum": "Íbúar í Reykjavík eru klofnir þegar kemur að hagræðingaraðgerðum borgarstjórnar á kjörtímabilinu. Þetta kemur fram í nýjum þjóðarpúlsi Gallup."
+    }
+  },
+  "https://www.visir.is/g/20262978101d/skortir-visindalaesi-eda-politiskan-vilja-": {
+    "first_seen": "2026-12-16T06:52:12.097668+00:00",
+    "record": {
+      "id": "e47b5c07cd",
+      "cat": "verdbolga",
+      "impact": "kerfis",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-16",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262978101d/skortir-visindalaesi-eda-politiskan-vilja-",
+      "title": "Skortir vísindalæsi eða pólitískan vilja?",
+      "sum": "Þegar fylgst er með íslenskri stjórnmálaumræðu um eitt stærsta mál samtímans er auðvelt að fyllast vonleysi. Freistandi er að álykta að vísindalæsi margra þingmanna sé ábótavant og skilningur þeirra á afleiðingum loftslagsbreytinga takmarkaður. Tekist er á um ólíkar leiðir og oft með miklum tilþrifum sbr."
     }
   }
 }
