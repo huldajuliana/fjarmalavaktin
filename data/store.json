@@ -27911,7 +27911,7 @@
       "src": "Vísir",
       "url": "https://www.visir.is/g/20262978674d/alvarlegt-umferdarslys-sunnan-vid-blonduos",
       "title": "Al­var­legt um­ferðar­slys sunnan við Blöndu­ós",
-      "sum": "Alvarlegt umferðarslys varð sunnan við Blönduós síðdegis í dag þegar bíll valt út af vegi með þrjá farþega. Þyrla Landhelgisgæslunnar hefur verið kölluð út vegna slyssins. Mikil hálka er á svæðinu að sögn lögreglu."
+      "sum": "Alvarlegt umferðarslys varð sunnan við Blönduós síðdegis í dag þegar bíll valt út af vegi með þrjá farþega. Þyrla Landhelgisgæslunnar hefur verið kölluð út vegna slyssins. Mikil hálka er á svæðinu að sögn lögreglu en störf hafa staðið yfir í um þrjá tíma á vettvangi, í erfiðum aðstæðum."
     }
   },
   "https://www.visir.is/g/20262978650d/mikill-verdmunur-a-jolakjoti-i-somu-budinni": {
@@ -27987,6 +27987,51 @@
       "url": "https://www.visir.is/g/20262978358d/kim-bidst-afsokunar",
       "title": "Kim biðst af­sökunar",
       "sum": "Raunveruleikastjarnan og athafnakonan Kim Kardashians segist neyðast til að „éta orðin sín“ eftir að eldri systir hennar Kourtney seldi fyrirtækið sitt á um það bil milljarð dollara."
+    }
+  },
+  "https://www.visir.is/g/20262978746d/ohaett-ad-bua-og-starfa-i-grindavik": {
+    "first_seen": "2026-12-16T21:59:13.875194+00:00",
+    "record": {
+      "id": "98d33e17a5",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-16",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262978746d/ohaett-ad-bua-og-starfa-i-grindavik",
+      "title": "Ó­hætt að búa og starfa í Grinda­vík",
+      "sum": "Það er óhætt að búa og starfa í Grindavík ef kemur til eldgoss þökk sé varnargörðum. Þetta er niðurstaða uppfærðs áhættumats almannavarna um öryggi fólks innan varnargarða."
+    }
+  },
+  "https://www.visir.is/g/20262978715d/kaldvik-staekkar-utbodid-og-klarar-yfir-fimmtan-milljarda-fjarmognun": {
+    "first_seen": "2026-12-16T21:59:13.875194+00:00",
+    "record": {
+      "id": "23e1875bbe",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-16",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262978715d/kaldvik-staekkar-utbodid-og-klarar-yfir-fimmtan-milljarda-fjarmognun",
+      "title": "Kald­vík stækkar út­boðið og klárar yfir fimm­tán milljarða fjár­mögnun",
+      "sum": "Fiskeldisfyrirtækið Kaldvík hefur tryggt sér aukið hlutafé fyrir jafnvirði um 15,5 milljarða króna í lokuðu hlutafjárútboði til fjárfesta en útboðsgengið var tæplega 38 prósentum undir markaðsverði félagsins við upphaf útboðsins."
+    }
+  },
+  "https://www.visir.is/g/20262978558d/uppgjorid-stjarnan-kr-75-92-oruggt-hja-kr-thegar-uppi-er-stadid": {
+    "first_seen": "2026-12-16T21:59:13.875194+00:00",
+    "record": {
+      "id": "a677508a02",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-16",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262978558d/uppgjorid-stjarnan-kr-75-92-oruggt-hja-kr-thegar-uppi-er-stadid",
+      "title": "Upp­gjörið: Stjarnan - KR 75-92| Öruggt hjá KR þegar uppi er staðið",
+      "sum": "KR vann Stjörnuna í Garðabæ, 75-92, í tíundu umferð Bónus deild kvenna. Eftir að hafa valtað yfir Stjörnuna í fyrri hálfleik þá hótaði KR því að missa leikinn frá sér í seinni hálfleik en sýndu styrk á lokasprettinum og kláraði leikinn vel."
     }
   }
 }
