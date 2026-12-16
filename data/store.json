@@ -27748,5 +27748,245 @@
       "title": "Skortir vísindalæsi eða pólitískan vilja?",
       "sum": "Þegar fylgst er með íslenskri stjórnmálaumræðu um eitt stærsta mál samtímans er auðvelt að fyllast vonleysi. Freistandi er að álykta að vísindalæsi margra þingmanna sé ábótavant og skilningur þeirra á afleiðingum loftslagsbreytinga takmarkaður. Tekist er á um ólíkar leiðir og oft með miklum tilþrifum sbr."
     }
+  },
+  "https://sa.is/frettatengt/frettir/þrir-af-hverjum-fjorum-andvigir-haekkun-kilometragjalds": {
+    "first_seen": "2026-12-16T19:28:01.085209+00:00",
+    "record": {
+      "id": "a7d5ea0c70",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-16",
+      "src": "Samtök atvinnulífsins",
+      "url": "https://sa.is/frettatengt/frettir/þrir-af-hverjum-fjorum-andvigir-haekkun-kilometragjalds",
+      "title": "Könnun: Þrír af hverjum fjórum andvígir hækkun kílómetragjalds",
+      "sum": ""
+    }
+  },
+  "https://asi.is/mikill-verdmunur-a-jolakjoti-innan-somu-verslunar/": {
+    "first_seen": "2026-12-16T19:28:01.085209+00:00",
+    "record": {
+      "id": "5597b3714c",
+      "cat": "verdbolga",
+      "impact": "kerfis",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-16",
+      "src": "ASÍ",
+      "url": "https://asi.is/mikill-verdmunur-a-jolakjoti-innan-somu-verslunar/",
+      "title": "Mikill verðmunur á jólakjöti innan sömu verslunar",
+      "sum": "Verðlagseftirlit ASÍ hefur reglulega kannað verð á jólakjöti í sjö verslunarkeðjum nú í desember. Verð voru könnuð í Bónus, Krónunni, Prís, Nettó, Fjarðarkaupum, Hagkaupum og Kjörbúðinni. Verulegur verðmunur var á jólakjöti innan sömu verslunar samkvæmt verðkönnun ASÍ í desember. Í Krónunni munaði 2.351 kr."
+    }
+  },
+  "https://www.mbl.is/200milur/frettir/2026/12/16/ovaentar_hindranir_i_kerfi_sem_a_ad_hjalpa/": {
+    "first_seen": "2026-12-16T19:28:01.085209+00:00",
+    "record": {
+      "id": "c828cee942",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-16",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/200milur/frettir/2026/12/16/ovaentar_hindranir_i_kerfi_sem_a_ad_hjalpa/",
+      "title": "Óvæntar hindranir í kerfi sem á að hjálpa",
+      "sum": "Fyrirsjáanleika og aðdraganda skorti varðandi breytta nálgun við endurgreiðslur kostnaðar vegna rannsókna og þróunar. Erfiðara er að nýta heimild til endurgreiðslu en áður var."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/16/mesta_laekkun_ibudaverds_i_taep_17_ar/": {
+    "first_seen": "2026-12-16T19:28:01.085209+00:00",
+    "record": {
+      "id": "aebcd23d33",
+      "cat": "husnaedi",
+      "impact": "mikil",
+      "dir": "down",
+      "constr": true,
+      "date": "2026-12-16",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/16/mesta_laekkun_ibudaverds_i_taep_17_ar/",
+      "title": "Mesta lækkun íbúðaverðs í tæp 17 ár",
+      "sum": "Velta á íbúðamarkaði var um 14% minni á fyrstu ellefu mánuðum ársins en á sama tímabili í fyrra, samkvæmt nýrri Hagsjá Landsbankans."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/16/oskar_eftir_36_milljonum_vegna_serfraedings_i_bruss/": {
+    "first_seen": "2026-12-16T19:28:01.085209+00:00",
+    "record": {
+      "id": "670498f0af",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-16",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/16/oskar_eftir_36_milljonum_vegna_serfraedings_i_bruss/",
+      "title": "Óskar eftir 36 milljónum vegna sérfræðings í Brussel",
+      "sum": "Daði Már Kristófersson, fjármála- og efnahagsráðherra, hefur óskað eftir því við fjárlaganefnd Alþingis að atvinnuvegaráðuneytinu verði veitt 36 milljóna króna fjárheimild vegna staðaruppbótar sérfræðings í viðskiptamálum í Brussel."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/16/alvarlegur_oryggisgalli_i_hugbunadi_islenskra_innvi/": {
+    "first_seen": "2026-12-16T19:28:01.085209+00:00",
+    "record": {
+      "id": "a9fa44139d",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-16",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/16/alvarlegur_oryggisgalli_i_hugbunadi_islenskra_innvi/",
+      "title": "Alvarlegur öryggisgalli í hugbúnaði íslenskra innviða",
+      "sum": "Einn öryggisgallanna hefur leynst í gagnagrunnshugbúnaði fyrirtækisins í 24 ár."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/16/niu_milljardar_sparast_a_fimm_arum/": {
+    "first_seen": "2026-12-16T19:28:01.085209+00:00",
+    "record": {
+      "id": "3ccf943e77",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-16",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/16/niu_milljardar_sparast_a_fimm_arum/",
+      "title": "Níu milljarðar sparast á fimm árum",
+      "sum": "Áætla má að tæplega níu milljarðar króna hafi sparast eftir að sjálfvirkir lyfjaskammtarar voru teknir í notkun hér á landi fyrir fimm árum."
+    }
+  },
+  "https://www.mbl.is/200milur/frettir/2026/12/16/kaldvik_saekir_14_3_milljarda_i_hlutafe/": {
+    "first_seen": "2026-12-16T19:28:01.085209+00:00",
+    "record": {
+      "id": "feb771d0af",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-16",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/200milur/frettir/2026/12/16/kaldvik_saekir_14_3_milljarda_i_hlutafe/",
+      "title": "Kaldvík sækir 14,3 milljarða í hlutafé",
+      "sum": "Laxeldisfyrirtækið Kaldvík hefur hafið lokað hlutafjárútboð að andvirði um 14,3 milljarða króna. Útboðinu lýkur á hádegi í dag. Þá kemur nýr aðaleigandi inn í stærsta eiganda Kaldvíkur."
+    }
+  },
+  "https://www.visir.is/g/20262978697d/bein-utsending-nytt-ahaettumat-um-oryggi-folks-innan-varnargarda": {
+    "first_seen": "2026-12-16T19:28:01.085209+00:00",
+    "record": {
+      "id": "17f3efa7ab",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-16",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262978697d/bein-utsending-nytt-ahaettumat-um-oryggi-folks-innan-varnargarda",
+      "title": "Bein út­sending: Nýtt á­hættu­mat um öryggi fólks innan varnar­garða",
+      "sum": "Nýtt áhættumat um öryggi fólks innan varnargarða í Grindavík kemur út í dag. Niðurstöðurnar verða kynntar á opnum fundi í Gjánni í Grindavík í kvöld. Fundurinn hefst klukkan 20:00 og er streymt í beinni á Vísi."
+    }
+  },
+  "https://www.visir.is/g/20262978693d/thjodverjar-hjalpudu-frokkum-inn-i-undanurslitin-a-em-kvenna": {
+    "first_seen": "2026-12-16T19:28:01.085209+00:00",
+    "record": {
+      "id": "e7926deb10",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-16",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262978693d/thjodverjar-hjalpudu-frokkum-inn-i-undanurslitin-a-em-kvenna",
+      "title": "Þjóð­verjar hjálpuðu Frökkum inn í undanúr­slitin á EM kvenna",
+      "sum": "Frakkland varð fjórða og síðasta þjóðin til að tryggja sér sæti í undanúrslitum Evrópumóts kvenna í handbolta í kvöld en Frakkar þurftu hjálp frá nágrönnum og erkifjendum frá Þýskalandi."
+    }
+  },
+  "https://www.visir.is/g/20262978674d/alvarlegt-umferdarslys-sunnan-vid-blonduos": {
+    "first_seen": "2026-12-16T19:28:01.085209+00:00",
+    "record": {
+      "id": "f8ba2398b6",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-16",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262978674d/alvarlegt-umferdarslys-sunnan-vid-blonduos",
+      "title": "Al­var­legt um­ferðar­slys sunnan við Blöndu­ós",
+      "sum": "Alvarlegt umferðarslys varð sunnan við Blönduós síðdegis í dag þegar bíll valt út af vegi með þrjá farþega. Þyrla Landhelgisgæslunnar hefur verið kölluð út vegna slyssins. Mikil hálka er á svæðinu að sögn lögreglu."
+    }
+  },
+  "https://www.visir.is/g/20262978650d/mikill-verdmunur-a-jolakjoti-i-somu-budinni": {
+    "first_seen": "2026-12-16T19:28:01.085209+00:00",
+    "record": {
+      "id": "04dc839687",
+      "cat": "vinnumarkadur",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-16",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262978650d/mikill-verdmunur-a-jolakjoti-i-somu-budinni",
+      "title": "Mikill verð­munur á jólakjöti í sömu búðinni",
+      "sum": "Verulegur verðmunur var á jólakjöti innan sömu verslunar samkvæmt verðkönnun ASÍ í desember. Þannig munaði tæplega fimm þúsund krónum á tveimur kílóum af hangilæri í einni verslun."
+    }
+  },
+  "https://www.visir.is/g/20262978534d/gjaldeyrisinnflaedi-erlendra-adila-nanast-thornadi-upp-i-november": {
+    "first_seen": "2026-12-16T19:28:01.085209+00:00",
+    "record": {
+      "id": "0f7ae50fc7",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-16",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262978534d/gjaldeyrisinnflaedi-erlendra-adila-nanast-thornadi-upp-i-november",
+      "title": "Gjald­eyris­inn­flæði er­lendra aðila nánast þornaði upp í nóvember",
+      "sum": "Mikil umskipti urðu á gjaldeyrismarkaði í síðasta mánuði þegar hrein krónukaup erlendra aðila, sem hafa átt stóran þátt í óvæntri gengisstyrkingu krónunnar frá því í sumar, drógust saman um nærri 95 prósent á milli mánaða."
+    }
+  },
+  "https://www.visir.is/g/20262978430d/natturupassi-og-bokun-35-thraetueplin": {
+    "first_seen": "2026-12-16T19:28:01.085209+00:00",
+    "record": {
+      "id": "fb90b1e49f",
+      "cat": "rikisfjarmal",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-16",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262978430d/natturupassi-og-bokun-35-thraetueplin",
+      "title": "Náttúrupassi og Bókun 35 þrætueplin",
+      "sum": "Stjórnarandstaðan fer fram á að gjaldtöku vegna náttúrupassa verði frestað fram á þarnæsta ár og stjórnarmeirihlutinn vill afgreiða bókun 35 fyrir jólafrí. Þingflokksformenn segja óhætt að fullyrða að starfsáætlun þingsins muni ekki standast en til stóð að ljúka þingstörfum á morgun."
+    }
+  },
+  "https://www.visir.is/g/20262978486d/sameiginlegir-hagsmunir-af-oflugu-samkeppniseftirliti": {
+    "first_seen": "2026-12-16T19:28:01.085209+00:00",
+    "record": {
+      "id": "90ae4a807e",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-16",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262978486d/sameiginlegir-hagsmunir-af-oflugu-samkeppniseftirliti",
+      "title": "Sam­eigin­legir hags­munir af öflugu sam­keppnis­eftir­liti",
+      "sum": "Neytendur, launafólk og lítil og meðalstór fyrirtæki eiga ríka sameiginlega hagsmuni af virkri samkeppni og öflugu og sjálfstæðu samkeppniseftirliti."
+    }
+  },
+  "https://www.visir.is/g/20262978358d/kim-bidst-afsokunar": {
+    "first_seen": "2026-12-16T19:28:01.085209+00:00",
+    "record": {
+      "id": "ee40986504",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-16",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262978358d/kim-bidst-afsokunar",
+      "title": "Kim biðst af­sökunar",
+      "sum": "Raunveruleikastjarnan og athafnakonan Kim Kardashians segist neyðast til að „éta orðin sín“ eftir að eldri systir hennar Kourtney seldi fyrirtækið sitt á um það bil milljarð dollara."
+    }
   }
 }
