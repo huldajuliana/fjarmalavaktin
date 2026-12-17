@@ -21712,7 +21712,7 @@
       "impact": "kerfis",
       "dir": "up",
       "constr": false,
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/arion-banki-breytir-voextum-overdtryggdra-ibudalana-med-fasta-vexti-2026-11-20",
       "title": "Arion banki breyt­ir vöxtum óverðtryggðra íbúðalána með fasta vexti",
@@ -21727,7 +21727,7 @@
       "impact": "nokkur",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/arion-banki-radgjafi-vid-soelu-fjardarkaupa",
       "title": "Arion banki ráðgjafi við sölu Fjarðarkaupa",
@@ -23842,7 +23842,7 @@
       "impact": "mikil",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "src": "Hagstofan",
       "url": "https://hagstofa.is/utgafur/frettasafn/vinnumarkadur/vinnumarkadurinn-i-oktober-2026/",
       "title": "Atvinnuleysi 7% Ã­ oktÃ³ber",
@@ -28032,6 +28032,21 @@
       "url": "https://www.visir.is/g/20262978558d/uppgjorid-stjarnan-kr-75-92-oruggt-hja-kr-thegar-uppi-er-stadid",
       "title": "Upp­gjörið: Stjarnan - KR 75-92| Öruggt hjá KR þegar uppi er staðið",
       "sum": "KR vann Stjörnuna í Garðabæ, 75-92, í tíundu umferð Bónus deild kvenna. Eftir að hafa valtað yfir Stjörnuna í fyrri hálfleik þá hótaði KR því að missa leikinn frá sér í seinni hálfleik en sýndu styrk á lokasprettinum og kláraði leikinn vel."
+    }
+  },
+  "https://www.visir.is/g/20262978525d/enn-med-banaslys-i-fodurblondunni-til-rannsoknar": {
+    "first_seen": "2026-12-17T02:06:20.254612+00:00",
+    "record": {
+      "id": "2efe562b67",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-16",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262978525d/enn-med-banaslys-i-fodurblondunni-til-rannsoknar",
+      "title": "Enn með bana­slys í Fóður­blöndunni til rann­sóknar",
+      "sum": "Lögreglan á höfuðborgarsvæðinu er enn með til rannsóknar banaslys í Fóðurblöndunni í mars á þessu ári. Sprenging varð í verksmiðjunni þann 20. mars sem varð til þess að einn karlmaður á fertugsaldri lést og tveir slösuðust alvarlega. Sprengingin er einnig til rannsóknar hjá Vinnueftirlitinu."
     }
   }
 }
