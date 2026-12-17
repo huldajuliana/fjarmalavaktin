@@ -28258,5 +28258,95 @@
       "title": "Þre­falt fleiri for­eldrar hafa ekki efni á leik­skólanum - og borgin hækkar gjöldin enn á ný",
       "sum": "Fyrir helgi kynnti Varða – rannsóknarstofnun vinnumarkaðarins nýja skýrslu um stöðu launafólks 2026. Þar kemur meðal annars fram sláandi niðurstaða: Fjöldi foreldra sem ekki hafa efni á að greiða leikskólagjöld fyrir eins langan vistunartíma og hentar þeim hefur ríflega þrefaldast síðan 2024."
     }
+  },
+  "https://asi.is/alyktun-midstjornar-asi-um-gjaldskrarhaekkanir-sveitarfelaga/": {
+    "first_seen": "2026-12-17T18:46:51.044063+00:00",
+    "record": {
+      "id": "1d18538b0c",
+      "cat": "vinnumarkadur",
+      "impact": "kerfis",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-17",
+      "src": "ASÍ",
+      "url": "https://asi.is/alyktun-midstjornar-asi-um-gjaldskrarhaekkanir-sveitarfelaga/",
+      "title": "Ályktun miðstjórnar ASÍ um gjaldskrárhækkanir sveitarfélaga",
+      "sum": "Miðstjórn Alþýðusambands Íslands gagnrýnir harðlega boðaðar gjaldskrárhækkanir sveitarfélaga og fyrirtækja í þeirra eigu og innleiðingu nýrra gjalda. Launafólk gekk árið 2024 til hófstilltra langtímakjarasamninga með það að markmiði að stuðla að lækkun verðbólgu og vaxta."
+    }
+  },
+  "https://asi.is/alyktun-midstjornar-asi-um-uppbyggingu-almennra-ibuda/": {
+    "first_seen": "2026-12-17T18:46:51.044063+00:00",
+    "record": {
+      "id": "4c180e8211",
+      "cat": "vinnumarkadur",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-17",
+      "src": "ASÍ",
+      "url": "https://asi.is/alyktun-midstjornar-asi-um-uppbyggingu-almennra-ibuda/",
+      "title": "Ályktun miðstjórnar ASÍ um uppbyggingu almennra íbúða",
+      "sum": "Miðstjórn Alþýðusambands Íslands fagnar áformum stjórnvalda um að hraða uppbyggingu á almennum íbúðum með úthlutun stofnframlaga til um 870 íbúða nú í lok árs. Öflug uppbygging á öruggu, hagkvæmu leiguhúsnæði fyrir tekjulág heimili hefur verið eitt meginbaráttumál verkalýðshreyfingarinnar um árabil."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/17/landsvirkjun_slitur_samningi_sinum_vid_pcc/": {
+    "first_seen": "2026-12-17T18:46:51.044063+00:00",
+    "record": {
+      "id": "fcca5f94da",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-17",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/17/landsvirkjun_slitur_samningi_sinum_vid_pcc/",
+      "title": "Landsvirkjun slítur samningi sínum við PCC",
+      "sum": "Landsvirkjun og PCC hafa slitið langtímaraforkusamningi félaganna vegna reksturs kísilmálmvers PCC á Bakka við Húsavík. Gengið hefur verið frá fullnaðaruppgjöri vegna samningsins."
+    }
+  },
+  "https://www.visir.is/g/20262979080d/njardvik-ir-ljonagryfjan-opnud-a-ny": {
+    "first_seen": "2026-12-17T18:46:51.044063+00:00",
+    "record": {
+      "id": "435888e381",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-17",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262979080d/njardvik-ir-ljonagryfjan-opnud-a-ny",
+      "title": "Njarð­vík - ÍR | Ljónagryfjan opnuð á ný",
+      "sum": "Hér fer fram bein textalýsing frá leik Njarðvíkur og ÍR í tíundu umferð Bónus-deildar karla í körfubolta. Leikurinn hefst klukkan 19:15 og er sýndur beint á Sýn Sport Ísland 4. Honum er einnig fylgt eftir í Skiptiborðinu sem er á Sýn Sport Ísland frá klukkan 19:10."
+    }
+  },
+  "https://www.visir.is/g/20262979226d/skrifstofa-ukrainsku-deildarinnar-logd-i-rust": {
+    "first_seen": "2026-12-17T18:46:51.044063+00:00",
+    "record": {
+      "id": "e8773001e9",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-17",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262979226d/skrifstofa-ukrainsku-deildarinnar-logd-i-rust",
+      "title": "Skrif­stofa úkraínsku deildarinnar lögð í rúst",
+      "sum": "Skrifstofa úkraínsku úrvalsdeildarinnar í knattspyrnu í Kænugarði hefur orðið fyrir miklum skemmdum."
+    }
+  },
+  "https://www.visir.is/g/20262979268d/fjarmalastjorinn-keypti-fyrir-fimmtan-milljonir": {
+    "first_seen": "2026-12-17T18:46:51.044063+00:00",
+    "record": {
+      "id": "f0a27e21f9",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-17",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262979268d/fjarmalastjorinn-keypti-fyrir-fimmtan-milljonir",
+      "title": "Fjár­mála­stjórinn keypti fyrir fimm­tán milljónir",
+      "sum": "Eiríkur Magnús Jensson, fjármálastjóri Kviku banka, keypti bréf í bankanum fyrir rétt tæplega 15,5 milljónir króna í dag. Hann nýtti sér kauprétt að bréfunum og kaupverðið var tólf prósentum lægra en dagslokagengi Kviku í gær."
+    }
   }
 }
