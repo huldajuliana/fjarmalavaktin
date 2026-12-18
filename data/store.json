@@ -21712,7 +21712,7 @@
       "impact": "kerfis",
       "dir": "up",
       "constr": false,
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/arion-banki-breytir-voextum-overdtryggdra-ibudalana-med-fasta-vexti-2026-11-20",
       "title": "Arion banki breyt­ir vöxtum óverðtryggðra íbúðalána með fasta vexti",
@@ -21727,7 +21727,7 @@
       "impact": "nokkur",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/arion-banki-radgjafi-vid-soelu-fjardarkaupa",
       "title": "Arion banki ráðgjafi við sölu Fjarðarkaupa",
@@ -23842,7 +23842,7 @@
       "impact": "mikil",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "src": "Hagstofan",
       "url": "https://hagstofa.is/utgafur/frettasafn/vinnumarkadur/vinnumarkadurinn-i-oktober-2026/",
       "title": "Atvinnuleysi 7% Ã­ oktÃ³ber",
@@ -28347,6 +28347,126 @@
       "url": "https://www.visir.is/g/20262979268d/fjarmalastjorinn-keypti-fyrir-fimmtan-milljonir",
       "title": "Fjár­mála­stjórinn keypti fyrir fimm­tán milljónir",
       "sum": "Eiríkur Magnús Jensson, fjármálastjóri Kviku banka, keypti bréf í bankanum fyrir rétt tæplega 15,5 milljónir króna í dag. Hann nýtti sér kauprétt að bréfunum og kaupverðið var tólf prósentum lægra en dagslokagengi Kviku í gær."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/17/engin_vaxtalaekkun_i_norskum_jolapokkum/": {
+    "first_seen": "2026-12-18T01:07:49.600025+00:00",
+    "record": {
+      "id": "58da46b202",
+      "cat": "vextir",
+      "impact": "kerfis",
+      "dir": "down",
+      "constr": false,
+      "date": "2026-12-17",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/17/engin_vaxtalaekkun_i_norskum_jolapokkum/",
+      "title": "Engin vaxtalækkun í norskum jólapökkum",
+      "sum": "Seðlabanki Noregs tilkynnti í morgun að stýrivextir yrðu áfram óbreyttir, 4,5 prósent, eins og á síðasta vaxtaákvörðunardegi, 5. nóvember. Sérfræðingar klofna í afstöðu sinni um komandi misseri."
+    }
+  },
+  "https://www.visir.is/g/20262979249d/sjadu-thjodarhollina-sem-vard-ekki-fyrir-valinu": {
+    "first_seen": "2026-12-18T01:07:49.600025+00:00",
+    "record": {
+      "id": "56236579f6",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-17",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262979249d/sjadu-thjodarhollina-sem-vard-ekki-fyrir-valinu",
+      "title": "Sjáðu þjóðarhöllina sem varð ekki fyrir valinu",
+      "sum": "Þjóðarhöllin rís í Laugardal í Reykjavík á næstu árum en hún verður fjölnota mannvirki fyrir íþróttir, menningu, kennslu og viðburði og uppfyllir kröfur um aðbúnað alþjóðlegra kappleikja innanhúss. Nú vitum við meira um tillöguna sem varð ekki fyrir valinu."
+    }
+  },
+  "https://www.visir.is/g/20262979137d/voru-vorud-vid-ovedri-og-slaemum-adstaedum": {
+    "first_seen": "2026-12-18T01:07:49.600025+00:00",
+    "record": {
+      "id": "31b6db3f9d",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-17",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262979137d/voru-vorud-vid-ovedri-og-slaemum-adstaedum",
+      "title": "Voru vöruð við ó­veðri og slæmum að­stæðum",
+      "sum": "Flugmenn einkaþotunnar sem hrapaði nánast lóðrétt til jarðar á Palm Beach í Bandaríkjunum í síðasta mánuði reyndu að komast undan slæmu veðri á leið sinni. Þeir sinntu þó ekki síðustu viðvörunum flugumferðarstjóra um óveður og flugu inn í ókyrrð og ísingaraðstæður áður en flugvélin hrapaði skyndilega til jarðar."
+    }
+  },
+  "https://www.visir.is/g/20262979426d/-eg-er-bara-ad-njota-hverrar-sekundu-": {
+    "first_seen": "2026-12-18T01:07:49.600025+00:00",
+    "record": {
+      "id": "aab4236fd7",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-17",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262979426d/-eg-er-bara-ad-njota-hverrar-sekundu-",
+      "title": "„Ég er bara að njóta hverrar sekúndu“",
+      "sum": "Njarðvík vann gríðarlega öflugan og öruggan, 108-91, sigur á ÍR í Bónus deild karla í kvöld. Leikur sem fram fór í Ljónagryfjunni í Njarðvík. Mario Matasovic ræddi við Vísi eftir leik."
+    }
+  },
+  "https://www.visir.is/g/20262979420d/everton-i-undanurslit-enska-deildabikarsins": {
+    "first_seen": "2026-12-18T01:07:49.600025+00:00",
+    "record": {
+      "id": "1a49be748f",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-17",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262979420d/everton-i-undanurslit-enska-deildabikarsins",
+      "title": "Everton í undan­úr­slit enska deildabikarsins",
+      "sum": "Everton varð í kvöld fjórða og síðasta liðið til þess að tryggja sér sæti í enska deildabikarnum í fótbolta."
+    }
+  },
+  "https://www.visir.is/g/20262979080d/uppgjorid-njardvik-ir-108-91-skotsyning-i-ljonagryfjunni-eins-og-i-gamla-daga": {
+    "first_seen": "2026-12-18T01:07:49.600025+00:00",
+    "record": {
+      "id": "ed3e89ce94",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-17",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262979080d/uppgjorid-njardvik-ir-108-91-skotsyning-i-ljonagryfjunni-eins-og-i-gamla-daga",
+      "title": "Upp­gjörið: Njarðvík-ÍR 108-91 | Skot­sýning í Ljóna­gryfjunni eins og í gamla daga",
+      "sum": "Njarðvíkingar skoruðu 39 stig í fyrsta leikhluta og hlupu yfir ÍR-inga í ánægjulegri endurkomu sinni í Ljónagryfjuna."
+    }
+  },
+  "https://www.visir.is/g/20262979075d/uppgjor-stjarnan-kr-94-115-frabaerir-kr-ingar-enn-taplausir": {
+    "first_seen": "2026-12-18T01:07:49.600025+00:00",
+    "record": {
+      "id": "8abc051ee5",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-17",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262979075d/uppgjor-stjarnan-kr-94-115-frabaerir-kr-ingar-enn-taplausir",
+      "title": "Upp­gjör: Stjarnan - KR 94-115 | Frá­bærir KR-ingar enn taplausir",
+      "sum": "KR sigraði Stjörnuna í uppgjöri heitustu liða deildarinnar í ÞG-verk höllinni í Garðabæ í kvöld. KR var með tök á leiknum allan tímann og sigldu heim þægilegum 94-115 sigri að lokum. Það má með sanni segja að KR haf i verið langbesta liðið á vellinum."
+    }
+  },
+  "https://www.visir.is/g/20262979351d/afram-i-gaesluvardhaldi-vegna-manndrapsins-i-vallargerdi": {
+    "first_seen": "2026-12-18T01:07:49.600025+00:00",
+    "record": {
+      "id": "ac43ca05cb",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-17",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262979351d/afram-i-gaesluvardhaldi-vegna-manndrapsins-i-vallargerdi",
+      "title": "Á­fram í gæslu­varð­haldi vegna mann­drápsins í Vallargerði",
+      "sum": "Enn eru fjögur í varðhaldi vegna rannsóknar lögreglu á máli þar sem maður var myrtur við Vallargerði á Kársnesi í ágúst. Meðal þeirra eru sambýliskona mannsins og tveir pólskir ríkisborgarar en gæsluvarðhald yfir öðrum þeirra hefur nú verið framlengt."
     }
   }
 }
