@@ -28723,5 +28723,35 @@
       "title": "Arion banki einn umsjónaraðila í 15,5 milljarða króna hlutafjáraukningu Kaldvíkur",
       "sum": ""
     }
+  },
+  "https://www.visir.is/g/20262979924d/mordingi-fodurins-kalladur-frelsari-i-skolanum": {
+    "first_seen": "2026-12-18T18:32:54.827618+00:00",
+    "record": {
+      "id": "56e68f7453",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-18",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262979924d/mordingi-fodurins-kalladur-frelsari-i-skolanum",
+      "title": "Morðingi föðurins kallaður frelsari í skólanum",
+      "sum": "Sonur Brians Thompson sat á skólabekk þegar hann heyrði einhvern kalla manninn sem skaut föður hans til bana „frelsara“. Hann þurfti að klára verkefni sitt í hljóði. Hann sagði þetta í bréfi til dómarans sem ákvarðar í dag refsingu Luigis Mangione fyrir að hafa orðið Thompson að bana í desember 2024."
+    }
+  },
+  "https://www.visir.is/g/20262979231d/bayern-vill-ekki-thiggja-hjalp-fra-lewandowski": {
+    "first_seen": "2026-12-18T18:32:54.827618+00:00",
+    "record": {
+      "id": "39c5167c80",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-18",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262979231d/bayern-vill-ekki-thiggja-hjalp-fra-lewandowski",
+      "title": "Bayern vill ekki þiggja hjálp frá Lewandowski",
+      "sum": "Orðrómur um endurkomu eins besta leikmannsins í sögu Bayern München hefur verið jarðaður í fæðingu og það gerir félagið sjálft en ekki leikmaðurinn."
+    }
   }
 }
