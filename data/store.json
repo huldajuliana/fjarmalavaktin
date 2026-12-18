@@ -28468,5 +28468,260 @@
       "title": "Á­fram í gæslu­varð­haldi vegna mann­drápsins í Vallargerði",
       "sum": "Enn eru fjögur í varðhaldi vegna rannsóknar lögreglu á máli þar sem maður var myrtur við Vallargerði á Kársnesi í ágúst. Meðal þeirra eru sambýliskona mannsins og tveir pólskir ríkisborgarar en gæsluvarðhald yfir öðrum þeirra hefur nú verið framlengt."
     }
+  },
+  "https://sa.is/frettatengt/frettir/almenningur-leggst-gegn-haekkun-bankaskatts": {
+    "first_seen": "2026-12-18T15:46:53.272892+00:00",
+    "record": {
+      "id": "3c85b81abf",
+      "cat": "vinnumarkadur",
+      "impact": "mikil",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-18",
+      "src": "Samtök atvinnulífsins",
+      "url": "https://sa.is/frettatengt/frettir/almenningur-leggst-gegn-haekkun-bankaskatts",
+      "title": "Könnun: Almenningur leggst gegn hækkun bankaskatts",
+      "sum": "Í könnun Maskínu fyrir SA er rýnt hvernig almenningur upplifir efnahagsástandið og hvaða áherslur fólk telur mikilvægastar."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/18/greta_maria_faer_20_milljonir_fra_samkaupum/": {
+    "first_seen": "2026-12-18T15:46:53.272892+00:00",
+    "record": {
+      "id": "bce2b6fa1a",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-18",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/18/greta_maria_faer_20_milljonir_fra_samkaupum/",
+      "title": "Gréta María fær 20 milljónir frá Samkaupum",
+      "sum": "Samkaup hafa verið dæmd til að greiða Grétu Maríu Grétarsdóttur, fyrrverandi forstjóra Prís, 19,7 milljónir króna vegna hlutabréfa sem henni var lofað en aldrei afhent."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/18/kaupa_verslunarhusnaedi_i_belgiu_fyrir_28_milljarda/": {
+    "first_seen": "2026-12-18T15:46:53.272892+00:00",
+    "record": {
+      "id": "f89237634c",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-18",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/18/kaupa_verslunarhusnaedi_i_belgiu_fyrir_28_milljarda/",
+      "title": "Kaupa verslunarhúsnæði í Belgíu fyrir 28 milljarða",
+      "sum": "Fjárfestingafélagið Skel hefur keypt fimm fasteignir við stórar verslunargötur í Belgíu fyrir samtals 201,4 milljónir evra, eða sem nemur um 28 milljörðum íslenskra króna."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/18/hafa_innheimt_226_milljonir_eftir_aukid_skatteftirl/": {
+    "first_seen": "2026-12-18T15:46:53.272892+00:00",
+    "record": {
+      "id": "9c24f50f27",
+      "cat": "rikisfjarmal",
+      "impact": "kerfis",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-18",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/18/hafa_innheimt_226_milljonir_eftir_aukid_skatteftirl/",
+      "title": "Hafa innheimt 226 milljónir eftir aukið skatteftirlit",
+      "sum": "Alls hafa 226,4 milljónir króna skilað sér í ríkissjóð vegna endurákvarðana skatta í kjölfar aukins eftirlits. Það nemur 29,3% af 773,2 milljóna króna endurákvörðunum í þeim tveimur flokkum sem fjármála- og efnahagsráðuneytið sundurliðar í nýju svari til fjárlaganefndar Alþingis."
+    }
+  },
+  "https://www.visir.is/g/20262979848d/framlengja-gaesluvardhald-vegna-mannslats-i-kopavogi": {
+    "first_seen": "2026-12-18T15:46:53.272892+00:00",
+    "record": {
+      "id": "4f284e5ce7",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-18",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262979848d/framlengja-gaesluvardhald-vegna-mannslats-i-kopavogi",
+      "title": "Fram­lengja gæslu­varð­hald vegna mannsláts í Kópa­vogi",
+      "sum": "Gæsluvarðhald yfir karli og konu vegna rannsóknar á mannsláti í Kópavogi í ágúst hefur verið framlengt um tvær vikur. Þrettán manns voru upphaflega handteknir vegna dauða pólsks karlmanns á Kársnesi."
+    }
+  },
+  "https://www.visir.is/g/20262979781d/jolabonusinn-i-haettu": {
+    "first_seen": "2026-12-18T15:46:53.272892+00:00",
+    "record": {
+      "id": "322ffc10e0",
+      "cat": "rikisfjarmal",
+      "impact": "kerfis",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-18",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262979781d/jolabonusinn-i-haettu",
+      "title": "Jólabónusinn í hættu",
+      "sum": "Þingflokksformaður Samfylkingarinnar segir fordæmalausa stöðu komna upp á Alþingi. Miðflokkurinn standi í málþófi sem beinist ekki gegn fjárlagaumræðunni. Ef ekki tekst að afgreiða fjárlög fyrir áramót getur ríkið ekki greitt út bætur."
+    }
+  },
+  "https://www.visir.is/g/20262978551d/fjolmenni-a-afmaelisfognudi-lemon": {
+    "first_seen": "2026-12-18T15:46:53.272892+00:00",
+    "record": {
+      "id": "8a093abec9",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-18",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262978551d/fjolmenni-a-afmaelisfognudi-lemon",
+      "title": "Fjöl­menni á afmælisfögnuði Lemon",
+      "sum": "Mikil stemning var á Lemon í Firði þegar staðurinn fagnaði eins árs afmæli sínu á dögunum. Fjöldi fólks á öllum aldri tók þátt í hátíðarhöldunum, naut góðra veitinga og nýtti sér vegleg afmælistilboð. Margir héldu síðan áfram í Jólaþorpið og nutu hátíðarstemningarinnar í miðbæ Hafnarfjarðar."
+    }
+  },
+  "https://www.visir.is/g/20262979547d/hafi-ekki-thryst-a-britney-ad-fara-i-thungunarrof": {
+    "first_seen": "2026-12-18T15:46:53.272892+00:00",
+    "record": {
+      "id": "c263fca7b8",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-18",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262979547d/hafi-ekki-thryst-a-britney-ad-fara-i-thungunarrof",
+      "title": "Hafi ekki þrýst á Britney að fara í þungunarrof",
+      "sum": "Popparinn Justin Timberlake segist ekki hafa þrýst á Britney Spears að fara í þungunarrof þegar hún varð ólétt nítján ára gömul á meðan þau voru saman. Britney hafi vopnvætt þungunarrofið gegn honum í ævisögu sinni að hans sögn."
+    }
+  },
+  "https://www.visir.is/g/20262979745d/sigmundur-david-taki-ad-ser-hlutverk-trolla": {
+    "first_seen": "2026-12-18T15:46:53.272892+00:00",
+    "record": {
+      "id": "4f2de42f9f",
+      "cat": "rikisfjarmal",
+      "impact": "kerfis",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-18",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262979745d/sigmundur-david-taki-ad-ser-hlutverk-trolla",
+      "title": "Sig­mundur Davíð taki að sér hlut­verk Trölla",
+      "sum": "María Rut Kristinsdóttir, þingmaður Viðreisnar, birtir gervigreindarmynd af formanni Miðflokksins og segir hann vera Trölla úr jólasögunni um Trölla sem stal jólunum. Þingmenn Miðflokksins keppast um að ræða fjárlögin."
+    }
+  },
+  "https://www.visir.is/g/20262979711d/skel-kaupir-fasteignir-i-belgiu-fyrir-28-milljarda": {
+    "first_seen": "2026-12-18T15:46:53.272892+00:00",
+    "record": {
+      "id": "62fe399580",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-18",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262979711d/skel-kaupir-fasteignir-i-belgiu-fyrir-28-milljarda",
+      "title": "Skel kaupir fast­eignir í Belgíu fyrir 28 milljarða",
+      "sum": "Skel fjárfestingafélag og samstarfsaðilar hafa samið um kaup á fimm fasteignum á helstu verslunarstöðum í Brussel, Brugge, Namur og Sint-Niklaas fyrir 201,4 milljónir evra. Það gerir 27,58 milljarða króna."
+    }
+  },
+  "https://www.visir.is/g/20262979652d/jafnvaegi-nad-i-umsoknum-um-althjodlega-vernd": {
+    "first_seen": "2026-12-18T15:46:53.272892+00:00",
+    "record": {
+      "id": "fe5d35b700",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "down",
+      "constr": false,
+      "date": "2026-12-18",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262979652d/jafnvaegi-nad-i-umsoknum-um-althjodlega-vernd",
+      "title": "Jafn­vægi náð í um­sóknum um al­þjóð­lega vernd",
+      "sum": "Dómsmálaráðherra telur að jafnvægi hafi verið náð hvað varðar fjölda umsókna um alþjóðlega vernd hér á landi og kynnti í ríkisstjórn í morgun nýjar tölur sem sýna verulega fækkun þeirra."
+    }
+  },
+  "https://www.visir.is/g/20262979634d/hvert-fara-vextirnir-hringras-peninga-i-islensku-hagkerfi": {
+    "first_seen": "2026-12-18T15:46:53.272892+00:00",
+    "record": {
+      "id": "10b4f15d76",
+      "cat": "vextir",
+      "impact": "kerfis",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-18",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262979634d/hvert-fara-vextirnir-hringras-peninga-i-islensku-hagkerfi",
+      "title": "Hvert fara vextirnir? Hring­rás peninga í ís­lensku hag­kerfi",
+      "sum": "Vextir eru oftast ræddir sem kostnaður: hvað heimilin greiða af húsnæðislánum, hvað ríkið greiðir af skuldum sínum. Sjaldnar er spurt hvert þessir peningar fara. Vaxtagreiðsla hverfur ekki. Hún er tekjur einhvers annars."
+    }
+  },
+  "https://www.visir.is/g/20262979693d/-risastor-akvordun-fyrir-mig-personulega-": {
+    "first_seen": "2026-12-18T15:46:53.272892+00:00",
+    "record": {
+      "id": "b59f257881",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-18",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262979693d/-risastor-akvordun-fyrir-mig-personulega-",
+      "title": "„Risa­stór á­kvörðun fyrir mig per­sónu­lega“",
+      "sum": "„Hann er vissulega ekki sammála þessari ákvörðun,“ sagði Snorri Steinn Guðjónsson landsliðsþjálfari í handbolta um þær stóru fréttir varðandi HM-hópinn sem hann kynnti í hádeginu að hann hefði ekki valið Björgvin Pál Gústavsson sem þar með missir af stórmóti með Íslandi í fyrsta sinn frá árinu 2008."
+    }
+  },
+  "https://www.visir.is/g/20262979666d/vindorkuverkefni-sem-nytur-mikillar-serstodu": {
+    "first_seen": "2026-12-18T15:46:53.272892+00:00",
+    "record": {
+      "id": "a98c478a0f",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-18",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262979666d/vindorkuverkefni-sem-nytur-mikillar-serstodu",
+      "title": "Vindorkuverkefni sem nýtur mikillar sér­stöðu",
+      "sum": "Stjórn Orkuveitu Reykjavíkur hefur samþykkt að kaupa fyrirtækið EM Orku sem síðastliðin ár hefur undirbúið vindorkugarð í Garpsdal í Reykhólasveit. Áætlaður kostnaður við byggingu orkuversins er 25 milljarðar króna."
+    }
+  },
+  "https://www.visir.is/g/20262979674d/flaug-of-lengi-og-vard-eldsneytislaus": {
+    "first_seen": "2026-12-18T15:46:53.272892+00:00",
+    "record": {
+      "id": "b51894c570",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-18",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262979674d/flaug-of-lengi-og-vard-eldsneytislaus",
+      "title": "Flaug of lengi og varð eldsneytislaus",
+      "sum": "Flugvél með fjóra menn um borð sem hlekktist á við lendingu á Blönduósflugvelli í fyrra varð eldsneytislaus um átta kílómetrum frá flugbrautinni. Vélin brotlenti þegar hún kom of hátt til lendingar."
+    }
+  },
+  "https://www.visir.is/g/20262979617d/hofdu-betur-gegn-rikinu-og-fa-rumar-170-milljonir": {
+    "first_seen": "2026-12-18T15:46:53.272892+00:00",
+    "record": {
+      "id": "991594bdf0",
+      "cat": "rikisfjarmal",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-18",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262979617d/hofdu-betur-gegn-rikinu-og-fa-rumar-170-milljonir",
+      "title": "Höfðu betur gegn ríkinu og fá rúmar 170 milljónir",
+      "sum": "Fjórar arkitektastofur fá samtals rúmar 170 milljónir króna frá íslenska ríkinu og Framkvæmdasýslunni eftir útboð fyrir nýtt hús löggæslu- og viðbragðsaðila. Ekki var gert ráð fyrir fjármagni í fjármálaáætlun ríkisins og því varð ekkert af útboðinu."
+    }
+  },
+  "https://www.arionbanki.is/frettir/arion-banki-einn-umsjonaradila-i-15-5-milljarda-krona-hlutafjaraukningu-kaldvikur": {
+    "first_seen": "2026-12-18T15:46:53.272892+00:00",
+    "record": {
+      "id": "8653a1dfec",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-18",
+      "src": "Arion banki",
+      "url": "https://www.arionbanki.is/frettir/arion-banki-einn-umsjonaradila-i-15-5-milljarda-krona-hlutafjaraukningu-kaldvikur",
+      "title": "Arion banki einn umsjónaraðila í 15,5 milljarða króna hlutafjáraukningu Kaldvíkur",
+      "sum": ""
+    }
   }
 }
