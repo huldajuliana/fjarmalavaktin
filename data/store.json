@@ -28843,5 +28843,35 @@
       "title": "Af­gangur á kostnað fram­tíðarinnar?",
       "sum": "Innan nokkurra daga verður frumvarp til fjárlaga ársins 2027 samþykkt á Alþingi og í því er gert ráð fyrir afgangi af rekstri ríkisins. Það er rétt og mikilvægt markmið og ég styð það heils hugar."
     }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/19/leggja_til_9_9_milljarda_heimild_vegna_leiguibuda/": {
+    "first_seen": "2026-12-19T18:00:22.606678+00:00",
+    "record": {
+      "id": "d416365bee",
+      "cat": "rikisfjarmal",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-19",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/19/leggja_til_9_9_milljarda_heimild_vegna_leiguibuda/",
+      "title": "Leggja til 9,9 milljarða heimild vegna leiguíbúða",
+      "sum": "Meirihluti fjárlaganefndar Alþingis leggur til að ríkissjóður fái heimild til að skuldbinda sig fyrir allt að 9,9 milljörðum króna vegna stofnframlaga til almennra leiguíbúða."
+    }
+  },
+  "https://www.visir.is/g/20262980185d/fh-ingar-afram-eftir-vitakeppni": {
+    "first_seen": "2026-12-19T18:00:22.606678+00:00",
+    "record": {
+      "id": "df61534df6",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-19",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262980185d/fh-ingar-afram-eftir-vitakeppni",
+      "title": "FH-ingar á­fram eftir víta­keppni",
+      "sum": "FH sló Víking út í Powerade-bika karla í handbolta í dag eftir tvíframlengdan spennutrylli sem endaði í vítakeppni þar sem Jón Þórarinn Þorsteinsson gerði sér lítið fyrir og varði þrjú víti."
+    }
   }
 }
