@@ -21712,7 +21712,7 @@
       "impact": "kerfis",
       "dir": "up",
       "constr": false,
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/arion-banki-breytir-voextum-overdtryggdra-ibudalana-med-fasta-vexti-2026-11-20",
       "title": "Arion banki breyt­ir vöxtum óverðtryggðra íbúðalána með fasta vexti",
@@ -28717,7 +28717,7 @@
       "impact": "nokkur",
       "dir": "up",
       "constr": false,
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/arion-banki-einn-umsjonaradila-i-15-5-milljarda-krona-hlutafjaraukningu-kaldvikur",
       "title": "Arion banki einn umsjónaraðila í 15,5 milljarða króna hlutafjáraukningu Kaldvíkur",
@@ -28872,6 +28872,66 @@
       "url": "https://www.visir.is/g/20262980185d/fh-ingar-afram-eftir-vitakeppni",
       "title": "FH-ingar á­fram eftir víta­keppni",
       "sum": "FH sló Víking út í Powerade-bika karla í handbolta í dag eftir tvíframlengdan spennutrylli sem endaði í vítakeppni þar sem Jón Þórarinn Þorsteinsson gerði sér lítið fyrir og varði þrjú víti."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/19/fleiri_storf_med_nyrri_gervigreind/": {
+    "first_seen": "2026-12-20T00:20:00.652520+00:00",
+    "record": {
+      "id": "2fa2f3b14f",
+      "cat": "vinnumarkadur",
+      "impact": "mikil",
+      "dir": "down",
+      "constr": false,
+      "date": "2026-12-19",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/19/fleiri_storf_med_nyrri_gervigreind/",
+      "title": "Fleiri störf með nýrri gervigreind",
+      "sum": "Störfum mun fjölga en ekki fækka samhliða aukinni innleiðingu gervigreindar á næstu árum en hún verður einn helsti aflvaki breytinga á vinnumarkaði."
+    }
+  },
+  "https://www.visir.is/g/20262980282d/antony-akaerdur-fyrir-heimilisofbeldi": {
+    "first_seen": "2026-12-20T00:20:00.652520+00:00",
+    "record": {
+      "id": "b308355ff6",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-19",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262980282d/antony-akaerdur-fyrir-heimilisofbeldi",
+      "title": "Antony á­kærður fyrir heimilis­of­beldi",
+      "sum": "Saksóknarar í Sao Paulo í Brasilíu hafa ákært Antony, fyrrum leikmann Manchester United, fyrir heimilisofbeldi í garð fyrrum sambýliskonu hans, Gabriela Cavallin."
+    }
+  },
+  "https://www.visir.is/g/20262980237d/odinn-thor-markahaestur-kadetten-eins-og-oft-adur": {
+    "first_seen": "2026-12-20T00:20:00.652520+00:00",
+    "record": {
+      "id": "37f366cc7a",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-19",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262980237d/odinn-thor-markahaestur-kadetten-eins-og-oft-adur",
+      "title": "Óðinn Þór marka­hæstur Kadet­ten eins og oft áður",
+      "sum": "Landsliðmaðurinn Óðinn Þór Ríkharðsson var markahæstur í liði Kadetten með níu mörk í svissnesku úrvaldsdeildinni í dag þegar liðið lagði Bern Muri 27-38."
+    }
+  },
+  "https://www.visir.is/g/20262980223d/kaninn-telur-russa-bera-abyrgd": {
+    "first_seen": "2026-12-20T00:20:00.652520+00:00",
+    "record": {
+      "id": "e732cde66b",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-19",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262980223d/kaninn-telur-russa-bera-abyrgd",
+      "title": "Kaninn telur Rússa bera á­byrgð",
+      "sum": "Heimildamenn innan bandarískrar leyniþjónustu herma að leyniþjónusta rússneska hersins, GRU, beri ábyrgð á sprengingu í sprengiefnaverksmiðju í Serbíu sem varð fjórtán manns að bana og olli miklum skemmdum."
     }
   }
 }
