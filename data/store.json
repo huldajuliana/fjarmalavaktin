@@ -29098,5 +29098,20 @@
       "title": "Barði blóðugur á glugga",
       "sum": "Karlmaður var handtekinn blóðugur í hverfi 105 í gærkvöldi eða nótt við það að berja á glugga. Í dagbók lögreglu segir að blóðið hafi verið úr honum sjálfum. Hann var handtekinn fyrir vörslu vímuefna og var vistaður í fangaklefa."
     }
+  },
+  "https://sa.is/frettatengt/frettir/almenningur-hafnar-skattahækkunum-og-vill-forgangs": {
+    "first_seen": "2026-12-20T18:05:55.554886+00:00",
+    "record": {
+      "id": "7bf03b1605",
+      "cat": "vinnumarkadur",
+      "impact": "mikil",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-20",
+      "src": "Samtök atvinnulífsins",
+      "url": "https://sa.is/frettatengt/frettir/almenningur-hafnar-skattahækkunum-og-vill-forgangs",
+      "title": "Almenningur hafnar skattahækkunum og vill forgangsröðun",
+      "sum": "Í könnun Maskínu fyrir SA er rýnt hvernig almenningur upplifir efnahagsástandið og hvaða áherslur fólk telur mikilvægastar."
+    }
   }
 }
