@@ -29323,5 +29323,80 @@
       "title": "Stærsta bíóhelgi frá upp­hafi á Ís­landi og í Banda­ríkjunum",
       "sum": "Stórmyndirnar Avengers: Doomsday og Dune: Part Three slógu Bandaríkjamet yfir stærstu bíóhelgi sögunnar með því að hala inn 465 milljónum Bandaríkjadala (um 59 milljörðum króna) í miðasölu."
     }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/21/taka_collab_ur_solu_i_austurriki/": {
+    "first_seen": "2026-12-21T21:55:02.042617+00:00",
+    "record": {
+      "id": "69d31c4e7a",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-21",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/21/taka_collab_ur_solu_i_austurriki/",
+      "title": "Taka Collab úr sölu í Austurríki",
+      "sum": "Sölu á íslenska virknidrykknum Collab hefur verið hætt í Austurríki, rúmu ári eftir að drykkurinn kom þar á markað. Þetta kemur fram í afkomutilkynningu Beru, móðurfélags Ölgerðarinnar, sem birt var á fimmtudag."
+    }
+  },
+  "https://www.visir.is/g/20262980766d/uppgjorid-keflavik-njardvik-85-97-njardvik-stakk-af-undir-restina": {
+    "first_seen": "2026-12-21T21:55:02.042617+00:00",
+    "record": {
+      "id": "c4378ed0a1",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-21",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262980766d/uppgjorid-keflavik-njardvik-85-97-njardvik-stakk-af-undir-restina",
+      "title": "Uppgjörið:Kefla­vík - Njarð­vík 85-97| Njarð­vík stakk af undir restina",
+      "sum": "Það var boðið upp á stórskemmtilegan leik í Bónus deild kvenna í kvöld þegar suðurnesjaslagurinn milli Keflavíkur og Njarðvíkur fór fram. Eftir fremur jafnan leik stakk Njarðvík af undir lokin og fór með góðan sigur, 85-97 í fjörugum leik."
+    }
+  },
+  "https://www.visir.is/g/20262980871d/thurfti-ad-gangast-undir-bradaadgerd-eftir-hofudmeidsli-a-aefingu": {
+    "first_seen": "2026-12-21T21:55:02.042617+00:00",
+    "record": {
+      "id": "21915772f0",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-21",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262980871d/thurfti-ad-gangast-undir-bradaadgerd-eftir-hofudmeidsli-a-aefingu",
+      "title": "Þurfti að gangast undir bráðaaðgerð eftir höfuðmeiðsli á æfingu",
+      "sum": "Knattspyrnumaður í Suður-Afríku endaði æfingu liðsins á skurðaborðinu eftir slæman árekstur og á endanum varð það til þess leikur liðsins um helgina fór ekki fram."
+    }
+  },
+  "https://www.visir.is/g/20262980927d/-eg-er-ad-finna-minn-takt-aftur-": {
+    "first_seen": "2026-12-21T21:55:02.042617+00:00",
+    "record": {
+      "id": "72841191af",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-21",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262980927d/-eg-er-ad-finna-minn-takt-aftur-",
+      "title": "„Ég er að finna minn takt aftur“",
+      "sum": "Njarðvík vann nágrannaslaginn gegn Keflavík í Bónus deild kvenna, 85-97, í Blue höllinni í kvöld. Danielle Rodriguez sem er að koma til baka eftir meiðsli skoraði 36 stig fyrir Njarðvík og hún ræddi við Vísi eftir leik."
+    }
+  },
+  "https://www.visir.is/g/20262980902d/bardi-mann-med-hamri": {
+    "first_seen": "2026-12-21T21:55:02.042617+00:00",
+    "record": {
+      "id": "3239a07a50",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-21",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262980902d/bardi-mann-med-hamri",
+      "title": "Barði mann með hamri",
+      "sum": "Maður hefur verið dæmdur í átta mánaða skilorðsbundið fangelsi fyrir að hafa í apríl 2022 veist að öðrum manni, látið höggin dynja á honum og slegið hann með hamri í bakið."
+    }
   }
 }
