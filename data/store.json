@@ -21712,7 +21712,7 @@
       "impact": "kerfis",
       "dir": "up",
       "constr": false,
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/arion-banki-breytir-voextum-overdtryggdra-ibudalana-med-fasta-vexti-2026-11-20",
       "title": "Arion banki breyt­ir vöxtum óverðtryggðra íbúðalána með fasta vexti",
@@ -28717,7 +28717,7 @@
       "impact": "nokkur",
       "dir": "up",
       "constr": false,
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/arion-banki-einn-umsjonaradila-i-15-5-milljarda-krona-hlutafjaraukningu-kaldvikur",
       "title": "Arion banki einn umsjónaraðila í 15,5 milljarða króna hlutafjáraukningu Kaldvíkur",
@@ -29112,6 +29112,21 @@
       "url": "https://sa.is/frettatengt/frettir/almenningur-hafnar-skattahækkunum-og-vill-forgangs",
       "title": "Almenningur hafnar skattahækkunum og vill forgangsröðun",
       "sum": "Í könnun Maskínu fyrir SA er rýnt hvernig almenningur upplifir efnahagsástandið og hvaða áherslur fólk telur mikilvægastar."
+    }
+  },
+  "https://www.visir.is/g/20262980503d/mergsogin-thjod-vextirnir-verdtryggingin-og-thjodaraudlindin-sem-stettaskiptingartaeki": {
+    "first_seen": "2026-12-21T00:52:24.425202+00:00",
+    "record": {
+      "id": "4a9cfc8cce",
+      "cat": "vextir",
+      "impact": "kerfis",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-20",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262980503d/mergsogin-thjod-vextirnir-verdtryggingin-og-thjodaraudlindin-sem-stettaskiptingartaeki",
+      "title": "Mergsogin þjóð – vextirnir, verð­tryggingin og þjóðarauðlindin sem stéttaskiptingartæki",
+      "sum": "Jónas Hagan Guðmundsson skrifaði athyglisverða grein á Vísi 18. desember um hringrás vaxta í íslensku hagkerfi. Hann bendir réttilega á að vaxtagreiðslur hverfi ekki heldur renni til banka, lífeyrissjóða, ríkissjóðs og fjárfesta."
     }
   }
 }
