@@ -23842,7 +23842,7 @@
       "impact": "mikil",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-19",
+      "date": "2026-12-21",
       "src": "Hagstofan",
       "url": "https://hagstofa.is/utgafur/frettasafn/vinnumarkadur/vinnumarkadurinn-i-oktober-2026/",
       "title": "Atvinnuleysi 7% Ã­ oktÃ³ber",
@@ -29127,6 +29127,201 @@
       "url": "https://www.visir.is/g/20262980503d/mergsogin-thjod-vextirnir-verdtryggingin-og-thjodaraudlindin-sem-stettaskiptingartaeki",
       "title": "Mergsogin þjóð – vextirnir, verð­tryggingin og þjóðarauðlindin sem stéttaskiptingartæki",
       "sum": "Jónas Hagan Guðmundsson skrifaði athyglisverða grein á Vísi 18. desember um hringrás vaxta í íslensku hagkerfi. Hann bendir réttilega á að vaxtagreiðslur hverfi ekki heldur renni til banka, lífeyrissjóða, ríkissjóðs og fjárfesta."
+    }
+  },
+  "https://asi.is/breyta-lifeyriskerfinu-i-andstodu-vid-vinnumarkadinn/": {
+    "first_seen": "2026-12-21T18:59:08.162589+00:00",
+    "record": {
+      "id": "ea8e737a29",
+      "cat": "vinnumarkadur",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-21",
+      "src": "ASÍ",
+      "url": "https://asi.is/breyta-lifeyriskerfinu-i-andstodu-vid-vinnumarkadinn/",
+      "title": "Breyta lífeyriskerfinu í andstöðu við vinnumarkaðinn",
+      "sum": "Meirihluti efnahags- og viðskiptanefndar leggur til að frumvarp um brottfall laga um Söfnunarsjóð lífeyrisréttinda verði samþykkt óbreytt. Það er gert þrátt fyrir að ASÍ, BSRB, ÖBÍ og Samtök atvinnulífsins hafi öll gert alvarlegar athugasemdir við málið."
+    }
+  },
+  "https://asi.is/konfektid-og-medlaetid-oftast-odyrast-i-pris/": {
+    "first_seen": "2026-12-21T18:59:08.162589+00:00",
+    "record": {
+      "id": "15cc9c2ec2",
+      "cat": "verdbolga",
+      "impact": "kerfis",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-21",
+      "src": "ASÍ",
+      "url": "https://asi.is/konfektid-og-medlaetid-oftast-odyrast-i-pris/",
+      "title": "Konfektið og meðlætið oftast ódýrast í Prís",
+      "sum": "Verðlagseftirlit ASÍ hefur kannað verð á konfekti og ýmsu meðlæti sem jafnan er á jólaborðum landsmanna. Verð voru könnuð í Bónus, Krónunni, Prís, Nettó, Fjarðarkaupum, Hagkaupum og Kjörbúðinni. Töluverður verðmunur var á einstökum vörum milli verslana."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/21/skraningu_funda_med_landsvirkjun_abotavant/": {
+    "first_seen": "2026-12-21T18:59:08.162589+00:00",
+    "record": {
+      "id": "39e5a25ba0",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-21",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/21/skraningu_funda_med_landsvirkjun_abotavant/",
+      "title": "Skráningu funda með Landsvirkjun ábótavant",
+      "sum": "Skráningu funda fjármála- og efnahagsráðherra með forstjóra Landsvirkjunar á árunum 2021 til mars 2025 er ábótavant. Ekki liggur fyrir skráning á fundum þeirra þar sem aðrir starfsmenn ráðuneytisins voru ekki viðstaddir og ekki liggur fyrir hvað fór fram á þeim fundum."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/21/litil_fasteignafelog_skulda_bonkunum_384_milljarda/": {
+    "first_seen": "2026-12-21T18:59:08.162589+00:00",
+    "record": {
+      "id": "d7f8556801",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-21",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/21/litil_fasteignafelog_skulda_bonkunum_384_milljarda/",
+      "title": "Lítil fasteignafélög skulda bönkunum 384 milljarða",
+      "sum": "Útlán viðskiptabankanna til lítilla fasteignafélaga á höfuðborgarsvæðinu nema 383,6 milljörðum króna. Þá nema útlán til lítilla fyrirtækja í byggingarstarfsemi og mannvirkjagerð á sama svæði 223,1 milljarði króna."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/21/tvo_prosent_fengust_upp_i_11_milljarda_krofur/": {
+    "first_seen": "2026-12-21T18:59:08.162589+00:00",
+    "record": {
+      "id": "12c0cab194",
+      "cat": "gjaldthrot",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-21",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/21/tvo_prosent_fengust_upp_i_11_milljarda_krofur/",
+      "title": "Tvö prósent fengust upp í 11 milljarða kröfur",
+      "sum": "Skiptum er lokið á þrotabúi tæknifyrirtækisins Skagans 3X ehf. á Akranesi."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/21/skuldir_fyrirtaekja_nalgast_fjogur_thusund_milljard/": {
+    "first_seen": "2026-12-21T18:59:08.162589+00:00",
+    "record": {
+      "id": "e94d8c825b",
+      "cat": "vextir",
+      "impact": "kerfis",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-21",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/21/skuldir_fyrirtaekja_nalgast_fjogur_thusund_milljard/",
+      "title": "Skuldir fyrirtækja nálgast fjögur þúsund milljarða",
+      "sum": "Vaxtaberandi skuldir innlendra atvinnufyrirtækja við innlenda og erlenda lánveitendur námu alls 3.960 milljörðum króna í lok september. Höfðu skuldirnar þá aukist um 473 milljarða króna, eða 13,6%, frá árslokum 2024."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/21/lan_fyrir_taepa_2_000_milljarda_i_vaxtaendurskodun/": {
+    "first_seen": "2026-12-21T18:59:08.162589+00:00",
+    "record": {
+      "id": "083ec84333",
+      "cat": "vextir",
+      "impact": "kerfis",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-21",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/21/lan_fyrir_taepa_2_000_milljarda_i_vaxtaendurskodun/",
+      "title": "Lán fyrir tæpa 2.000 milljarða í vaxtaendurskoðun",
+      "sum": "Útlán viðskiptabankanna til atvinnufyrirtækja að fjárhæð 1.902 milljarðar króna koma til vaxtaendurskoðunar innan tólf mánaða. Þá eru lán að fjárhæð 670 milljarðar króna á lokagjalddaga á sama tímabili."
+    }
+  },
+  "https://www.visir.is/g/20262980766d/keflavik-njardvik-jolaandinn-lagdur-til-hlidar": {
+    "first_seen": "2026-12-21T18:59:08.162589+00:00",
+    "record": {
+      "id": "994cb96be8",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-21",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262980766d/keflavik-njardvik-jolaandinn-lagdur-til-hlidar",
+      "title": "Kefla­vík - Njarð­vík | Jóla­andinn lagður til hliðar",
+      "sum": "Keflavík og Njarðvík mætast í alvöru grannaslag í Bónus-deild kvenna í körfubolta."
+    }
+  },
+  "https://www.visir.is/g/20262980880d/olafsfjardarmula-lokad-vegna-snjoflods": {
+    "first_seen": "2026-12-21T18:59:08.162589+00:00",
+    "record": {
+      "id": "f1a5f3f383",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-21",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262980880d/olafsfjardarmula-lokad-vegna-snjoflods",
+      "title": "Ólafs­fjarðar­múla lokað vegna snjóflóðs",
+      "sum": "Ólafsfjarðarmúla hefur verið lokað vegna snjóflóðs og mun vegurinn ekki opna aftur í dag. Vegagerðin hefur lýst yfir hættustigi vegna þessa."
+    }
+  },
+  "https://www.visir.is/g/20262980810d/gleymdu-36-milljonum-vegna-eins-serfraedings": {
+    "first_seen": "2026-12-21T18:59:08.162589+00:00",
+    "record": {
+      "id": "bc5ab69038",
+      "cat": "rikisfjarmal",
+      "impact": "kerfis",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-21",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262980810d/gleymdu-36-milljonum-vegna-eins-serfraedings",
+      "title": "Gleymdu 36 milljónum vegna eins sér­fræðings",
+      "sum": "Alþingi samþykkti í dag breytingartillögu við fjáraukalagafrumvarpið sem felur í sér að atvinnuvegaráðuneytið fái 36 milljónir króna til viðbótar vegna staðaruppbótar eins viðskiptasérfræðings í Brussel. Ástæðan fyrir þessu er sú að það gleymdist að gera ráð fyrir uppbótinni þegar fjárlög þessa árs voru samin."
+    }
+  },
+  "https://www.visir.is/g/20262980739d/staersta-sala-i-sogu-vals": {
+    "first_seen": "2026-12-21T18:59:08.162589+00:00",
+    "record": {
+      "id": "8e71f929de",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-21",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262980739d/staersta-sala-i-sogu-vals",
+      "title": "Stærsta sala í sögu Vals",
+      "sum": "Valur hefur gengið frá sölu á framherjanum Degi Orra Garðarssyni til danska félagsins Fredericia. Um er að ræða stærstu leikmannasölu í sögu félagsins en kaupverðið er ekki gefið upp."
+    }
+  },
+  "https://www.visir.is/g/20262980717d/breyta-verkferli-um-haefi-eftir-umfjollun-um-unnustu-sedlabankastjora": {
+    "first_seen": "2026-12-21T18:59:08.162589+00:00",
+    "record": {
+      "id": "d89698940a",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-21",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262980717d/breyta-verkferli-um-haefi-eftir-umfjollun-um-unnustu-sedlabankastjora",
+      "title": "Breyta verk­ferli um hæfi eftir um­fjöllun um unnustu seðla­banka­stjóra",
+      "sum": "Seðlabankinn hefur endurskoðað verkferla um hæfi seðlabankastjóra í kjölfar umfjöllunar um mögulega hagsmunaárekstra hans vegna sjóðs sem unnusta hans stýrir. Forsætisráðuneytið er sátt við viðbrögð bankans."
+    }
+  },
+  "https://www.visir.is/g/20262980637d/staersta-biohelgi-fra-upphafi-a-islandi-og-i-bandarikjunum": {
+    "first_seen": "2026-12-21T18:59:08.162589+00:00",
+    "record": {
+      "id": "039b2bef4b",
+      "cat": "gengi",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-21",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262980637d/staersta-biohelgi-fra-upphafi-a-islandi-og-i-bandarikjunum",
+      "title": "Stærsta bíóhelgi frá upp­hafi á Ís­landi og í Banda­ríkjunum",
+      "sum": "Stórmyndirnar Avengers: Doomsday og Dune: Part Three slógu Bandaríkjamet yfir stærstu bíóhelgi sögunnar með því að hala inn 465 milljónum Bandaríkjadala (um 59 milljörðum króna) í miðasölu."
     }
   }
 }
