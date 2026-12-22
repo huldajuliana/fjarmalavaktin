@@ -21712,7 +21712,7 @@
       "impact": "kerfis",
       "dir": "up",
       "constr": false,
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/arion-banki-breytir-voextum-overdtryggdra-ibudalana-med-fasta-vexti-2026-11-20",
       "title": "Arion banki breyt­ir vöxtum óverðtryggðra íbúðalána með fasta vexti",
@@ -23842,7 +23842,7 @@
       "impact": "mikil",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "src": "Hagstofan",
       "url": "https://hagstofa.is/utgafur/frettasafn/vinnumarkadur/vinnumarkadurinn-i-oktober-2026/",
       "title": "Atvinnuleysi 7% Ã­ oktÃ³ber",
@@ -28717,7 +28717,7 @@
       "impact": "nokkur",
       "dir": "up",
       "constr": false,
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/arion-banki-einn-umsjonaradila-i-15-5-milljarda-krona-hlutafjaraukningu-kaldvikur",
       "title": "Arion banki einn umsjónaraðila í 15,5 milljarða króna hlutafjáraukningu Kaldvíkur",
@@ -29397,6 +29397,36 @@
       "url": "https://www.visir.is/g/20262980902d/bardi-mann-med-hamri",
       "title": "Barði mann með hamri",
       "sum": "Maður hefur verið dæmdur í átta mánaða skilorðsbundið fangelsi fyrir að hafa í apríl 2022 veist að öðrum manni, látið höggin dynja á honum og slegið hann með hamri í bakið."
+    }
+  },
+  "https://www.visir.is/g/20262980926d/afellisdomur-yfir-efnahagsstefnunni": {
+    "first_seen": "2026-12-22T02:58:16.569494+00:00",
+    "record": {
+      "id": "63e91b5a91",
+      "cat": "rikisfjarmal",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-21",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262980926d/afellisdomur-yfir-efnahagsstefnunni",
+      "title": "Á­fellis­dómur yfir efnahagsstefnunni",
+      "sum": "Formaður Samtaka iðnaðarins segir stöðu Íslands í umfjöllun The Economist um frammistöðu hagkerfa á árinu áfellisdóm yfir efnahagsstefnunni hér á landi. Ísland vermir neðsta sætið af 38 ríkjum á listanum. Ljóst sé að afkoma ríkissjóðs verði ekki hallalaus að ári liðnu eins og stendur til."
+    }
+  },
+  "https://www.visir.is/g/20262980929d/ees-samningurinn-hvar-er-kostnadar-og-abatamatid-": {
+    "first_seen": "2026-12-22T02:58:16.569494+00:00",
+    "record": {
+      "id": "b4329221c0",
+      "cat": "rikisfjarmal",
+      "impact": "mikil",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-21",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262980929d/ees-samningurinn-hvar-er-kostnadar-og-abatamatid-",
+      "title": "EES-samningurinn: Hvar er kostnaðar- og ábatamatið?",
+      "sum": "Bókun 35, vaxandi reglubyrði og samkeppnishæfni ÍslandsEES-samningurinn hefur verið einn af hornsteinum utanríkisviðskipta Íslands í rúm þrjátíu ár. Á þeim tíma hefur almennt verið gengið út frá því að aðild Íslands að Evrópska efnahagssvæðinu sé þjóðhagslega hagkvæm."
     }
   }
 }
