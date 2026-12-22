@@ -29428,5 +29428,425 @@
       "title": "EES-samningurinn: Hvar er kostnaðar- og ábatamatið?",
       "sum": "Bókun 35, vaxandi reglubyrði og samkeppnishæfni ÍslandsEES-samningurinn hefur verið einn af hornsteinum utanríkisviðskipta Íslands í rúm þrjátíu ár. Á þeim tíma hefur almennt verið gengið út frá því að aðild Íslands að Evrópska efnahagssvæðinu sé þjóðhagslega hagkvæm."
     }
+  },
+  "https://asi.is/asi-styrkir-maedrastyrksnefnd-reykjavikur/": {
+    "first_seen": "2026-12-22T16:48:12.095633+00:00",
+    "record": {
+      "id": "4695cd29fc",
+      "cat": "vinnumarkadur",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-22",
+      "src": "ASÍ",
+      "url": "https://asi.is/asi-styrkir-maedrastyrksnefnd-reykjavikur/",
+      "title": "ASÍ styrkir Mæðrastyrksnefnd Reykjavíkur",
+      "sum": "Alþýðusamband Íslands styrkir Mæðrastyrksnefnd Reykjavíkur um 1.000.000 króna fyrir jólin. Nefndin hefur aðstoðað efnalítil heimili í tæpa öld. Hún varð til árið 1928, eftir að togarinn Jón forseti fórst, þegar konur úr tíu kvenfélögum tóku höndum saman til að hjálpa ekkjum og börnum sjómannanna."
+    }
+  },
+  "https://asi.is/52-verdbolga-i-desember/": {
+    "first_seen": "2026-12-22T16:48:12.095633+00:00",
+    "record": {
+      "id": "6603441137",
+      "cat": "verdbolga",
+      "impact": "kerfis",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-22",
+      "src": "ASÍ",
+      "url": "https://asi.is/52-verdbolga-i-desember/",
+      "title": "5,2% verðbólga í desember",
+      "sum": "Verðbólga mældist 5,2% í desember samkvæmt nýjum tölum Hagstofunnar en vísitala neysluverðs hækkaði um 0,53% milli mánaða. Sé horft fram hjá áhrifum húsnæðiskostnaðar mælist verðbólga 4,8% og lækkar um eitt prósentustig frá nóvember."
+    }
+  },
+  "https://asi.is/atvinnuleysi-eykst-afram/": {
+    "first_seen": "2026-12-22T16:48:12.095633+00:00",
+    "record": {
+      "id": "91572a4547",
+      "cat": "vinnumarkadur",
+      "impact": "mikil",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-22",
+      "src": "ASÍ",
+      "url": "https://asi.is/atvinnuleysi-eykst-afram/",
+      "title": "Atvinnuleysi eykst áfram",
+      "sum": "Árstíðaleiðrétt atvinnuleysi mældist 7,5% í nóvember samkvæmt nýjum tölum úr vinnumarkaðsrannsókn Hagstofu Íslands og jókst úr 7,0% í október. Í nóvember í fyrra mældist atvinnuleysi 5,6%. Um 18 þúsund manns voru án atvinnu í nóvember samkvæmt Hagstofunni."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/22/flugmenn_samthykkja_nyjan_kjarasamning/": {
+    "first_seen": "2026-12-22T16:48:12.095633+00:00",
+    "record": {
+      "id": "deea80ba8e",
+      "cat": "vinnumarkadur",
+      "impact": "kerfis",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-22",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/22/flugmenn_samthykkja_nyjan_kjarasamning/",
+      "title": "Flugmenn samþykkja nýjan kjarasamning",
+      "sum": "Félagsmenn Félags íslenskra atvinnuflugmanna (FÍA) hafa samþykkt nýjan kjarasamning við Icelandair í atkvæðagreiðslu. Samningurinn gildir til 31. desember 2028."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/22/atvinnuleysi_eykst_verulega_a_milli_ara/": {
+    "first_seen": "2026-12-22T16:48:12.095633+00:00",
+    "record": {
+      "id": "ead2dcbef5",
+      "cat": "vinnumarkadur",
+      "impact": "mikil",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-22",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/22/atvinnuleysi_eykst_verulega_a_milli_ara/",
+      "title": "Atvinnuleysi eykst verulega á milli ára",
+      "sum": "Atvinnuleysi heldur áfram að aukast og mældist það 7,5% árstíðaleiðrétt í nóvember en var 7,0% í október. Í nóvember í fyrra mældist atvinnuleysi 5,6%. Um 18 þúsund manns voru án atvinnu í nóvember samkvæmt Hagstofunni."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/22/hjodnun_verdbolgu_ekki_rikisstjorninni_ad_thakka/": {
+    "first_seen": "2026-12-22T16:48:12.095633+00:00",
+    "record": {
+      "id": "5a718bb8f5",
+      "cat": "verdbolga",
+      "impact": "kerfis",
+      "dir": "down",
+      "constr": false,
+      "date": "2026-12-22",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/22/hjodnun_verdbolgu_ekki_rikisstjorninni_ad_thakka/",
+      "title": "Hjöðnun verðbólgu ekki ríkisstjórninni að þakka",
+      "sum": "Samtök atvinnulífsins telja jákvætt að verðbólgan sé á undanhaldi en samtökin hefðu viljað sjá hana hjaðna á breiðari grunni."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/22/gaeti_gjorbreytt_heilu_sveitarfelagi/": {
+    "first_seen": "2026-12-22T16:48:12.095633+00:00",
+    "record": {
+      "id": "874e9131e3",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-22",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/22/gaeti_gjorbreytt_heilu_sveitarfelagi/",
+      "title": "Gæti gjörbreytt heilu sveitarfélagi",
+      "sum": "Áætluð uppbygging athafnamannsins Ólafs Ólafssonar og Ingbjargar Kristjánsdóttur, eiginkonu hans, á lúxushóteli, baðlóni og fjölda stórra frístundahúsa á Laxárbakka í Eyja- og Miklaholtshreppi yrði ein stærsta húsnæðisfjárfesting Íslandssögunnar þar sem stærð fjárfestingarinnar væri helst borin saman við stór jarðgöng …"
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/22/gaetum_sed_styrivaxtalaekkun_i_februar/": {
+    "first_seen": "2026-12-22T16:48:12.095633+00:00",
+    "record": {
+      "id": "c9d0b006f1",
+      "cat": "vextir",
+      "impact": "kerfis",
+      "dir": "down",
+      "constr": false,
+      "date": "2026-12-22",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/22/gaetum_sed_styrivaxtalaekkun_i_februar/",
+      "title": "Gætum séð stýrivaxtalækkun í febrúar",
+      "sum": "Hjöðnun verðbólgu í desember var öllu meiri en Alþýðusamband Íslands (ASÍ) átti von á."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/22/skora_a_thingmenn_ad_hafna_frumvarpi_fjarmalaradher/": {
+    "first_seen": "2026-12-22T16:48:12.095633+00:00",
+    "record": {
+      "id": "994992de93",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-22",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/22/skora_a_thingmenn_ad_hafna_frumvarpi_fjarmalaradher/",
+      "title": "Skora á þingmenn að hafna frumvarpi fjármálaráðherra",
+      "sum": "Átta stéttarfélög skora á þingmenn að hafna frumvarpi fjármála- og efnahagsráðherra um brottfall laga um Söfnunarsjóð lífeyrisréttinda, sem tekið verður til 2. umræðu á Alþingi í dag. Að mati félaganna er hér um að ræða óígrundaða grundvallarbreytingu á íslenska lífeyriskerfinu."
+    }
+  },
+  "https://www.mbl.is/200milur/frettir/2026/12/22/orkuthorf_laxeyjar_fram_ur_aaetlunum/": {
+    "first_seen": "2026-12-22T16:48:12.095633+00:00",
+    "record": {
+      "id": "2928668bb7",
+      "cat": "gjaldthrot",
+      "impact": "mikil",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-22",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/200milur/frettir/2026/12/22/orkuthorf_laxeyjar_fram_ur_aaetlunum/",
+      "title": "Orkuþörf Laxeyjar fram úr áætlunum",
+      "sum": "Landsvirkjun og Laxey í Vestmannaeyjum hafa gert nýjan samning um raforkukaup landeldisstöðvarinnar til næstu þriggja ára, allt að 8,2 MW, sem tryggir Laxey aukna raforku og fyrirsjáanleika næstu árin."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/22/bestu_tidindi_i_marga_manudi/": {
+    "first_seen": "2026-12-22T16:48:12.095633+00:00",
+    "record": {
+      "id": "4cdf1c7658",
+      "cat": "verdbolga",
+      "impact": "kerfis",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-22",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/22/bestu_tidindi_i_marga_manudi/",
+      "title": "„Bestu tíðindi í marga mánuði“",
+      "sum": "Vilhjálmur Birgisson og félagar hans í Verkalýðsfélagi Akraness voru mjög nálægt því að spá rétt fyrir um verðbólgutölur sem Hagstofan birti í morgun."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/22/faekkun_banka_utibua_nad_hamarki/": {
+    "first_seen": "2026-12-22T16:48:12.095633+00:00",
+    "record": {
+      "id": "654e6f872e",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "down",
+      "constr": false,
+      "date": "2026-12-22",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/22/faekkun_banka_utibua_nad_hamarki/",
+      "title": "Fækkun banka­útibúa náð hámarki",
+      "sum": "Ari Skúlason, formaður og framkvæmdastjóri Samtaka starfsfólks fjármálafyrirtækja (SSF), segir margt benda til þess að netvæðing bankaviðskipta hafi náð hámarki. Nýjar netógnir samhliða gervigreind eigi þátt í því að fólk vilji í auknum mæli eiga viðskipti maður á mann."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/22/betur_ma_ef_duga_skal/": {
+    "first_seen": "2026-12-22T16:48:12.095633+00:00",
+    "record": {
+      "id": "c34e7a9145",
+      "cat": "verdbolga",
+      "impact": "kerfis",
+      "dir": "down",
+      "constr": false,
+      "date": "2026-12-22",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/22/betur_ma_ef_duga_skal/",
+      "title": "„Betur má ef duga skal“",
+      "sum": "Formaður VR segir það jákvætt að verðbólgan skuli hjaðna jafn mikið og raun ber vitni. Allir þurfi þó að taka þátt ef spár um skarpa hjöðnun á nýju ári eigi að ganga eftir."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/22/innheimtan_dugir_ekki_fyrir_launakostnadi/": {
+    "first_seen": "2026-12-22T16:48:12.095633+00:00",
+    "record": {
+      "id": "de48252a0f",
+      "cat": "rikisfjarmal",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-22",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/22/innheimtan_dugir_ekki_fyrir_launakostnadi/",
+      "title": "Innheimtan dugir ekki fyrir launakostnaði",
+      "sum": "Skatturinn hefur á árinu innheimt 226,4 milljónir vegna verkefna sem ráðist var í til að efla skatteftirlit."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/22/god_jolagjof_verdbolgan_a_nidurleid_og_maelist_5_2_/": {
+    "first_seen": "2026-12-22T16:48:12.095633+00:00",
+    "record": {
+      "id": "9bd070533b",
+      "cat": "verdbolga",
+      "impact": "kerfis",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-22",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/22/god_jolagjof_verdbolgan_a_nidurleid_og_maelist_5_2_/",
+      "title": "Góð jólagjöf: Verðbólgan á niðurleið og mælist 5,2%",
+      "sum": "Nýjar verðbólgutölur sem Hagstofan birti í morgun er góð jólagjöf fyrir landsmenn en tólf mánaða verðbólga mælist 5,2% samanborið 5,8% í síðasta mánuði."
+    }
+  },
+  "https://www.visir.is/g/20262981341d/storaukin-atvinnuleit-erlendis-a-islenskum-botum": {
+    "first_seen": "2026-12-22T16:48:12.095633+00:00",
+    "record": {
+      "id": "5eb2255b54",
+      "cat": "vinnumarkadur",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-22",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262981341d/storaukin-atvinnuleit-erlendis-a-islenskum-botum",
+      "title": "Stór­aukin at­vinnu­leit er­lendis á ís­lenskum bótum",
+      "sum": "Atvinnuleitendur sem þiggja atvinnuleysisbætur hérlendis meðan þeir leita að vinnu erlendis eru áttatíu prósent fleiri nú en fyrir tveimur árum. Fjölmennasti hópurinn er frá Póllandi."
+    }
+  },
+  "https://www.visir.is/g/20262981392d/robert-fra-kr-til-thors": {
+    "first_seen": "2026-12-22T16:48:12.095633+00:00",
+    "record": {
+      "id": "38895f4cc5",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-22",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262981392d/robert-fra-kr-til-thors",
+      "title": "Róbert frá KR til Þórs",
+      "sum": "Þórsarar hafa fest kaup á Róberti Elís Hlynssyni frá KR. Hann mun því leika á Akureyri í Bestu deild karla næsta sumar."
+    }
+  },
+  "https://www.visir.is/g/20262981384d/meirihlutinn-i-hornafirdi-sprunginn-vegna-ithrottahuss": {
+    "first_seen": "2026-12-22T16:48:12.095633+00:00",
+    "record": {
+      "id": "cd1b32055d",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-22",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262981384d/meirihlutinn-i-hornafirdi-sprunginn-vegna-ithrottahuss",
+      "title": "Meiri­hlutinn í Horna­firði sprunginn vegna í­þrótta­húss",
+      "sum": "Fulltrúar Framsóknarflokksins í bæjarstjórn Hornafjarðar hafa slitið meirihlutasamstarfi við Sjálfstæðisflokkinn. Ástæðan er sögð ágreiningur um staðsetningu nýs íþróttahús á Höfn."
+    }
+  },
+  "https://www.visir.is/g/20262981367d/sigmundur-jatadi-ad-hafa-gengid-yfir-strikid-med-grini-a-kostnad-united": {
+    "first_seen": "2026-12-22T16:48:12.095633+00:00",
+    "record": {
+      "id": "e32bfd98ee",
+      "cat": "hagvoxtur",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-22",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262981367d/sigmundur-jatadi-ad-hafa-gengid-yfir-strikid-med-grini-a-kostnad-united",
+      "title": "Sig­mundur játaði að hafa gengið yfir strikið með gríni á kostnað United",
+      "sum": "Sigmundur Davíð Gunnlaugsson, formaður Miðflokksins, sló á létta strengi þegar hann gagnrýndi fjárlagafrumvarp fyrir næsta ár harðlega. Hann sagði ríkisstjórnina hafa tekist að breyta hagkerfi Íslands í „einhvers konar Manchester United-hagkerfi“."
+    }
+  },
+  "https://www.visir.is/g/20262981274d/skilur-ekkert-i-umraedunni-um-fernandes-thetta-er-faranlegt-": {
+    "first_seen": "2026-12-22T16:48:12.095633+00:00",
+    "record": {
+      "id": "edac3bff96",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-22",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262981274d/skilur-ekkert-i-umraedunni-um-fernandes-thetta-er-faranlegt-",
+      "title": "Skilur ekkert í um­ræðunni um Fernandes: „Þetta er fá­rán­legt“",
+      "sum": "Knattspyrnusérfræðingurinn Jamie Carragher hefur gagnrýnt harðlega þá hugmynd að Manchester United eigi að losa sig við Bruno Fernandes."
+    }
+  },
+  "https://www.visir.is/g/20262981362d/rikisstjorn-sem-stendur-med-gardyrkjubaendum": {
+    "first_seen": "2026-12-22T16:48:12.095633+00:00",
+    "record": {
+      "id": "36362e71d2",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-22",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262981362d/rikisstjorn-sem-stendur-med-gardyrkjubaendum",
+      "title": "Ríkis­stjórn sem stendur með garðyrkju­bændum",
+      "sum": "Í dag var tilkynnt um úthlutun 208 milljóna króna úr Loftslags- og orkusjóði til 23 verkefna sem miða að bættri orkunýtni í gróðurhúsum. Af þeirri upphæð renna tæplega 170 milljónir til 17 verkefna í Suðurkjördæmi, eða ríflega 81% af heildarúthlutuninni."
+    }
+  },
+  "https://www.visir.is/g/20262981364d/flugmenn-icelandair-samthykktu-samninginn": {
+    "first_seen": "2026-12-22T16:48:12.095633+00:00",
+    "record": {
+      "id": "782a70cf7d",
+      "cat": "vinnumarkadur",
+      "impact": "kerfis",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-22",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262981364d/flugmenn-icelandair-samthykktu-samninginn",
+      "title": "Flug­menn Icelandair sam­þykktu samninginn",
+      "sum": "Flugmenn Icelandair hafa samþykkt nýjan kjarasamning við félagið með 76 prósentum atkvæða. Kjörsókn var 93 prósent."
+    }
+  },
+  "https://www.visir.is/g/20262981358d/buast-vid-mikilli-umferd-i-kirkjugordum": {
+    "first_seen": "2026-12-22T16:48:12.095633+00:00",
+    "record": {
+      "id": "4c09c01211",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-22",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262981358d/buast-vid-mikilli-umferd-i-kirkjugordum",
+      "title": "Búast við mikilli um­ferð í kirkju­görðum",
+      "sum": "Búast má við mikilli umferð við kirkjugarða á höfuðborgarsvæðinu á Þorláksmessu og aðfangadag. Lögregla mun fylgjast sérstaklega með umferð við Fossvogskirkjugarð og Gufuneskirkjugarð á aðfangadag og greiða fyrir umferð eins og hægt er."
+    }
+  },
+  "https://www.visir.is/g/20262981350d/fjarlog-samthykkt": {
+    "first_seen": "2026-12-22T16:48:12.095633+00:00",
+    "record": {
+      "id": "1efe9c69e2",
+      "cat": "rikisfjarmal",
+      "impact": "kerfis",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-22",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262981350d/fjarlog-samthykkt",
+      "title": "Fjár­lög sam­þykkt",
+      "sum": "Fjárlög fyrir árið 2027 hafa verið samþykkt á Alþingi með 29 atkvæðum en 22 þingmenn sátu hjá."
+    }
+  },
+  "https://www.visir.is/g/20262981330d/utvarp-saga-faer-sarabot-fra-fjarlaganefnd": {
+    "first_seen": "2026-12-22T16:48:12.095633+00:00",
+    "record": {
+      "id": "b776bf6074",
+      "cat": "rikisfjarmal",
+      "impact": "kerfis",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-22",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262981330d/utvarp-saga-faer-sarabot-fra-fjarlaganefnd",
+      "title": "Út­varp Saga fær sára­bót frá fjár­laga­nefnd",
+      "sum": "Meirihluti fjárlaganefndar hefur lagt til að Útvarp Saga fái tveggja milljóna króna tímabundið framlag í fjárlögum fyrir árið 2027. Sigurjón Þórðarson, þingmaður Flokks fólksins og formaður fjárlaganefndar, segir framlagið tilkomið því forsvarsmenn Útvarps Sögu hafi fært málefnalegar forsendur fyrir því að hafa sótt …"
+    }
+  },
+  "https://www.visir.is/g/20262981270d/gongin-opnud": {
+    "first_seen": "2026-12-22T16:48:12.095633+00:00",
+    "record": {
+      "id": "9f23175f9b",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-22",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262981270d/gongin-opnud",
+      "title": "Göngin opnuð",
+      "sum": "Fjórar bifreiðar sem skullu saman í Hvalfjarðargöngunum í morgun hafa verið fluttar á brott og vettvangur slyssins hreinsaður. Umferð hefur því verið hleypt á göngin að nýju."
+    }
+  },
+  "https://www.visir.is/g/20262981259d/geti-skrad-sig-a-sms-lista-vegna-ofanflodahaettu": {
+    "first_seen": "2026-12-22T16:48:12.095633+00:00",
+    "record": {
+      "id": "163767351d",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-22",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262981259d/geti-skrad-sig-a-sms-lista-vegna-ofanflodahaettu",
+      "title": "Geti skráð sig á SMS-lista vegna ofanflóðahættu",
+      "sum": "Lögreglan á Vestfjörðum hvetur íbúa og þeirra sem eiga leið um landshlutann að skrá sig á SMS lista Vegagerðarinnar svo þeir geti fengið tilkynningar varðandi lokanir vega eða opnun þeirra. Á þetta aðeins við um ráðstafanir vegna ofanflóðahættu á ákveðnum vegaköflum."
+    }
+  },
+  "https://hagstofa.is/utgafur/frettasafn/vinnumarkadur/vinnumarkadurinn-i-november-2026/": {
+    "first_seen": "2026-12-22T16:48:12.095633+00:00",
+    "record": {
+      "id": "88f611ff4e",
+      "cat": "vinnumarkadur",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-22",
+      "src": "Hagstofan",
+      "url": "https://hagstofa.is/utgafur/frettasafn/vinnumarkadur/vinnumarkadurinn-i-november-2026/",
+      "title": "Atvinnuleysi 7,5% Ã­ nÃ³vember",
+      "sum": ""
+    }
   }
 }
