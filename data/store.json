@@ -29848,5 +29848,65 @@
       "title": "Atvinnuleysi 7,5% Ã­ nÃ³vember",
       "sum": ""
     }
+  },
+  "https://www.visir.is/g/20262981534d/sanna-ordin-ibudareigandi": {
+    "first_seen": "2026-12-22T20:06:57.533901+00:00",
+    "record": {
+      "id": "974e99ec79",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-22",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262981534d/sanna-ordin-ibudareigandi",
+      "title": "Sanna orðin í­búðar­eig­andi",
+      "sum": "Sanna Magdalena Mörtudóttir, borgarfulltrúi Vinstrisins, hefur fest kaup á sinni fyrstu íbúð. Með því kveður hún Vesturbæinn eftir átta ár og færir sig yfir í Breiðholtið."
+    }
+  },
+  "https://www.visir.is/g/20262981514d/oflugur-jardskjalfti-i-bardarbungu": {
+    "first_seen": "2026-12-22T20:06:57.533901+00:00",
+    "record": {
+      "id": "de69604baa",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-22",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262981514d/oflugur-jardskjalfti-i-bardarbungu",
+      "title": "Öflugur jarð­skjálfti í Bárðar­bungu",
+      "sum": "Skjálfti að stærð 5,4 varð í Bárðarbungu klukkan 17:43 en náttúruvársérfræðingur segir það í raun ekkert áhyggjuefni, svona skjálftar séu frekar algengir á svæðinu."
+    }
+  },
+  "https://www.visir.is/g/20262981495d/stefna-ad-uppbyggingu-gagnavers": {
+    "first_seen": "2026-12-22T20:06:57.533901+00:00",
+    "record": {
+      "id": "fa046607bb",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-22",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262981495d/stefna-ad-uppbyggingu-gagnavers",
+      "title": "Stefna að upp­byggingu gagnavers",
+      "sum": "Fjarðabyggð og Arctic Interconnection ehf. (ADI) undirrituðu í dag viljayfirlýsingu um uppbyggingu allt að 60 megavatta (MW) gagnavers í Fjarðabyggð."
+    }
+  },
+  "https://www.visir.is/g/20262981322d/losnar-ur-prisundinni-og-verdur-lidsfelagi-salah": {
+    "first_seen": "2026-12-22T20:06:57.533901+00:00",
+    "record": {
+      "id": "9a63c240e1",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-22",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262981322d/losnar-ur-prisundinni-og-verdur-lidsfelagi-salah",
+      "title": "Losnar úr prísundinni og verður liðsfélagi Salah",
+      "sum": "Brassinn Richarlison er á förum frá Tottenham á Englandi eftir að hafa verið úti í kuldanum í Norður-Lundúnum. Trabzonspor mun festa kaup á kappanum."
+    }
   }
 }
