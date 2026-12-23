@@ -23842,7 +23842,7 @@
       "impact": "mikil",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "src": "Hagstofan",
       "url": "https://hagstofa.is/utgafur/frettasafn/vinnumarkadur/vinnumarkadurinn-i-oktober-2026/",
       "title": "Atvinnuleysi 7% Ã­ oktÃ³ber",
@@ -28717,7 +28717,7 @@
       "impact": "nokkur",
       "dir": "up",
       "constr": false,
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/arion-banki-einn-umsjonaradila-i-15-5-milljarda-krona-hlutafjaraukningu-kaldvikur",
       "title": "Arion banki einn umsjónaraðila í 15,5 milljarða króna hlutafjáraukningu Kaldvíkur",
@@ -29842,7 +29842,7 @@
       "impact": "mikil",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "src": "Hagstofan",
       "url": "https://hagstofa.is/utgafur/frettasafn/vinnumarkadur/vinnumarkadurinn-i-november-2026/",
       "title": "Atvinnuleysi 7,5% Ã­ nÃ³vember",
@@ -29907,6 +29907,81 @@
       "url": "https://www.visir.is/g/20262981322d/losnar-ur-prisundinni-og-verdur-lidsfelagi-salah",
       "title": "Losnar úr prísundinni og verður liðsfélagi Salah",
       "sum": "Brassinn Richarlison er á förum frá Tottenham á Englandi eftir að hafa verið úti í kuldanum í Norður-Lundúnum. Trabzonspor mun festa kaup á kappanum."
+    }
+  },
+  "https://www.mbl.is/vidskipti/frettir/2026/12/22/vilja_frekari_gogn_um_starfslok_hardar_og_radningu_/": {
+    "first_seen": "2026-12-23T01:54:23.849516+00:00",
+    "record": {
+      "id": "fc7fe295b4",
+      "cat": "rikisfjarmal",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-22",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/vidskipti/frettir/2026/12/22/vilja_frekari_gogn_um_starfslok_hardar_og_radningu_/",
+      "title": "Vilja frekari gögn um starfslok Harðar og ráðningu Ástu",
+      "sum": "Fjórðungur nefndarmanna í stjórnskipunar- og eftirlitsnefnd Alþingis samþykkti í dag að beina 43 spurningum til fjármála- og efnahagsráðuneytisins vegna málefna Landsvirkjunar og óska eftir frekari gögnum."
+    }
+  },
+  "https://www.visir.is/g/20262981561d/allt-bendir-til-thess-ad-russar-beri-abyrgd": {
+    "first_seen": "2026-12-23T01:54:23.849516+00:00",
+    "record": {
+      "id": "f8618c8b13",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-22",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262981561d/allt-bendir-til-thess-ad-russar-beri-abyrgd",
+      "title": "Allt bendir til þess að Rússar beri á­byrgð",
+      "sum": "Allt bendir til þess að Rússar beri ábyrgð á sprengingu sem varð 20 manns að bana og særði yfir sautján hundruð manns skammt frá Belgrad höfuðborg Serbíu þann 12. desember."
+    }
+  },
+  "https://www.visir.is/g/20262981568d/jolamatur-pakkabond-og-flugeldar-avisun-a-vandraedi": {
+    "first_seen": "2026-12-23T01:54:23.849516+00:00",
+    "record": {
+      "id": "2cbd1597d3",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-22",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262981568d/jolamatur-pakkabond-og-flugeldar-avisun-a-vandraedi",
+      "title": "Jóla­matur, pakkabönd og flug­eldar á­vísun á vand­ræði",
+      "sum": "Hátíðirnar eru að ganga í garð og fara landsmenn margir að huga að skreytingum og þeim kræsingum sem á að bera á borð um jólin. Fyrir eigendur gæludýra er mikilvægt að hafa í huga hvað ber að varast svo dýrin geti átt gleðileg jól og áramót sem og við mannfólkið."
+    }
+  },
+  "https://www.visir.is/g/20262981569d/stjornukonur-upp-fyrir-islandsmeistarana-i-toflunni": {
+    "first_seen": "2026-12-23T01:54:23.849516+00:00",
+    "record": {
+      "id": "46944cba3d",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-22",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262981569d/stjornukonur-upp-fyrir-islandsmeistarana-i-toflunni",
+      "title": "Stjörnukonur upp fyrir Íslandsmeistarana í töflunni",
+      "sum": "Stjarnan fer í jólafrí fyrir ofan Íslandsmeistara Njarðvíkur í Bónusdeildartöflunni eftir 32 stiga stórsigur á Ármanni í Laugardalshöllinni í kvöld."
+    }
+  },
+  "https://www.visir.is/g/20262981566d/gardar-flottur-thegar-gummersbach-stodvadi-langa-sigurgongu-refanna": {
+    "first_seen": "2026-12-23T01:54:23.849516+00:00",
+    "record": {
+      "id": "ecf8cb73cf",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-22",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262981566d/gardar-flottur-thegar-gummersbach-stodvadi-langa-sigurgongu-refanna",
+      "title": "Garðar flottur þegar Gummersbach stöðvaði langa sigur­göngu Refanna",
+      "sum": "Guðjón Valur Sigurðsson og strákarnir hans lengdu sína löngu sigurgöngu og stöðvuðu aðra langa hjá Füchse Berlin með sigri í hörkuleik í þýsku Bundesligunni í kvöld. Ungur íslenskur strákur lét til sína taka í leiknum."
     }
   }
 }
