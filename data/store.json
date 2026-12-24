@@ -23842,7 +23842,7 @@
       "impact": "mikil",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "src": "Hagstofan",
       "url": "https://hagstofa.is/utgafur/frettasafn/vinnumarkadur/vinnumarkadurinn-i-oktober-2026/",
       "title": "Atvinnuleysi 7% Ã­ oktÃ³ber",
@@ -28717,7 +28717,7 @@
       "impact": "nokkur",
       "dir": "up",
       "constr": false,
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/arion-banki-einn-umsjonaradila-i-15-5-milljarda-krona-hlutafjaraukningu-kaldvikur",
       "title": "Arion banki einn umsjónaraðila í 15,5 milljarða króna hlutafjáraukningu Kaldvíkur",
@@ -30132,6 +30132,36 @@
       "url": "https://www.visir.is/g/20262981719d/logbann-og-ovissa-um-sjodsstodu-varpadi-skugga-a-samthykki-fra-fda",
       "title": "Lög­bann og ó­vissa um sjóðs­stöðu varpaði skugga á sam­þykki frá FDA",
       "sum": "Óvissa um fjármögnunarþörf Alvotech og lögbann á sölu eins af lyfjum félagsins í Bandaríkjunum hafa skyggt á þann áfanga sem náðist með útgáfu þriggja markaðsleyfa fyrr í mánuðinum. Í nýju verðmati er engu að síður mælt með kaupum á bréfunum og talið að hlutabréfaverðið eigi talsvert inni."
+    }
+  },
+  "https://www.visir.is/g/20262982095d/halfdan-vann-rumar-sex-milljonir-hja-mr.-beast": {
+    "first_seen": "2026-12-24T02:07:56.551255+00:00",
+    "record": {
+      "id": "ac87d8218e",
+      "cat": "gengi",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-23",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262982095d/halfdan-vann-rumar-sex-milljonir-hja-mr.-beast",
+      "title": "Hálf­dán vann rúmar sex milljónir hjá Mr. Beast",
+      "sum": "Væb-stjarnan Hálfdán Helgi Matthíasson vann peningaverðlaun upp á fimmtíu þúsund bandaríkjadali, eða ríflega 6,3 milljónir króna, í raunveruleikakeppni sem skemmtikrafturinn Mr. Beast heldur utan um. Hálfdán samdi við tvo aðra keppendur um að gefa sér peninginn áður en hann lauk sjálfur keppni."
+    }
+  },
+  "https://www.visir.is/g/20262982093d/gripinn-med-mikid-magn-af-faedubotarefnum-og-vitaminum-aftur": {
+    "first_seen": "2026-12-24T02:07:56.551255+00:00",
+    "record": {
+      "id": "3f6585e272",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-23",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262982093d/gripinn-med-mikid-magn-af-faedubotarefnum-og-vitaminum-aftur",
+      "title": "Gripinn með mikið magn af fæðubótarefnum og víta­mínum, aftur",
+      "sum": "Lögregla stóð mann að þjófnaði í matvöruverslun á varðsvæði stöðvar eitt, sem nær yfir Vesturbæ, Miðbæ, Austurbæ og Seltjarnarnes, í dag en hann reyndist vera með fæðubótarefni og vítamín að andvirði tugþúsunda króna í fórum sínum. Þetta var ekki í fyrsta sinn sem maðurinn er gripinn með slíkan varning."
     }
   }
 }
