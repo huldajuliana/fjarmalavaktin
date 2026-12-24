@@ -30163,5 +30163,65 @@
       "title": "Gripinn með mikið magn af fæðubótarefnum og víta­mínum, aftur",
       "sum": "Lögregla stóð mann að þjófnaði í matvöruverslun á varðsvæði stöðvar eitt, sem nær yfir Vesturbæ, Miðbæ, Austurbæ og Seltjarnarnes, í dag en hann reyndist vera með fæðubótarefni og vítamín að andvirði tugþúsunda króna í fórum sínum. Þetta var ekki í fyrsta sinn sem maðurinn er gripinn með slíkan varning."
     }
+  },
+  "https://www.visir.is/g/20262982203d/veitutruflanir-a-versta-tima": {
+    "first_seen": "2026-12-24T16:31:12.844388+00:00",
+    "record": {
+      "id": "74535b7d18",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-24",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262982203d/veitutruflanir-a-versta-tima",
+      "title": "Veitutruflanir á versta tíma",
+      "sum": "Kaldavatnslaust var á Völlunum í Hafnarfirði síðdegis í dag eftir að keyrt var á brunahana. Viðkvæmar dælur eru á svæðinu og var lið á vegum Vatnsveitu Hafnarfjarðar, sem sér um dreifingu neysluvatns í sveitarfélaginu, kallað út."
+    }
+  },
+  "https://www.visir.is/g/20262982184d/uggandi-yfir-stodunni": {
+    "first_seen": "2026-12-24T16:31:12.844388+00:00",
+    "record": {
+      "id": "7df0a4b8ff",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-24",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262982184d/uggandi-yfir-stodunni",
+      "title": "Uggandi yfir stöðunni",
+      "sum": "Tjón sem varð vegna ágangs sjávar á tækjageymslu og hús Vegagerðarinnar í Vík í Mýrdal í gærkvöldi verður metið eftir hátíðarnar. Flóð skall á húsinu og fór hópur á staðinn til að tryggja þau tæki sem voru þar, en ekki tókst að koma að fullu í veg fyrir skemmdir."
+    }
+  },
+  "https://www.visir.is/g/20262979551d/jolagjafir-islenskra-vinnustada": {
+    "first_seen": "2026-12-24T16:31:12.844388+00:00",
+    "record": {
+      "id": "412cfe11ff",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-24",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262979551d/jolagjafir-islenskra-vinnustada",
+      "title": "Jóla­gjafir ís­lenskra vinnu­staða",
+      "sum": "Jólin ganga í garð í kvöld en nú þegar hafa margir hverjir fengið afhenta jólagjöf frá vinnustaðnum sínum. Flestir kjósa að gefa gjafakort í hinar ýmsu verslanir en þó leynast mjúkir pakkar þar á milli."
+    }
+  },
+  "https://www.visir.is/g/20262982153d/vard-lettara-ad-melta-skotuna-eftir-tidindin": {
+    "first_seen": "2026-12-24T16:31:12.844388+00:00",
+    "record": {
+      "id": "f2181af05e",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-24",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262982153d/vard-lettara-ad-melta-skotuna-eftir-tidindin",
+      "title": "Varð léttara að melta skötuna eftir tíðindin",
+      "sum": "Fagnaðarbylgja fór um Vestfirði þegar fregnir bárust af því um miðjan dag í gær að Vegagerðin hefði ákveðið að ganga til samninga um að ljúka gerð Vestfjarðavegar um Gufudalssveit."
+    }
   }
 }
