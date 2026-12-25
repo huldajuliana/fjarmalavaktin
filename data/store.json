@@ -30283,5 +30283,20 @@
       "title": "Erfið aksturs­skil­yrði norður á landi",
       "sum": "Á norðanverðu landinu snjóar á heiðum og því eru akstursskilyrði erfið til dæmis á Vatnsskarði og Öxnadalsheiði í dag, jóladag."
     }
+  },
+  "https://www.visir.is/g/20262982295d/buid-ad-opna-veginn-um-olafsfjardarmula": {
+    "first_seen": "2026-12-25T19:30:32.695797+00:00",
+    "record": {
+      "id": "eb1bc0a19f",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-25",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262982295d/buid-ad-opna-veginn-um-olafsfjardarmula",
+      "title": "Búið að opna veginn um Ólafs­fjarðar­múla",
+      "sum": "Vegurinn um Ólafsfjarðarmúla hefur verið opnaður aftur en honum var lokað í morgun eftir að snjóflóð féll á hann og þurfti því að vinna að því að moka veginn áður en fært var um hann á ný."
+    }
   }
 }
