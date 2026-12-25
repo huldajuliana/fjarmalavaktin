@@ -30238,5 +30238,50 @@
       "title": "Arsenal reyni aftur við Vinicíus í janúar",
       "sum": "Arsenal gæti endurnýjað áhuga sinn á Brassanum Vinicíus Júnior, leikmanni Real Madrid, í janúar eftir að hafa mistekist að festa kaup á honum í sumar."
     }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/25/atvinnulif_i_verri_samkeppnisstodu/": {
+    "first_seen": "2026-12-25T16:36:36.633590+00:00",
+    "record": {
+      "id": "bf1f333c37",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-25",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/25/atvinnulif_i_verri_samkeppnisstodu/",
+      "title": "Atvinnulíf í verri samkeppnisstöðu",
+      "sum": "„Hér er um að ræða gullhúðun á Evrópureglugerðinni og verið að leggja skyldur á þessi fyrirtæki sem er ekki í samræmi við Evrópulöggjöfina og eru ekki lagðar á sambærileg fyrirtæki í nágrannalöndunum.“"
+    }
+  },
+  "https://www.visir.is/g/20262982280d/oxnadalsheidi-opin-en-lokad-um-olafsfjardarmula-eftir-snjoflod": {
+    "first_seen": "2026-12-25T16:36:36.633590+00:00",
+    "record": {
+      "id": "287ba49e18",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-25",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262982280d/oxnadalsheidi-opin-en-lokad-um-olafsfjardarmula-eftir-snjoflod",
+      "title": "Öxna­dals­heiði opin en lokað um Ólafs­fjarðar­múla eftir snjó­flóð",
+      "sum": "Vegurinn um Öxnadalsheiði hefur verið opnaður á ný. Vegurinn um Ólafsfjarðarmúla er enn lokaður eftir að snjóflóð féll á hann fyrr í dag. Þar er unnið að mokstri."
+    }
+  },
+  "https://www.visir.is/g/20262982229d/erfid-akstursskilyrdi-nordur-a-landi": {
+    "first_seen": "2026-12-25T16:36:36.633590+00:00",
+    "record": {
+      "id": "ca6a065485",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-25",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262982229d/erfid-akstursskilyrdi-nordur-a-landi",
+      "title": "Erfið aksturs­skil­yrði norður á landi",
+      "sum": "Á norðanverðu landinu snjóar á heiðum og því eru akstursskilyrði erfið til dæmis á Vatnsskarði og Öxnadalsheiði í dag, jóladag."
+    }
   }
 }
