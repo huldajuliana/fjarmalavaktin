@@ -23842,7 +23842,7 @@
       "impact": "mikil",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "src": "Hagstofan",
       "url": "https://hagstofa.is/utgafur/frettasafn/vinnumarkadur/vinnumarkadurinn-i-oktober-2026/",
       "title": "Atvinnuleysi 7% Ã­ oktÃ³ber",
@@ -28717,7 +28717,7 @@
       "impact": "nokkur",
       "dir": "up",
       "constr": false,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/arion-banki-einn-umsjonaradila-i-15-5-milljarda-krona-hlutafjaraukningu-kaldvikur",
       "title": "Arion banki einn umsjónaraðila í 15,5 milljarða króna hlutafjáraukningu Kaldvíkur",
@@ -30222,6 +30222,21 @@
       "url": "https://www.visir.is/g/20262982153d/vard-lettara-ad-melta-skotuna-eftir-tidindin",
       "title": "Varð léttara að melta skötuna eftir tíðindin",
       "sum": "Fagnaðarbylgja fór um Vestfirði þegar fregnir bárust af því um miðjan dag í gær að Vegagerðin hefði ákveðið að ganga til samninga um að ljúka gerð Vestfjarðavegar um Gufudalssveit."
+    }
+  },
+  "https://www.visir.is/g/20262982182d/arsenal-reyni-aftur-vid-vinicius-i-januar": {
+    "first_seen": "2026-12-25T02:01:51.337489+00:00",
+    "record": {
+      "id": "b4f21c20a8",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-24",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262982182d/arsenal-reyni-aftur-vid-vinicius-i-januar",
+      "title": "Arsenal reyni aftur við Vinicíus í janúar",
+      "sum": "Arsenal gæti endurnýjað áhuga sinn á Brassanum Vinicíus Júnior, leikmanni Real Madrid, í janúar eftir að hafa mistekist að festa kaup á honum í sumar."
     }
   }
 }
