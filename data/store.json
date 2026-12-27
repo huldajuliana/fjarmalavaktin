@@ -29842,7 +29842,7 @@
       "impact": "mikil",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-23",
+      "date": "2026-12-27",
       "src": "Hagstofan",
       "url": "https://hagstofa.is/utgafur/frettasafn/vinnumarkadur/vinnumarkadurinn-i-november-2026/",
       "title": "Atvinnuleysi 7,5% Ã­ nÃ³vember",
@@ -30447,6 +30447,96 @@
       "url": "https://www.visir.is/g/20262982249d/brotnadi-nidur-thegar-hann-raeddi-ingvar",
       "title": "Brotnaði niður þegar hann ræddi Ingvar",
       "sum": "Sölvi Geir Ottesen, þjálfari Víkings, segir áfallið tengt veikindum Ingvars Jónssonar, markvarðar liðsins, hafa opnað á samskipti leikmanna og starfsmanna um tilfinningar og þjappað hópnum saman. Sölvi Geir ræddi málið í þætti um Íslandsmeistaratitil Víkings sem sýndur var á Sýn Sport í gær."
+    }
+  },
+  "https://www.visir.is/g/20262982670d/evran-25-ara-eg-myndi-bida-atekta-": {
+    "first_seen": "2026-12-27T16:11:59.286332+00:00",
+    "record": {
+      "id": "5f9fbeacf4",
+      "cat": "gengi",
+      "impact": "kerfis",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-27",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262982670d/evran-25-ara-eg-myndi-bida-atekta-",
+      "title": "Evran 25 ára – „Ég myndi bíða á­tekta“",
+      "sum": "Þann 1. janúar 2027 verða liðin 25 ár frá því að evruseðlar og evrumynt komu í almenna umferð. Miklar vonir voru bundnar við sameiginlegan gjaldmiðil Evrópuríkja."
+    }
+  },
+  "https://www.visir.is/g/20262982646d/tvofold-blodtaka-og-tryggvi-matti-thola-tap": {
+    "first_seen": "2026-12-27T16:11:59.286332+00:00",
+    "record": {
+      "id": "ef15fb4a05",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-27",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262982646d/tvofold-blodtaka-og-tryggvi-matti-thola-tap",
+      "title": "Tvö­föld blóð­taka og Tryggvi mátti þola tap",
+      "sum": "Tryggvi Snær Hlinason var að vanda afar áberandi í liði Bilbao Basket á Tenerife í dag þegar liðið varð að sætta sig við tap gegn heimamönnum, 105-88, í spænsku úrvalsdeildinni í körfubolta."
+    }
+  },
+  "https://www.visir.is/g/20262982637d/tomas-med-hofudhlif-en-for-vankadur-af-velli": {
+    "first_seen": "2026-12-27T16:11:59.286332+00:00",
+    "record": {
+      "id": "d71ed46b26",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-27",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262982637d/tomas-med-hofudhlif-en-for-vankadur-af-velli",
+      "title": "Tómas með höfuðhlíf en fór vankaður af velli",
+      "sum": "Tómas Bent Magnússon var í byrjunarliði Hearts í hörðum grannaslag við Hibernian í skosku úrvalsdeildinni í fótbolta í dag en varð að fara meiddur af velli."
+    }
+  },
+  "https://www.visir.is/g/20262982578d/sjadu-morkin-akvordunin-sem-aerdi-liverpool-menn-og-doku-reddadi-donnarumma": {
+    "first_seen": "2026-12-27T16:11:59.286332+00:00",
+    "record": {
+      "id": "715b605733",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-27",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262982578d/sjadu-morkin-akvordunin-sem-aerdi-liverpool-menn-og-doku-reddadi-donnarumma",
+      "title": "Sjáðu mörkin: Á­kvörðunin sem ærði Liver­pool-menn og Doku reddaði Donnar­umma",
+      "sum": "Manchester City og Brighton komust nær toppliði Arsenal með sigrum í ensku úrvalsdeildinni í gær en Liverpool varð að láta sér nægja 1-1 jafntefli við Hull þar sem jöfnunarmark Hull var vægast sagt umdeilt. Öll helstu atvikin úr enska boltanum má sjá á Vísi."
+    }
+  },
+  "https://www.visir.is/g/20262982582d/danski-herinn-leitar-til-sjomanna-og-saudfjarbaenda": {
+    "first_seen": "2026-12-27T16:11:59.286332+00:00",
+    "record": {
+      "id": "5b2ff5eda7",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-27",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262982582d/danski-herinn-leitar-til-sjomanna-og-saudfjarbaenda",
+      "title": "Danski herinn leitar til sjó­manna og sauðfjár­bænda",
+      "sum": "Dönsk og grænlensk stjórnvöld vilja nýta sjómenn og veiðimenn til að sinna eftirliti á Austur-Grænlandi. Yrðu þeir hluti af nýrri landvarðasveit Grænlands en um er að ræða tilraunaverkefni sem er ætlað að efla „augu og eyru“ danska hersins í landinu."
+    }
+  },
+  "https://www.visir.is/g/20262982520d/astin-kviknadi-milli-bokanna-brudartertan-vard-onnur-stjarna-dagsins": {
+    "first_seen": "2026-12-27T16:11:59.286332+00:00",
+    "record": {
+      "id": "64854234db",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-27",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262982520d/astin-kviknadi-milli-bokanna-brudartertan-vard-onnur-stjarna-dagsins",
+      "title": "Ástin kviknaði milli bókanna – brúðartertan varð önnur stjarna dagsins",
+      "sum": "Mikið var um dýrðir þegar fornbókasalinn Ari Gísli Bragason og Romana Obermair giftu sig í Dómkirkjunni í Reykjavík á dögunum. Séra Sveinn Valgeirsson gaf þau saman."
     }
   }
 }
