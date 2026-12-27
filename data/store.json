@@ -30538,5 +30538,35 @@
       "title": "Ástin kviknaði milli bókanna – brúðartertan varð önnur stjarna dagsins",
       "sum": "Mikið var um dýrðir þegar fornbókasalinn Ari Gísli Bragason og Romana Obermair giftu sig í Dómkirkjunni í Reykjavík á dögunum. Séra Sveinn Valgeirsson gaf þau saman."
     }
+  },
+  "https://www.visir.is/g/20262982703d/byrjunarlidssaetid-i-haettu-eftir-fjolda-aulalegra-mistaka": {
+    "first_seen": "2026-12-27T18:40:04.624589+00:00",
+    "record": {
+      "id": "5c4169020d",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-27",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262982703d/byrjunarlidssaetid-i-haettu-eftir-fjolda-aulalegra-mistaka",
+      "title": "Byrjunarliðssætið í hættu eftir fjölda aulalegra mis­taka",
+      "sum": "Enzo Maresca, knattspyrnustjóri Manchester City, segir að ítalski landsliðsmarkvörðurinn Gianluigi Donnarumma eigi í hættu á að missa sæti sitt í byrjunarliðinu eftir fjölda mistaka markvarðarins undanfarið."
+    }
+  },
+  "https://www.visir.is/g/20262982693d/riflega-tuttugu-latnir-eftir-trodning-a-tonleikum": {
+    "first_seen": "2026-12-27T18:40:04.624589+00:00",
+    "record": {
+      "id": "eaaa14cebd",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-27",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262982693d/riflega-tuttugu-latnir-eftir-trodning-a-tonleikum",
+      "title": "Ríf­lega tuttugu látnir eftir troðning á tón­leikum",
+      "sum": "Að minnsta kosti 21 er látinn eftir að fjöldi tónleikagesta varð undir í troðningi þegar þúsundir aðdáenda fransk-kongóska rapparans Tiakola reyndu að komast nær sviðinu á tónleikum hans í höfuðborg Kamerún í gærkvöldi."
+    }
   }
 }
