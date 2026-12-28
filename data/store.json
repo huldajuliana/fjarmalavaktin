@@ -30913,5 +30913,50 @@
       "title": "Ríkis­stjórn sem skattleggur byggingar­iðnaðinn yfir þolmörk",
       "sum": "Á sama tíma og íslenskur byggingariðnaður glímir við vaxandi atvinnuleysi, stöðnun framkvæmda, háa vexti og viðvarandi húsnæðisvanda kýs ríkisstjórn Samfylkingarinnar, Viðreisnar og Flokks fólksins að auka skattheimtu á greinina."
     }
+  },
+  "https://www.visir.is/g/20262983195d/love-island-stjarna-a-islandi": {
+    "first_seen": "2026-12-28T23:36:12.101098+00:00",
+    "record": {
+      "id": "06db69d3ad",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-28",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262983195d/love-island-stjarna-a-islandi",
+      "title": "Love Island-stjarna á Ís­landi",
+      "sum": "Tasha Amber Ghouri, sem gerði garðinn frægan í áttundu þáttaröð Love Island árið 2022, er stödd á Íslandi. Hún sýndi myndefni af ferðinni á Instagram í dag, þar sem meðal annars má sjá hana standa við Skógafoss."
+    }
+  },
+  "https://www.visir.is/g/20262983173d/siglufjardarvegi-lokad-vegna-snjoflods": {
+    "first_seen": "2026-12-28T23:36:12.101098+00:00",
+    "record": {
+      "id": "03b008af5c",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-28",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262983173d/siglufjardarvegi-lokad-vegna-snjoflods",
+      "title": "Siglufjarðarvegi lokað vegna snjóflóðs",
+      "sum": "Siglufjarðarvegi hefur verið lokað eftir að snjóflóð féll á hann. Snjóflóðið féll rúmlega níu í kvöld en Lögreglan á Norðurlandi eystra biður fólk um að virða lokunina."
+    }
+  },
+  "https://www.visir.is/g/20262983167d/sjadu-hilmar-breytast-ur-hetju-i-skurk-a-nokkrum-sekundum": {
+    "first_seen": "2026-12-28T23:36:12.101098+00:00",
+    "record": {
+      "id": "a452bcbe62",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-28",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262983167d/sjadu-hilmar-breytast-ur-hetju-i-skurk-a-nokkrum-sekundum",
+      "title": "Sjáðu Hilmar breytast úr hetju í skúrk á nokkrum sekúndum",
+      "sum": "Hilmar Smári Henningsson hélt að hann hefði tryggt Stjörnunni sigur á Álftanesi í Bónusdeild karla í körfubolta í kvöld þegar hann setti niður svakalegt þriggja stiga skot en skömmu síðar breyttist hann í skúrk og gamall liðsfélagi hans varð að hetju í staðinn."
+    }
   }
 }
