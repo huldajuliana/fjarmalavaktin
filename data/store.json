@@ -23842,7 +23842,7 @@
       "impact": "mikil",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "src": "Hagstofan",
       "url": "https://hagstofa.is/utgafur/frettasafn/vinnumarkadur/vinnumarkadurinn-i-oktober-2026/",
       "title": "Atvinnuleysi 7% Ã­ oktÃ³ber",
@@ -28717,7 +28717,7 @@
       "impact": "nokkur",
       "dir": "up",
       "constr": false,
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/arion-banki-einn-umsjonaradila-i-15-5-milljarda-krona-hlutafjaraukningu-kaldvikur",
       "title": "Arion banki einn umsjónaraðila í 15,5 milljarða króna hlutafjáraukningu Kaldvíkur",
@@ -29842,7 +29842,7 @@
       "impact": "mikil",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "src": "Hagstofan",
       "url": "https://hagstofa.is/utgafur/frettasafn/vinnumarkadur/vinnumarkadurinn-i-november-2026/",
       "title": "Atvinnuleysi 7,5% Ã­ nÃ³vember",
@@ -30567,6 +30567,231 @@
       "url": "https://www.visir.is/g/20262982693d/riflega-tuttugu-latnir-eftir-trodning-a-tonleikum",
       "title": "Ríf­lega tuttugu látnir eftir troðning á tón­leikum",
       "sum": "Að minnsta kosti 21 er látinn eftir að fjöldi tónleikagesta varð undir í troðningi þegar þúsundir aðdáenda fransk-kongóska rapparans Tiakola reyndu að komast nær sviðinu á tónleikum hans í höfuðborg Kamerún í gærkvöldi."
+    }
+  },
+  "https://www.visir.is/g/20262982756d/greaves-heldur-afram-ad-skrifa-soguna": {
+    "first_seen": "2026-12-28T01:52:31.300491+00:00",
+    "record": {
+      "id": "f899b33725",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-27",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262982756d/greaves-heldur-afram-ad-skrifa-soguna",
+      "title": "Greaves heldur á­fram að skrifa söguna",
+      "sum": "Beau Greaves varð í kvöld fyrsta konan í sögunni til að komast í 16-manna úrslit heimsmeistaramótsins í pílukasti er hún sigraði samlanda sinn frá Englandi, Jack Drayton, 4-2."
+    }
+  },
+  "https://www.visir.is/g/20262982733d/sterk-rodd-synir-heimi-mikinn-studning": {
+    "first_seen": "2026-12-28T01:52:31.300491+00:00",
+    "record": {
+      "id": "33ed6ab02e",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-27",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262982733d/sterk-rodd-synir-heimi-mikinn-studning",
+      "title": "Sterk rödd sýnir Heimi mikinn stuðning",
+      "sum": "Liam Brady, sem á árum áður var einn af þeim sem stýrði knattspyrnuumræðunni hjá írska ríkismiðlinum RTÉ, er ósammála fyrrverandi kollega sínum, Eamon Dunphy, hvað varðar Heimi Hallgrímsson."
+    }
+  },
+  "https://www.visir.is/g/20262982746d/odinn-svissneskur-bikarmeistari": {
+    "first_seen": "2026-12-28T01:52:31.300491+00:00",
+    "record": {
+      "id": "b63b379656",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-27",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262982746d/odinn-svissneskur-bikarmeistari",
+      "title": "Óðinn sviss­neskur bikar­meistari",
+      "sum": "Íslenski landsliðsmaðurinn Óðinn Þór Ríkharðsson varð í kvöld svissneskur bikarmeistari í handbolta með Kadetten Schaffhausen eftir öruggan 16 marka sigur gegn Stafa í bikarúrslitaleiknum, 42-26."
+    }
+  },
+  "https://www.visir.is/g/20262982738d/ljost-hvad-olli-biluninni-og-lyftan-komin-i-lag": {
+    "first_seen": "2026-12-28T01:52:31.300491+00:00",
+    "record": {
+      "id": "9e46da06fe",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-27",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262982738d/ljost-hvad-olli-biluninni-og-lyftan-komin-i-lag",
+      "title": "Ljóst hvað olli biluninni og lyftan komin í lag",
+      "sum": "Bilun sem varð til þess að viðbragðsaðilar réðust í neyðartæmingu á skíðalyftunni Fjarka í Hlíðarfjalli á Akureyri í dag hefur verið rakin til bilaðs raföryggis. Lyftan er komin aftur í lag."
+    }
+  },
+  "https://www.vb.is/frettir/-10-milljardar-i-ard/": {
+    "first_seen": "2026-12-28T01:52:31.300491+00:00",
+    "record": {
+      "id": "80b5b0629c",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-28",
+      "src": "Viðskiptablaðið",
+      "url": "https://www.vb.is/frettir/-10-milljardar-i-ard/",
+      "title": "Úr rúmlega 6 milljörðum í 80 milljarða eigið fé",
+      "sum": ""
+    }
+  },
+  "https://www.vb.is/frettir/aukin-velta-en-minni--hagnadur-/": {
+    "first_seen": "2026-12-28T01:52:31.300491+00:00",
+    "record": {
+      "id": "ca13e5b8f2",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-28",
+      "src": "Viðskiptablaðið",
+      "url": "https://www.vb.is/frettir/aukin-velta-en-minni--hagnadur-/",
+      "title": "Aukin velta en minni hagnaður",
+      "sum": ""
+    }
+  },
+  "https://www.vb.is/frettir/tollahle-framlengt-til-naesta-sumars/": {
+    "first_seen": "2026-12-28T01:52:31.300491+00:00",
+    "record": {
+      "id": "7837a2d0e1",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-28",
+      "src": "Viðskiptablaðið",
+      "url": "https://www.vb.is/frettir/tollahle-framlengt-til-naesta-sumars/",
+      "title": "Tollahlé framlengt til næsta sumarsÁgreiningur um útflutningstakmarkanir á hálfleiðurum og sjaldgæfum jarðmálmum er enn óleystur",
+      "sum": ""
+    }
+  },
+  "https://www.vb.is/frettir/14-milljarda-hagnadur-a-fimm-arum-/": {
+    "first_seen": "2026-12-28T01:52:31.300491+00:00",
+    "record": {
+      "id": "ab9d833c15",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-28",
+      "src": "Viðskiptablaðið",
+      "url": "https://www.vb.is/frettir/14-milljarda-hagnadur-a-fimm-arum-/",
+      "title": "1,4 milljarða hagnaður á fimm árumStjórn leggur til að 1,5 milljarðar verði greiddir í arð til móðurfélagsins.",
+      "sum": ""
+    }
+  },
+  "https://www.vb.is/frettir/seldu-leikhusmida-fyrir-11-milljard-/": {
+    "first_seen": "2026-12-28T01:52:31.300491+00:00",
+    "record": {
+      "id": "f391045ab5",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-28",
+      "src": "Viðskiptablaðið",
+      "url": "https://www.vb.is/frettir/seldu-leikhusmida-fyrir-11-milljard-/",
+      "title": "Seldu leikhúsmiða fyrir 1,1 milljarðTekjur af miðasölu jukust um 41,8% milli ára.",
+      "sum": ""
+    }
+  },
+  "https://www.vb.is/frettir/skattaannallinn-2026/": {
+    "first_seen": "2026-12-28T01:52:31.300491+00:00",
+    "record": {
+      "id": "a69b43cf35",
+      "cat": "rikisfjarmal",
+      "impact": "mikil",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-28",
+      "src": "Viðskiptablaðið",
+      "url": "https://www.vb.is/frettir/skattaannallinn-2026/",
+      "title": "Skattaannállinn 2026Kílómetragjald, hærra veiðigjald og dýrari vegabréf settu svip á árið. Á næsta ári beinast áformin einkum að bönkum, bíleigendum og ferðaþjónustu.",
+      "sum": ""
+    }
+  },
+  "https://www.vb.is/frettir/motmaela-flutningi-sedlabankans/": {
+    "first_seen": "2026-12-28T01:52:31.300491+00:00",
+    "record": {
+      "id": "9a9d9a4592",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-28",
+      "src": "Viðskiptablaðið",
+      "url": "https://www.vb.is/frettir/motmaela-flutningi-sedlabankans/",
+      "title": "Mótmæla flutningi seðlabankans",
+      "sum": ""
+    }
+  },
+  "https://www.vb.is/frettir/stefna-ad-60-mw-gagnaveri-i-fjardabyggd/": {
+    "first_seen": "2026-12-28T01:52:31.300491+00:00",
+    "record": {
+      "id": "f9d17ae70b",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-28",
+      "src": "Viðskiptablaðið",
+      "url": "https://www.vb.is/frettir/stefna-ad-60-mw-gagnaveri-i-fjardabyggd/",
+      "title": "Stefna að 60 MW gagnaveri í Fjarðabyggð",
+      "sum": ""
+    }
+  },
+  "https://www.vb.is/frettir/leigubremsa-thratt-fyrir-raunlaekkun-leiguverds/": {
+    "first_seen": "2026-12-28T01:52:31.300491+00:00",
+    "record": {
+      "id": "cbd0af4bbb",
+      "cat": "husnaedi",
+      "impact": "mikil",
+      "dir": "down",
+      "constr": false,
+      "date": "2026-12-28",
+      "src": "Viðskiptablaðið",
+      "url": "https://www.vb.is/frettir/leigubremsa-thratt-fyrir-raunlaekkun-leiguverds/",
+      "title": "Leigubremsa þrátt fyrir raunlækkun leiguverðs",
+      "sum": ""
+    }
+  },
+  "https://www.vb.is/frettir/hlutabref-mjakast-upp-eftir-verdbolgutolur/": {
+    "first_seen": "2026-12-28T01:52:31.300491+00:00",
+    "record": {
+      "id": "95be121a67",
+      "cat": "verdbolga",
+      "impact": "kerfis",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-28",
+      "src": "Viðskiptablaðið",
+      "url": "https://www.vb.is/frettir/hlutabref-mjakast-upp-eftir-verdbolgutolur/",
+      "title": "Hlutabréf mjakast upp eftir verðbólgutölur",
+      "sum": ""
+    }
+  },
+  "https://www.vb.is/frettir/bankarnir-laekka-verdbolguspar-sinar/": {
+    "first_seen": "2026-12-28T01:52:31.300491+00:00",
+    "record": {
+      "id": "1f9d117490",
+      "cat": "verdbolga",
+      "impact": "kerfis",
+      "dir": "down",
+      "constr": false,
+      "date": "2026-12-28",
+      "src": "Viðskiptablaðið",
+      "url": "https://www.vb.is/frettir/bankarnir-laekka-verdbolguspar-sinar/",
+      "title": "Bankarnir lækka verðbólguspár sínar",
+      "sum": ""
     }
   }
 }
