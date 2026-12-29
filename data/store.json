@@ -23842,7 +23842,7 @@
       "impact": "mikil",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "src": "Hagstofan",
       "url": "https://hagstofa.is/utgafur/frettasafn/vinnumarkadur/vinnumarkadurinn-i-oktober-2026/",
       "title": "Atvinnuleysi 7% Ã­ oktÃ³ber",
@@ -28717,7 +28717,7 @@
       "impact": "nokkur",
       "dir": "up",
       "constr": false,
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/arion-banki-einn-umsjonaradila-i-15-5-milljarda-krona-hlutafjaraukningu-kaldvikur",
       "title": "Arion banki einn umsjónaraðila í 15,5 milljarða króna hlutafjáraukningu Kaldvíkur",
@@ -29842,7 +29842,7 @@
       "impact": "mikil",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "src": "Hagstofan",
       "url": "https://hagstofa.is/utgafur/frettasafn/vinnumarkadur/vinnumarkadurinn-i-november-2026/",
       "title": "Atvinnuleysi 7,5% Ã­ nÃ³vember",
@@ -30957,6 +30957,216 @@
       "url": "https://www.visir.is/g/20262983167d/sjadu-hilmar-breytast-ur-hetju-i-skurk-a-nokkrum-sekundum",
       "title": "Sjáðu Hilmar breytast úr hetju í skúrk á nokkrum sekúndum",
       "sum": "Hilmar Smári Henningsson hélt að hann hefði tryggt Stjörnunni sigur á Álftanesi í Bónusdeild karla í körfubolta í kvöld þegar hann setti niður svakalegt þriggja stiga skot en skömmu síðar breyttist hann í skúrk og gamall liðsfélagi hans varð að hetju í staðinn."
+    }
+  },
+  "https://www.mbl.is/200milur/frettir/2026/12/29/lanalina_staekkud_um_4_1_milljard/": {
+    "first_seen": "2026-12-29T17:16:44.707760+00:00",
+    "record": {
+      "id": "ac8cac68f4",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-29",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/200milur/frettir/2026/12/29/lanalina_staekkud_um_4_1_milljard/",
+      "title": "Lánalína stækkuð um 4,1 milljarð",
+      "sum": "Arctic Fish hefur tryggt sér endurnýjaða og aukna veltulánaheimild upp á 200 milljónir evra frá Danske Bank, DNB, Nordea og Rabobank. Upphæðin svarar til 27,1 milljarðs íslenskra króna."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/29/almenn_thatttaka_i_2_5_prosent_markmidinu/": {
+    "first_seen": "2026-12-29T17:16:44.707760+00:00",
+    "record": {
+      "id": "de132a7ec6",
+      "cat": "verdbolga",
+      "impact": "kerfis",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-29",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/29/almenn_thatttaka_i_2_5_prosent_markmidinu/",
+      "title": "Almenn þátttaka í 2,5% markmiðinu",
+      "sum": "Georg Páll Skúlason, forseti Alþýðusambands Íslands, ASÍ, segir í samtali við Morgunblaðið að vísbendingar séu um að almenn þátttaka sé í því í samfélaginu að halda sig innan við 2,5% markið þegar kemur að verðhækkunum um áramót, en talan tekur mið af 2,5% verðbólgumarkmiði Seðlabanka Íslands."
+    }
+  },
+  "https://www.mbl.is/frettir/innlent/2026/12/29/ekkert_selt_af_bensinbilum_i_desember/": {
+    "first_seen": "2026-12-29T17:16:44.707760+00:00",
+    "record": {
+      "id": "b028bc974b",
+      "cat": "verdbolga",
+      "impact": "kerfis",
+      "dir": "down",
+      "constr": false,
+      "date": "2026-12-29",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/innlent/2026/12/29/ekkert_selt_af_bensinbilum_i_desember/",
+      "title": "Ekkert selt af bensínbílum í desember",
+      "sum": "„Það eru jákvæð teikn um lækkandi verðbólgu og vonandi fylgja vextirnir hratt á eftir,“ segir Jón Trausti Ólafsson, forstjóri bílaumboðsins Öskju."
+    }
+  },
+  "https://www.visir.is/g/20262983622d/operudeila-til-sattasemjara-med-thrja-manudi-til-stefnu": {
+    "first_seen": "2026-12-29T17:16:44.707760+00:00",
+    "record": {
+      "id": "cf708a957a",
+      "cat": "vinnumarkadur",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-29",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262983622d/operudeila-til-sattasemjara-med-thrja-manudi-til-stefnu",
+      "title": "Óperudeila til sátta­semjara með þrjá mánuði til stefnu",
+      "sum": "Óperusöngvarar hafa vísað kjaradeilu sinni til ríkissáttasemjara en hún snýst um kjör lausráðinna söngvara. Aðeins þrír mánuðir í frumsýningu á fyrsta verki óperunnar."
+    }
+  },
+  "https://www.visir.is/g/20262983264d/atok-innan-ferrari-sem-setur-sig-i-samband-vid-horner": {
+    "first_seen": "2026-12-29T17:16:44.707760+00:00",
+    "record": {
+      "id": "fe3cb56c7f",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-29",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262983264d/atok-innan-ferrari-sem-setur-sig-i-samband-vid-horner",
+      "title": "Á­tök innan Ferrari sem setur sig í sam­band við Horn­er",
+      "sum": "Forráðamenn Ferrari hafa sett sig í samband við Christian Horner varðandi lausa stöðu liðsstjóra hjá Formúlu 1-liði bílaframleiðandans og kemur hann alvarlega til greina sem næsti liðsstjóri þessa sögufræga liðs."
+    }
+  },
+  "https://www.visir.is/g/20262983539d/flutningur-til-indlands-gaeti-sparad-hampidjunni-a-annan-milljard-a-ari": {
+    "first_seen": "2026-12-29T17:16:44.707760+00:00",
+    "record": {
+      "id": "2fe076b966",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "up",
+      "constr": false,
+      "date": "2026-12-29",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262983539d/flutningur-til-indlands-gaeti-sparad-hampidjunni-a-annan-milljard-a-ari",
+      "title": "Flutningur til Ind­lands gæti sparað Hamp­iðjunni á annan milljarð á ári",
+      "sum": "Með því að flytja stærstan hluta framleiðslu sinnar á fiskeldiskvíum frá Litháen til Indlands er áætlað að Hampiðjan geti sparað sér um 1,2 milljarða króna á ári í launakostnað einan og sér."
+    }
+  },
+  "https://www.visir.is/g/20262983525d/loka-threngslavegi-til-ad-rannsaka-banaslysid": {
+    "first_seen": "2026-12-29T17:16:44.707760+00:00",
+    "record": {
+      "id": "0e088204ce",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-29",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262983525d/loka-threngslavegi-til-ad-rannsaka-banaslysid",
+      "title": "Loka Þrengslavegi til að rann­saka bana­slysið",
+      "sum": "Loka þarf Þrengslavegi á morgun, miðvikudaginn 30. desember, milli klukkan 11:30 og 14:00, vegna vinnu við rannsókn á umferðarslysinu sem varð þar í gær. Hjáleið verður um Hellisheiði."
+    }
+  },
+  "https://www.visir.is/g/20262983507d/thelma-loa-til-stjornunnar": {
+    "first_seen": "2026-12-29T17:16:44.707760+00:00",
+    "record": {
+      "id": "47c83e0cf3",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-29",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262983507d/thelma-loa-til-stjornunnar",
+      "title": "Thelma Lóa til Stjörnunnar",
+      "sum": "Thelma Lóa Hermannsdóttir er gengin í raðir Stjörnunnar frá FH og mun því leika í Garðabænum næsta sumar í Bestu deild kvenna."
+    }
+  },
+  "https://www.visir.is/g/20262983439d/verid-ad-faera-abyrgdina-yfir-a-sjuklinga-og-adstandendur": {
+    "first_seen": "2026-12-29T17:16:44.707760+00:00",
+    "record": {
+      "id": "745b105e9a",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-29",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262983439d/verid-ad-faera-abyrgdina-yfir-a-sjuklinga-og-adstandendur",
+      "title": "Verið að færa á­byrgðina yfir á sjúk­linga og aðstand­endur",
+      "sum": "Þingmaður Framsóknar gagnrýnir skamman fyrirvara á breytingum er varða aðgengi að næringardrykkjum. Verið sé að breyta aðgengi veikra einstaklinga að nauðsynlegri meðferð og stjórnvöld þurfi að stíga tvö skref til baka."
+    }
+  },
+  "https://www.visir.is/g/20262983433d/fra-eldhusinu-hja-ommu-disu-i-islenska-kokkalandslidid": {
+    "first_seen": "2026-12-29T17:16:44.707760+00:00",
+    "record": {
+      "id": "abb49e1f29",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-29",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262983433d/fra-eldhusinu-hja-ommu-disu-i-islenska-kokkalandslidid",
+      "title": "Frá eld­húsinu hjá ömmu Dísu í ís­lenska kokkalandsliðið",
+      "sum": "Alexander Brynjarsson er ungur og efnilegur matreiðslunemi sem hefur þegar öðlast ómetanlega reynslu og þekkingu á sínu fagsviði. Hann kemur frá Selfossi og stundar nám í matreiðslu á Hótel Geysi undir handleiðslu Bjarka Hilmarssonar matreiðslumeistara, sem hefur gert garðinn frægan."
+    }
+  },
+  "https://www.visir.is/g/20262983456d/siglufjardarvegur-opinn-en-getur-lokad-hvenaer-sem-er": {
+    "first_seen": "2026-12-29T17:16:44.707760+00:00",
+    "record": {
+      "id": "9fbbfbbd42",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-29",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262983456d/siglufjardarvegur-opinn-en-getur-lokad-hvenaer-sem-er",
+      "title": "Siglufjarðarvegur opinn en getur lokað hve­nær sem er",
+      "sum": "Umferð hefur verið hleypt á Siglufjarðarveg eftir honum var lokað vegna óvænts snjófljóðs í gærkvöldi. Óvissustig er þó í gildi og vegurinn gæti lokast án fyrirvara."
+    }
+  },
+  "https://www.visir.is/g/20262983428d/snjoflodahaetta-fyrir-nordan-og-motmaeli-vid-sendirad-bandarikjanna": {
+    "first_seen": "2026-12-29T17:16:44.707760+00:00",
+    "record": {
+      "id": "879a250a41",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-29",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262983428d/snjoflodahaetta-fyrir-nordan-og-motmaeli-vid-sendirad-bandarikjanna",
+      "title": "Snjó­flóða­hætta fyrir norðan og mót­mæli við sendi­ráð Banda­ríkjanna",
+      "sum": "Í hádegisfréttum verður rætt við snjóflóðasérfræðing um stöðuna fyrir norðan en tvö flóð féllu á Siglufjarðarveg í gærkvöldi."
+    }
+  },
+  "https://www.visir.is/g/20262983406d/god-aramotatidindi-fyrir-vestfirdinga": {
+    "first_seen": "2026-12-29T17:16:44.707760+00:00",
+    "record": {
+      "id": "ddccf7a694",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-29",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262983406d/god-aramotatidindi-fyrir-vestfirdinga",
+      "title": "Góð áramótatíðindi fyrir Vest­firðinga",
+      "sum": "Það var ánægjulegt að finna hve góðar viðtökur tíðindin á Þorláksmessu fengu fyrir vestan, þegar tilkynnt var að gengið yrði til samninga um lokakafla Vestfjarðavegar um Gufudalssveit."
+    }
+  },
+  "https://www.visir.is/g/20262983324d/raeddu-stodu-hakons-hann-verdur-ad-fara-": {
+    "first_seen": "2026-12-29T17:16:44.707760+00:00",
+    "record": {
+      "id": "689a2a5cc6",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-29",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262983324d/raeddu-stodu-hakons-hann-verdur-ad-fara-",
+      "title": "Ræddu stöðu Hákons: „Hann verður að fara“",
+      "sum": "Hákon Rafn Valdimarsson fékk heldur kaldar kveðjur frá Keith Andrews, þjálfara Brentford, um helgina sem setti íslenska landsliðsmarkvörðinn á bekkinn í fjarveru aðalmarkvarðarins Caoimhin Kelleher."
     }
   }
 }
