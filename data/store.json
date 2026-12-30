@@ -23842,7 +23842,7 @@
       "impact": "mikil",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "src": "Hagstofan",
       "url": "https://hagstofa.is/utgafur/frettasafn/vinnumarkadur/vinnumarkadurinn-i-oktober-2026/",
       "title": "Atvinnuleysi 7% Ã­ oktÃ³ber",
@@ -28717,7 +28717,7 @@
       "impact": "nokkur",
       "dir": "up",
       "constr": false,
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/arion-banki-einn-umsjonaradila-i-15-5-milljarda-krona-hlutafjaraukningu-kaldvikur",
       "title": "Arion banki einn umsjónaraðila í 15,5 milljarða króna hlutafjáraukningu Kaldvíkur",
@@ -29842,7 +29842,7 @@
       "impact": "mikil",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "src": "Hagstofan",
       "url": "https://hagstofa.is/utgafur/frettasafn/vinnumarkadur/vinnumarkadurinn-i-november-2026/",
       "title": "Atvinnuleysi 7,5% Ã­ nÃ³vember",
@@ -31197,6 +31197,21 @@
       "url": "https://www.visir.is/g/20262983633d/tekist-a-i-oryggisradinu-kaninn-vill-ekki-lata-predika-yfir-ser-",
       "title": "Tekist á í öryggisráðinu: Kaninn vill ekki láta „predika yfir sér“",
       "sum": "Ernesto Soberón Guzmán, sendiherra Kúbu gagnvart Sameinuðu þjóðunum, gagnrýndi ráðamenn í Bandaríkjunum harðlega í ávarpi sínu á fundi öryggisráðs Sameinuðu þjóðanna."
+    }
+  },
+  "https://www.visir.is/g/20262983606d/thridji-markahaesti-handboltamadur-heims-a-arinu-2026": {
+    "first_seen": "2026-12-30T02:21:29.489101+00:00",
+    "record": {
+      "id": "278ca888c9",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-29",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262983606d/thridji-markahaesti-handboltamadur-heims-a-arinu-2026",
+      "title": "Þriðji markahæsti handboltamaður heims á árinu 2026",
+      "sum": "Daninn Mathias Gidsel varð langmarkahæsti handboltamaður heims á þessu ári en við Íslendingar eigum fulltrúa á meðal þeirra þriggja efstu."
     }
   }
 }
