@@ -31378,5 +31378,35 @@
       "title": "Seðla­bankinn gæti þurft að feta í fót­spor Volckers í bar­áttunni við verð­bólguna",
       "sum": "Takist Seðlabankanum ekki að færa verðbólguna verulega nær markmiði á næsta ári gæti peningastefnunefndin þurft að sýna áþekka staðfestu og Paul Volcker gerði þegar hann fórnaði hagvexti og atvinnustigi í Bandaríkjunum til að ráða niðurlögum verðbólgunnar fyrir rúmlega fjórum áratugum."
     }
+  },
+  "https://www.mbl.is/frettir/erlent/2026/12/30/hafa_nad_888_milljordum_krona_med_rafmyntastuldi/": {
+    "first_seen": "2026-12-30T20:30:47.930440+00:00",
+    "record": {
+      "id": "808653c1c4",
+      "cat": "gengi",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-30",
+      "src": "mbl.is",
+      "url": "https://www.mbl.is/frettir/erlent/2026/12/30/hafa_nad_888_milljordum_krona_med_rafmyntastuldi/",
+      "title": "Hafa náð 888 milljörðum króna með rafmyntastuldi",
+      "sum": "Norður-Kóreumenn stálu rúmlega 7 milljörðum Bandaríkjadala í rafmyntum árið 2026, eða um 888 milljarðar íslenskra króna, í 41 tölvuárás."
+    }
+  },
+  "https://www.visir.is/g/20262983962d/keflavik-njardvik-ny-vopn-i-slagnum-um-montrettinn": {
+    "first_seen": "2026-12-30T20:30:47.930440+00:00",
+    "record": {
+      "id": "133fe8331b",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-30",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262983962d/keflavik-njardvik-ny-vopn-i-slagnum-um-montrettinn",
+      "title": "Kefla­vík - Njarð­vík | Ný vopn í slagnum um mont­réttinn",
+      "sum": "Keflavík tekur á móti Njarðvík í alvöru grannaslag í Bónus-deildinni í kvöld. Þetta er í fimmtugasta skiptið sem liðin mætast í deildarleik í Keflavík í efstu deild karla í körfubolta."
+    }
   }
 }
