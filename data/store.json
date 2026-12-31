@@ -23842,7 +23842,7 @@
       "impact": "mikil",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "src": "Hagstofan",
       "url": "https://hagstofa.is/utgafur/frettasafn/vinnumarkadur/vinnumarkadurinn-i-oktober-2026/",
       "title": "Atvinnuleysi 7% Ã­ oktÃ³ber",
@@ -28717,7 +28717,7 @@
       "impact": "nokkur",
       "dir": "up",
       "constr": false,
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/arion-banki-einn-umsjonaradila-i-15-5-milljarda-krona-hlutafjaraukningu-kaldvikur",
       "title": "Arion banki einn umsjónaraðila í 15,5 milljarða króna hlutafjáraukningu Kaldvíkur",
@@ -29842,7 +29842,7 @@
       "impact": "mikil",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "src": "Hagstofan",
       "url": "https://hagstofa.is/utgafur/frettasafn/vinnumarkadur/vinnumarkadurinn-i-november-2026/",
       "title": "Atvinnuleysi 7,5% Ã­ nÃ³vember",
@@ -31407,6 +31407,51 @@
       "url": "https://www.visir.is/g/20262983962d/keflavik-njardvik-ny-vopn-i-slagnum-um-montrettinn",
       "title": "Kefla­vík - Njarð­vík | Ný vopn í slagnum um mont­réttinn",
       "sum": "Keflavík tekur á móti Njarðvík í alvöru grannaslag í Bónus-deildinni í kvöld. Þetta er í fimmtugasta skiptið sem liðin mætast í deildarleik í Keflavík í efstu deild karla í körfubolta."
+    }
+  },
+  "https://www.visir.is/g/20262984093d/vidskiptaveldi-kommunistastjornarinnar-a-kupunni": {
+    "first_seen": "2026-12-31T02:05:03.091285+00:00",
+    "record": {
+      "id": "d3e37d9abf",
+      "cat": "hagvoxtur",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-30",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262984093d/vidskiptaveldi-kommunistastjornarinnar-a-kupunni",
+      "title": "Viðskiptaveldi kommún­ista­stjórnarinnar á kúpunni",
+      "sum": "Kommúnistastjórn Kúbu hefur haldið völdum gegnum árin með umfangsmiklu viðskiptaveldi sem stýrir stórum hluta hagkerfis eyjunnar. Þetta félag, sem stýrt er af herforingjum og fjármagnar herafla Kúbu, stendur verulega höllum fæti. Á árum áður þótti þessi her kröftugur en hann þykir vanmáttugur í dag."
+    }
+  },
+  "https://www.visir.is/g/20262984094d/-korfubolti-er-miklu-skemmtilegri-thegar-thu-ert-ad-vinna-": {
+    "first_seen": "2026-12-31T02:05:03.091285+00:00",
+    "record": {
+      "id": "e92e8f48e1",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-30",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262984094d/-korfubolti-er-miklu-skemmtilegri-thegar-thu-ert-ad-vinna-",
+      "title": "„Körfu­bolti er miklu skemmti­legri þegar þú ert að vinna“",
+      "sum": "Njarðvíkingar unnu gríðarlega mikilvægan sigur á nágrönnum sínum í Keflavík, 97-101, í Bónus deild karla í kvöld. Þetta var þriðji deildarsigur Njarðvíkinga í röð og fjórði í öllum keppnum. Makaye Richard var öflugur í liði Njarðvíkinga og hann ræddi við Vísi eftir leik."
+    }
+  },
+  "https://www.visir.is/g/20262983962d/uppgjorid-keflavik-njardvik-97-101-njardvik-med-montrettinn-inn-i-nyja-arid": {
+    "first_seen": "2026-12-31T02:05:03.091285+00:00",
+    "record": {
+      "id": "466b5c74b8",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-30",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262983962d/uppgjorid-keflavik-njardvik-97-101-njardvik-med-montrettinn-inn-i-nyja-arid",
+      "title": "Upp­gjörið: Kefla­vík - Njarð­vík 97-101 | Njarð­vík með mont­réttinn inn í nýja árið",
+      "sum": "Boðið var upp á alvöru spennutrylli til að loka árinu í Bónus deild karla í körfubolta þegar að Njarðvík hafði betur gegn Keflavík í Suðurnesjaslag í kvöld. Lokatölur 101-97."
     }
   }
 }
