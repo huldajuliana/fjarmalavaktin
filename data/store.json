@@ -31663,5 +31663,50 @@
       "title": "Facebook lokaði á Boga",
       "sum": "Bogi Ágústsson fréttamaður hafði vísað rúmlega fimm þúsund manns á aukasíðu sína á Facebook þegar í ljós kom að miðillinn hafði tekið hana niður. Samkvæmt Facebook mun Bogi hafa brotið reglur miðilsins 17. desember, sem hann kannast þó ekki við."
     }
+  },
+  "https://www.visir.is/g/20272984469d/gular-vidvaranir-og-vegum-lokad-vegna-snjoflodahaettu": {
+    "first_seen": "2027-01-01T21:06:49.922721+00:00",
+    "record": {
+      "id": "9acff46dda",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "up",
+      "constr": false,
+      "date": "2027-01-01",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20272984469d/gular-vidvaranir-og-vegum-lokad-vegna-snjoflodahaettu",
+      "title": "Gular við­varanir og vegum lokað vegna snjó­flóða­hættu",
+      "sum": "Gular viðvaranir verða í gildi í kvöld og nótt á Ströndum og Norðurlandi, bæði vestra og eystra. Spáð er norðan hríð með talsverðri snjókomu, skafrenningi og versnandi færð. Bæði Öxnadalsheiði og Siglufjarðarvegi verður lokað klukkan 22:00 vegna snjóflóðahættu."
+    }
+  },
+  "https://www.visir.is/g/20272984450d/slokkvilid-kallad-ut-vegna-elds-i-vesenisgami-": {
+    "first_seen": "2027-01-01T21:06:49.922721+00:00",
+    "record": {
+      "id": "304be1c1b3",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2027-01-01",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20272984450d/slokkvilid-kallad-ut-vegna-elds-i-vesenisgami-",
+      "title": "Slökkvi­lið kallað út vegna elds í „vesenisgámi“",
+      "sum": "Slökkviliðið á höfuðborgarsvæðinu sinnti útkalli við Hrólfskálamel á Seltjarnarnesi fyrr í dag vegna elds í djúpgámi fyrir pappaúrgang. Varðstjóri segir slíkt gerast æ oftar og erfitt sé fyrir slökkvilið að athafna sig við slíkar aðstæður."
+    }
+  },
+  "https://www.visir.is/g/20272984332d/litli-brodir-lamine-yamal-er-nu-fyrirsaeta-hja-boss": {
+    "first_seen": "2027-01-01T21:06:49.922721+00:00",
+    "record": {
+      "id": "c27546210f",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2027-01-01",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20272984332d/litli-brodir-lamine-yamal-er-nu-fyrirsaeta-hja-boss",
+      "title": "Litli bróðir Lamine Yamal er nú fyrir­sæta hjá Boss",
+      "sum": "Síðasta ár var risastórt fyrir Lamine Yamal sem varð heimsmeistari með spænska landsliðinu en þótt litli bróðir hans sé enn á leikskólaaldri þá er hann einnig áberandi á heimssviðinu."
+    }
   }
 }
