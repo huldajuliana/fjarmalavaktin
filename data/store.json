@@ -31588,5 +31588,80 @@
       "title": "Ára­móta­á­varp Krist­rúnar: „Ó­um­flýjan­legar auka­verkanir“",
       "sum": "Núllið svokallaða og rekstur ríkisins var Kristrúnu Frostadóttur forsætisráðherra hugleikið í áramótaávarpi sínu á Ríkisútvarpinu í kvöld, gamlárskvöld. Hún líkti aðgerðum í ríkisrekstri við meðal við verðbólgu, meðal sem kunni að hafa óumflýjanlegar aukaverkanir."
     }
+  },
+  "https://www.visir.is/g/20272984418d/pallur-stod-i-ljosum-logum": {
+    "first_seen": "2027-01-01T17:26:58.328204+00:00",
+    "record": {
+      "id": "091cce36ff",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2027-01-01",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20272984418d/pallur-stod-i-ljosum-logum",
+      "title": "Pallur stóð í ljósum logum",
+      "sum": "Eldur kom upp á palli í Vestmannaeyjabæ í nótt, hugsanlega vegna rauðrar sólar sem hafnaði þar. Talsverður eldur varð úr sem teygði sig upp veggi hússins."
+    }
+  },
+  "https://www.visir.is/g/20272984409d/litid-fengid-ad-sofa": {
+    "first_seen": "2027-01-01T17:26:58.328204+00:00",
+    "record": {
+      "id": "71d510e5f1",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2027-01-01",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20272984409d/litid-fengid-ad-sofa",
+      "title": "Lítið fengið að sofa",
+      "sum": "Enn er þriggja hunda leitað sem fældust vegna flugeldaláta næturinnar en tveir aðrir komust í leitirnar í nótt. Hunda er enn saknað í Sandgerði, Búðardal og uppsveitum Borgarfjarðar."
+    }
+  },
+  "https://www.visir.is/g/20272984402d/aramotaavarp-fyrir-hond-natturunnar": {
+    "first_seen": "2027-01-01T17:26:58.328204+00:00",
+    "record": {
+      "id": "b2e4057f36",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2027-01-01",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20272984402d/aramotaavarp-fyrir-hond-natturunnar",
+      "title": "Ára­móta­á­varp fyrir hönd náttúrunnar",
+      "sum": "Orkan fer, hvað verður eftir?Um áramót lítum við yfir farinn veg og þökkum fyrir okkur. Fæst okkar þakka þó ánni sem skapaði hagsæld eða jarðhitanum sem hélt á okkur hita."
+    }
+  },
+  "https://www.visir.is/g/20272984392d/hrein-utgafa-rikisbrefa-yfir-hundrad-milljardar-og-umfram-spar-markadarins": {
+    "first_seen": "2027-01-01T17:26:58.328204+00:00",
+    "record": {
+      "id": "b9c78208b9",
+      "cat": "rikisfjarmal",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2027-01-01",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20272984392d/hrein-utgafa-rikisbrefa-yfir-hundrad-milljardar-og-umfram-spar-markadarins",
+      "title": "Hrein út­gáfa ríkis­bréfa yfir hundrað milljarðar og um­fram spár markaðarins",
+      "sum": "Ríkissjóður áformar að gefa út ríkisbréf fyrir um 220 milljarða króna á árinu 2027, nokkuð umfram það sem markaðsaðilar höfðu reiknað með, og verður útgáfan að frádregnum gjalddögum ríflega þrefalt meiri en samkvæmt áætlun þessa árs."
+    }
+  },
+  "https://www.visir.is/g/20272984298d/facebook-lokadi-a-boga": {
+    "first_seen": "2027-01-01T17:26:58.328204+00:00",
+    "record": {
+      "id": "475a7c49ca",
+      "cat": "vinnumarkadur",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2027-01-01",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20272984298d/facebook-lokadi-a-boga",
+      "title": "Facebook lokaði á Boga",
+      "sum": "Bogi Ágústsson fréttamaður hafði vísað rúmlega fimm þúsund manns á aukasíðu sína á Facebook þegar í ljós kom að miðillinn hafði tekið hana niður. Samkvæmt Facebook mun Bogi hafa brotið reglur miðilsins 17. desember, sem hann kannast þó ekki við."
+    }
   }
 }
