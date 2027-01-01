@@ -23842,7 +23842,7 @@
       "impact": "mikil",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "src": "Hagstofan",
       "url": "https://hagstofa.is/utgafur/frettasafn/vinnumarkadur/vinnumarkadurinn-i-oktober-2026/",
       "title": "Atvinnuleysi 7% Ã­ oktÃ³ber",
@@ -28717,7 +28717,7 @@
       "impact": "nokkur",
       "dir": "up",
       "constr": false,
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/arion-banki-einn-umsjonaradila-i-15-5-milljarda-krona-hlutafjaraukningu-kaldvikur",
       "title": "Arion banki einn umsjónaraðila í 15,5 milljarða króna hlutafjáraukningu Kaldvíkur",
@@ -29842,7 +29842,7 @@
       "impact": "mikil",
       "dir": "flat",
       "constr": false,
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "src": "Hagstofan",
       "url": "https://hagstofa.is/utgafur/frettasafn/vinnumarkadur/vinnumarkadurinn-i-november-2026/",
       "title": "Atvinnuleysi 7,5% Ã­ nÃ³vember",
@@ -31557,6 +31557,36 @@
       "url": "https://www.visir.is/g/20262984110d/hvenaer-vard-heimsmyndin-min-ad-truarskodun-en-thin-ad-namsefni-",
       "title": "Hve­nær varð heims­myndin mín að trúarskoðun en þín að náms­efni?",
       "sum": "Ég er iðnmenntaður málari og dúkari og hef í um fjörutíu ár skipt um liti á veggjum og lagt gólfefni… Ég hef því lesið ýmislegt um litasamsetningar. Ég átti hins vegar ekki von á að rekast á leiðbeiningar Reykjavíkurborgar um afmælishópa og lesa þar um hvernig best væri að brjóta upp bleika og bláa menningu í …"
+    }
+  },
+  "https://www.visir.is/g/20262984165d/-situr-enn-tha-i-mer-": {
+    "first_seen": "2027-01-01T02:20:39.808093+00:00",
+    "record": {
+      "id": "2853f8cda4",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-31",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262984165d/-situr-enn-tha-i-mer-",
+      "title": "„Situr enn þá í mér“",
+      "sum": "„Þetta situr enn þá í mér,“ segir Magnús Þór Guðjónsson, varðstjóri í stjórnstöð Landhelgisgæslunnar. Hann tók við fyrsta neyðarsímtali frá áhöfn Jökuls ÞH 299 þegar skipið var að sökkva austur af landi."
+    }
+  },
+  "https://www.visir.is/g/20262984248d/aramotaavarp-kristrunar-oumflyjanlegar-aukaverkanir-": {
+    "first_seen": "2027-01-01T02:20:39.808093+00:00",
+    "record": {
+      "id": "1aebd01d69",
+      "cat": "verdbolga",
+      "impact": "kerfis",
+      "dir": "flat",
+      "constr": false,
+      "date": "2026-12-31",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20262984248d/aramotaavarp-kristrunar-oumflyjanlegar-aukaverkanir-",
+      "title": "Ára­móta­á­varp Krist­rúnar: „Ó­um­flýjan­legar auka­verkanir“",
+      "sum": "Núllið svokallaða og rekstur ríkisins var Kristrúnu Frostadóttur forsætisráðherra hugleikið í áramótaávarpi sínu á Ríkisútvarpinu í kvöld, gamlárskvöld. Hún líkti aðgerðum í ríkisrekstri við meðal við verðbólgu, meðal sem kunni að hafa óumflýjanlegar aukaverkanir."
     }
   }
 }
