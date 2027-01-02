@@ -23842,7 +23842,7 @@
       "impact": "mikil",
       "dir": "flat",
       "constr": false,
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "src": "Hagstofan",
       "url": "https://hagstofa.is/utgafur/frettasafn/vinnumarkadur/vinnumarkadurinn-i-oktober-2026/",
       "title": "Atvinnuleysi 7% Ã­ oktÃ³ber",
@@ -28717,7 +28717,7 @@
       "impact": "nokkur",
       "dir": "up",
       "constr": false,
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "src": "Arion banki",
       "url": "https://www.arionbanki.is/frettir/arion-banki-einn-umsjonaradila-i-15-5-milljarda-krona-hlutafjaraukningu-kaldvikur",
       "title": "Arion banki einn umsjónaraðila í 15,5 milljarða króna hlutafjáraukningu Kaldvíkur",
@@ -29842,7 +29842,7 @@
       "impact": "mikil",
       "dir": "flat",
       "constr": false,
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "src": "Hagstofan",
       "url": "https://hagstofa.is/utgafur/frettasafn/vinnumarkadur/vinnumarkadurinn-i-november-2026/",
       "title": "Atvinnuleysi 7,5% Ã­ nÃ³vember",
@@ -31707,6 +31707,66 @@
       "url": "https://www.visir.is/g/20272984332d/litli-brodir-lamine-yamal-er-nu-fyrirsaeta-hja-boss",
       "title": "Litli bróðir Lamine Yamal er nú fyrir­sæta hjá Boss",
       "sum": "Síðasta ár var risastórt fyrir Lamine Yamal sem varð heimsmeistari með spænska landsliðinu en þótt litli bróðir hans sé enn á leikskólaaldri þá er hann einnig áberandi á heimssviðinu."
+    }
+  },
+  "https://www.visir.is/g/20272984493d/vopnahlei-lokid-og-loftvarnarflautur-oma": {
+    "first_seen": "2027-01-02T02:21:38.256061+00:00",
+    "record": {
+      "id": "0482e1e34f",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2027-01-01",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20272984493d/vopnahlei-lokid-og-loftvarnarflautur-oma",
+      "title": "Vopna­hléi lokið og loftvarnarflautur óma",
+      "sum": "Loftvarnarflautur ómuðu í Kænugarði örfáum mínútum eftir að áramótavopnahléi milli Úkraínu og Rússlands lauk nú í kvöld. Bæði ríki hafa sakað hvort annað um að rjúfa samkomulag vopnahlésins meðan því stóð."
+    }
+  },
+  "https://www.visir.is/g/20272984494d/luke-littler-svitnadi-adeins-en-maetir-nafna-sinum-i-undanurslitum": {
+    "first_seen": "2027-01-02T02:21:38.256061+00:00",
+    "record": {
+      "id": "8f138451ff",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2027-01-01",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20272984494d/luke-littler-svitnadi-adeins-en-maetir-nafna-sinum-i-undanurslitum",
+      "title": "Luke Littler svitnaði að­eins en mætir nafna sínum í undan­úr­slitum",
+      "sum": "Luke Littler varð í kvöld fjórði og síðasti maðurinn til að tryggja sér sæti í undanúrslitunum á heimsmeistaramótinu í pílukasti. Hann mætir Luke Humphries á morgun."
+    }
+  },
+  "https://www.visir.is/g/20272984308d/horfdi-a-luton-spila-a-anfield-og-er-nu-ordinn-leikmadur-luton": {
+    "first_seen": "2027-01-02T02:21:38.256061+00:00",
+    "record": {
+      "id": "9abe287a7a",
+      "cat": "vinnumarkadur",
+      "impact": "mikil",
+      "dir": "flat",
+      "constr": false,
+      "date": "2027-01-01",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20272984308d/horfdi-a-luton-spila-a-anfield-og-er-nu-ordinn-leikmadur-luton",
+      "title": "Horfði á Luton spila á Anfield og er nú orðinn leik­maður Luton",
+      "sum": "Luton Town keypti Óskar Borgþórsson frá Víkingum og verður hann fyrsti leikmaðurinn sem kemur til enska C-deildarliðsins í janúarglugganum. Óskar fór í viðtal á heimasíðu félagsins og talaði um ferð síðan til Englands fyrir nokkrum árum."
+    }
+  },
+  "https://www.visir.is/g/20272984487d/minnst-atjan-letust-i-arasum-israelshers": {
+    "first_seen": "2027-01-02T02:21:38.256061+00:00",
+    "record": {
+      "id": "e34d1f224f",
+      "cat": "markadir",
+      "impact": "nokkur",
+      "dir": "flat",
+      "constr": false,
+      "date": "2027-01-01",
+      "src": "Vísir",
+      "url": "https://www.visir.is/g/20272984487d/minnst-atjan-letust-i-arasum-israelshers",
+      "title": "Minnst á­tján létust í á­rásum Ísraelshers",
+      "sum": "Minnst átján Palestínumenn létust í árásum Ísraelshers í dag, samkvæmt heilbrigðisyfirvöldum á Gasa. Sjö manns úr sömu fjölskyldu, þar á meðal tvö börn, létust í einni árás þegar skotið var á heimili fjölskyldunnar skömmu eftir að nýja árið gekk í garð."
     }
   }
 }
